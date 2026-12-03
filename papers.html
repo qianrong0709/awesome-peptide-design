@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="orchid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="搜索、筛选和比较多肽设计文献，保存待读条目并查看原始来源。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>文献库 · 多肽设计雷达</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="assets/site-config.js?v=20261203-p1"></script>
+  <script src="assets/i18n.js?v=20261203-p1"></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261203-p1">
+  <script src="assets/catalog-core.js?v=20261203-p1" defer></script>
+  <script src="assets/app.js?v=20261203-p1" defer></script>
+</head>
+<body data-page="papers">
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="i-peptide" viewBox="0 0 24 24"><path d="m5 16 4-9 6 10 4-9"/><circle cx="5" cy="16" r="2"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/><circle cx="19" cy="8" r="2"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6Z"/></symbol><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4Z"/></symbol><symbol id="i-bookmark-filled" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4Z" fill="currentColor"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 7a7 7 0 0 1 11.6-1L20 9M4 15l2.3 3A7 7 0 0 0 18 17"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h9a4 4 0 0 1 0 8H8a4 4 0 0 0 0 8"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 15h8"/></symbol><symbol id="i-loop" viewBox="0 0 24 24"><path d="m17 3 4 4-4 4M7 21l-4-4 4-4M21 7H9a6 6 0 0 0-6 6M3 17h12a6 6 0 0 0 6-6"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 3v17h17M8 15v-4m5 4V7m5 8V4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h1m-1 7h1m-1 7h1"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol></defs></svg>
+  <a class="skip" href="#main-content" data-i18n="site.skip">跳到主要内容</a>
+  <header class="header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="多肽设计雷达首页" data-i18n-aria-label="site.homeLabel"><span class="brand-symbol" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-peptide"></use></svg></span><span><span data-i18n="site.brand">多肽设计</span><span class="brand-small" data-i18n="site.subtitle">PEPTIDE DESIGN RADAR</span></span></a>
+      <nav aria-label="主导航" data-i18n-aria-label="site.mainNav"><a class="nav-link" href="index.html" data-i18n="nav.home">概览</a><a class="nav-link" href="map.html" data-i18n="nav.map">文献地图</a><a class="nav-link active" href="papers.html" aria-current="page" data-i18n="nav.papers">文献库</a><a class="nav-link" href="about.html" data-i18n="nav.about">收录方法</a></nav>
+      <div class="language-control" role="group" aria-label="网站语言" data-i18n-aria-label="site.language"><button type="button" data-language-choice="zh" lang="zh-CN" aria-pressed="true" aria-label="切换为中文" data-i18n-aria-label="site.switchZh">中文</button><span aria-hidden="true">/</span><button type="button" data-language-choice="en" lang="en" aria-pressed="false" aria-label="切换为英文" data-i18n-aria-label="site.switchEn">EN</button></div>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section class="library-section" id="library" aria-labelledby="library-title">
+      <div class="wrap">
+        <div class="section-heading"><div><h1 id="library-title" data-i18n="papers.title">你的下一个阅读入口</h1><p data-i18n="papers.description">从研究问题出发，连接方法、证据与尚未回答的问题。</p></div><div class="view-toggle" aria-label="显示方式" data-i18n-aria-label="papers.view"><button type="button" id="view-cards" aria-pressed="true" title="卡片视图" data-i18n-title="papers.cardsView"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg><span data-i18n="papers.cards">卡片</span></button><button type="button" id="view-list" aria-pressed="false" title="列表视图" data-i18n-title="papers.listView"><svg class="icon" aria-hidden="true"><use href="#i-list"></use></svg><span data-i18n="papers.list">列表</span></button></div></div>
+        <div class="catalog-shell">
+          <aside class="sidebar" aria-label="文献筛选" data-i18n-aria-label="papers.filters">
+            <div class="sidebar-title" data-i18n="papers.topics">研究主题</div><div id="category-filters"></div>
+            <div class="sidebar-group"><label for="year-filter" data-i18n="papers.year">发表年份</label><select id="year-filter" aria-label="发表年份" data-i18n-aria-label="papers.year"><option value="" data-i18n="papers.allYears">全部年份</option></select><label for="reading-filter" data-i18n="papers.reading">核查进度</label><select id="reading-filter" aria-label="核查进度" data-i18n-aria-label="papers.reading"><option value="" data-i18n="papers.allReading">全部进度</option><option value="abstract_checked" data-i18n="papers.abstractChecked">已核对摘要</option><option value="metadata_only" data-i18n="papers.metadataChecked">已核对元数据</option><option value="fulltext_reviewed" data-i18n="papers.fulltextRead">已读全文</option></select></div>
+            <button class="saved-filter" id="saved-filter" type="button" aria-pressed="false"><span><svg class="icon" aria-hidden="true"><use href="#i-bookmark"></use></svg><span data-i18n="papers.saved">我的待读</span></span><span id="saved-count">0</span></button>
+            <button class="reset-button" id="reset-filters" type="button"><svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg><span data-i18n="papers.reset">重置全部筛选</span></button>
+          </aside>
+          <div class="catalog-main">
+            <div class="search-row"><label class="search-box"><span class="sr-only" data-i18n="papers.search">搜索论文</span><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input id="search" type="search" autocomplete="off" aria-label="搜索论文" data-i18n-aria-label="papers.search" placeholder="搜索论文、肽类、方法或 DOI…" data-i18n-placeholder="papers.searchPlaceholder"><kbd>/</kbd></label><label class="sort-label"><span class="sr-only" data-i18n="papers.sort">排序</span><select id="sort"><option value="year-desc" data-i18n="papers.yearDesc">年份 ↓</option><option value="year-asc" data-i18n="papers.yearAsc">年份 ↑</option><option value="name" data-i18n="papers.nameAsc">名称 A–Z</option></select></label></div>
+            <div class="results-toolbar"><div><span id="result-count" aria-live="polite" aria-atomic="true">正在加载…</span></div><button class="text-link" id="export-csv" type="button"><span data-i18n="papers.export">导出 CSV</span> <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></button></div>
+            <div id="active-filters" class="active-filters"></div>
+            <div class="paper-grid" id="paper-grid"></div>
+            <div class="catalog-note" data-i18n="papers.note">按正式出版年份展示；首次在线日期可在详情中查看。收录说明与阅读问题不替代全文结论。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="footer-brand" href="index.html"><span data-i18n="site.footerBrand">多肽设计雷达</span></a>
+    <div class="footer-links" role="navigation" aria-label="项目链接" data-i18n-aria-label="footer.nav"><a href="https://github.com/qianrong0709/awesome-peptide-design" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a><a href="about.html" data-i18n="footer.about">关于</a><span id="footer-update"></span></div>
+  </footer>
+  <div class="compare-tray" id="compare-tray" hidden><span><strong id="compare-count">0</strong> <span data-i18n="compare.selected">篇待比较</span> <small data-i18n="compare.limit">最多 3 篇</small></span><div><button id="clear-compare" type="button" data-i18n="compare.clear">清空</button><button class="button button-mint" id="open-compare" type="button" data-i18n="compare.open">比较文献 ↗</button></div></div>
+  <dialog id="detail-dialog" aria-labelledby="detail-heading"><div class="dialog-top"><span data-i18n="detail.label">论文阅读入口</span><div class="language-control language-control-dialog" role="group" aria-label="网站语言" data-i18n-aria-label="site.language"><button type="button" data-language-choice="zh" lang="zh-CN" aria-pressed="true" aria-label="切换为中文" data-i18n-aria-label="site.switchZh">中文</button><span aria-hidden="true">/</span><button type="button" data-language-choice="en" lang="en" aria-pressed="false" aria-label="切换为英文" data-i18n-aria-label="site.switchEn">EN</button></div><button type="button" class="dialog-close" aria-label="关闭详情" data-i18n-aria-label="detail.close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div><div id="detail-content"></div></dialog>
+  <dialog id="compare-dialog" class="compare-dialog" aria-labelledby="compare-heading"><div class="dialog-top"><span data-i18n="compare.label">文献比较</span><div class="language-control language-control-dialog" role="group" aria-label="网站语言" data-i18n-aria-label="site.language"><button type="button" data-language-choice="zh" lang="zh-CN" aria-pressed="true" aria-label="切换为中文" data-i18n-aria-label="site.switchZh">中文</button><span aria-hidden="true">/</span><button type="button" data-language-choice="en" lang="en" aria-pressed="false" aria-label="切换为英文" data-i18n-aria-label="site.switchEn">EN</button></div><button type="button" class="dialog-close" aria-label="关闭比较" data-i18n-aria-label="compare.close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div><div id="compare-content"></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript><div class="noscript" data-i18n-html="noscript.message">启用 JavaScript 以浏览交互地图，或直接查看 <a href="docs/PAPERS.md">文献目录</a>。</div></noscript>
+</body>
+</html>

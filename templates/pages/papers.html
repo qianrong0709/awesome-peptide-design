@@ -1,0 +1,20 @@
+    <section class="library-section" id="library" aria-labelledby="library-title">
+      <div class="wrap">
+        <div class="section-heading"><div><h1 id="library-title" data-i18n="papers.title">你的下一个阅读入口</h1><p data-i18n="papers.description">从研究问题出发，连接方法、证据与尚未回答的问题。</p></div><div class="view-toggle" aria-label="显示方式" data-i18n-aria-label="papers.view"><button type="button" id="view-cards" aria-pressed="true" title="卡片视图" data-i18n-title="papers.cardsView"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg><span data-i18n="papers.cards">卡片</span></button><button type="button" id="view-list" aria-pressed="false" title="列表视图" data-i18n-title="papers.listView"><svg class="icon" aria-hidden="true"><use href="#i-list"></use></svg><span data-i18n="papers.list">列表</span></button></div></div>
+        <div class="catalog-shell">
+          <aside class="sidebar" aria-label="文献筛选" data-i18n-aria-label="papers.filters">
+            <div class="sidebar-title" data-i18n="papers.topics">研究主题</div><div id="category-filters"></div>
+            <div class="sidebar-group"><label for="year-filter" data-i18n="papers.year">发表年份</label><select id="year-filter" aria-label="发表年份" data-i18n-aria-label="papers.year"><option value="" data-i18n="papers.allYears">全部年份</option></select><label for="reading-filter" data-i18n="papers.reading">核查进度</label><select id="reading-filter" aria-label="核查进度" data-i18n-aria-label="papers.reading"><option value="" data-i18n="papers.allReading">全部进度</option><option value="abstract_checked" data-i18n="papers.abstractChecked">已核对摘要</option><option value="metadata_only" data-i18n="papers.metadataChecked">已核对元数据</option><option value="fulltext_reviewed" data-i18n="papers.fulltextRead">已读全文</option></select></div>
+            <button class="saved-filter" id="saved-filter" type="button" aria-pressed="false"><span><svg class="icon" aria-hidden="true"><use href="#i-bookmark"></use></svg><span data-i18n="papers.saved">我的待读</span></span><span id="saved-count">0</span></button>
+            <button class="reset-button" id="reset-filters" type="button"><svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg><span data-i18n="papers.reset">重置全部筛选</span></button>
+          </aside>
+          <div class="catalog-main">
+            <div class="search-row"><label class="search-box"><span class="sr-only" data-i18n="papers.search">搜索论文</span><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input id="search" type="search" autocomplete="off" aria-label="搜索论文" data-i18n-aria-label="papers.search" placeholder="搜索论文、肽类、方法或 DOI…" data-i18n-placeholder="papers.searchPlaceholder"><kbd>/</kbd></label><label class="sort-label"><span class="sr-only" data-i18n="papers.sort">排序</span><select id="sort"><option value="year-desc" data-i18n="papers.yearDesc">年份 ↓</option><option value="year-asc" data-i18n="papers.yearAsc">年份 ↑</option><option value="name" data-i18n="papers.nameAsc">名称 A–Z</option></select></label></div>
+            <div class="results-toolbar"><div><span id="result-count" aria-live="polite" aria-atomic="true">正在加载…</span></div><button class="text-link" id="export-csv" type="button"><span data-i18n="papers.export">导出 CSV</span> <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></button></div>
+            <div id="active-filters" class="active-filters"></div>
+            <div class="paper-grid" id="paper-grid"></div>
+            <div class="catalog-note" data-i18n="papers.note">按正式出版年份展示；首次在线日期可在详情中查看。收录说明与阅读问题不替代全文结论。</div>
+          </div>
+        </div>
+      </div>
+    </section>

@@ -1,0 +1,642 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "systematic_search_completed": false,
+  "purpose": "Initial public literature curation for peptide design",
+  "record_count": 36,
+  "query_count": 86,
+  "queries": [
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "2024 2025 generative antimicrobial peptides language model diffusion Nature",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "2024 2025 antimicrobial peptide mining global microbiome Cell artificial intelligence",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "2023 2024 peptide design generative AI experimental validation Nature Communications",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"HydrAMP\" \"2023\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Discovery of antimicrobial peptides\" \"global microbiome\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "2025 \"antimicrobial peptides\" \"generative\" site:nature.com/articles",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "2024 \"peptide\" \"language model\" \"antimicrobial\" site:nature.com/articles",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Molecular de-extinction\" peptides 2024 Cell",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"A generative artificial intelligence approach for the discovery of antimicrobial peptides\" ",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Molecular de-extinction\" \"peptides\" \"2024\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Peptide\" \"active learning\" \"antimicrobial\" \"2025\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "site:nature.com/articles/s41467-023-36994-z \"Abstract\" \"Published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "site:pubmed.ncbi.nlm.nih.gov/38843834 \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "site:nature.com/articles/s41551-024-01201-x \"Abstract\" \"Published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Discovering highly potent antimicrobial peptides with deep generative model HydrAMP\" abstract",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Discovery of antimicrobial peptides in the global microbiome with machine learning\" abstract",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Deep-learning-enabled antibiotic discovery through molecular de-extinction\" abstract",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"AMPGen: an evolutionary information-reserved\" abstract Published",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"DLFea4AMPGen\" abstract Published",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"A Foundation Model Identifies Broad-Spectrum\" Published 2024",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"A generative artificial intelligence approach for peptide antibiotic optimization\" \"Published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Uncovering evolutionarily remote and highly potent antimicrobial peptides with protein language models\" \"Published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Discovery of potent low-toxicity antimicrobial peptides through diffusion modeling\" \"Published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"A generative artificial intelligence approach for peptide antibiotic optimization\" \"13 May 2026\" abstract",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Uncovering evolutionarily remote and highly potent antimicrobial peptides with protein language models\" \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Discovery of potent low-toxicity antimicrobial peptides through diffusion modeling\" \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"A hybrid framework of generative deep learning for antiviral peptide discovery\" \"Abstract\" \"Published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"AMPlify\" \"2022\" \"antimicrobial\" paper",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"AMP Challenge: towards a standardized\" \"Published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"A generative artificial intelligence approach for the discovery of antimicrobial peptides against multidrug-resistant bacteria\" \"Published\" \"2025\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens\" \"Abstract\" \"25 January\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"PepNet: an interpretable neural network\" \"Abstract\" \"28 September\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"AMPlify\" \"Here we introduce\" \"2022\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Deep-learning-enabled antibiotic discovery through molecular de-extinction\" \"Here\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"Uncovering evolutionarily remote\" \"HMD-AMP\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"peptide\" \"active learning\" \"antimicrobial\" \"experimental\" 2024 2025 site:nature.com/articles",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"antimicrobial peptide\" \"closed-loop\" 2025 design",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web public search; primary publisher/PubMed/arXiv/OpenReview results",
+      "query": "\"antimicrobial peptides\" \"active learning\" \"2026\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "cyclic peptide design deep learning 2024 2025 2026 RFpeptides diffusion",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "cyclic peptide permeability machine learning 2024 2025 CycPeptMPDB",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "peptide protein docking prediction 2024 2025 PepFlow PepGLAD diffusion",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"RFpeptides\" cyclic peptide design",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PepFlow\" peptide Nature Machine Intelligence",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"CycPeptMPDB\" database 2023",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"cyclic peptide\" \"design\" \"AlphaFold\" 2023 AfCycDesign",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PepGLAD\" peptide full atom design",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"cyclic peptide\" \"permeability\" \"machine learning\" 2025 2024",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PepMLM\" Nature Biotechnology 2025 peptide binders",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PepFlow\" \"Full-Atom\" \"2024\" multimodal flow matching NeurIPS",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"HFGuidedDesign\" \"2026\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PepINVENT\" peptide 2025",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"peptide\" \"benchmark\" \"docking\" \"2025\" Pep",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"peptide\" \"structure prediction\" \"2026\" \"cyclic\" deep learning",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"HFGuidedDesign\" site:pubs.rsc.org",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PEGASUS\" \"cyclic\" \"10.1021\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"Protein–peptide docking with a rational and accurate diffusion generative model\" abstract",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"Full-Atom Peptide Design with Geometric Latent Diffusion\" site:proceedings.neurips.cc/paper_files/paper/2024/hash/",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"Full-Atom Peptide Design based on Multi-modal Flow Matching\" site:proceedings.mlr.press/v235",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"Direct conformational sampling from peptide energy landscapes\" \"Published\" 2024",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"Accurate de novo design of high-affinity protein-binding macrocycles using deep learning\" \"Published:\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"Direct conformational sampling from peptide energy landscapes through hypernetwork-conditioned diffusion\" \"Published:\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"MultiCycPermea\" \"Abstract\" \"Results\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"A methodology to correctly assess the applicability domain\" \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"CycPeptMPDB: A Comprehensive Database\" \"Abstract\" 7334",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"A methodology to correctly assess the applicability domain\" \"First published\" \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"CycloPepper\" \"Abstract\" \"machine learning\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"HighFold4\" \"Abstract\" \"connectivity\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"HFGuidedDesign\" \"d6sc02631a\" \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PEGASUS\" \"5c01836\" \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"Cyclic peptide structure prediction and design using AlphaFold2\" \"Abstract\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"CycloPepper\" \"Abstract\" \"306\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"HFGuidedDesign\" \"First published\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PEGASUS: Unlocking Polarity\" \"Published Online\" \"2025\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"PEGASUS: Unlocking Polarity\" \"Abstract\" \"Here, we introduce\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search; primary publisher, proceedings or abstract index",
+      "query": "\"HighFold4\" site:academic.oup.com/bib/article/27/5",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "DRAMP 4.0 2025 2026 Nucleic Acids Research database antimicrobial peptide",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "2024 2025 peptide benchmark permeability cyclic peptides CycPeptMPDB database",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "dbAMP 2.0 updated resource antimicrobial peptides Nucleic Acids Research 2022 doi",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "peptide database PepLand 2024 2025 benchmark peptide representation learning",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "\"PepBenchmark\" \"2026\" publication",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "\"DRAMP 5.0\" \"Published\" \"2026\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "\"dbAMP 3.0\" \"Published:\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "\"PepLand\" \"Published:\" \"2025\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "\"DRAMP 4.0\" \"Published:\" \"2024\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "site:openreview.net/forum \"PepBenchmark: A Standardized Benchmark\"",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "public web search",
+      "query": "site:iclr.cc \"PepBenchmark\" 2026",
+      "time_window": "2022–2026; priority 2024–2026",
+      "result_count": null
+    }
+  ],
+  "verification_notes": [
+    "This is an initial targeted collection of public peptide-design literature, not a systematic or exhaustive review. Sequence-based functional discovery and cyclic or target-binding structural design are both covered.",
+    "Title, formal venue/status, DOI, and first online date were checked against primary publisher or PubMed metadata. Direct Nature and PubMed access sometimes failed or returned a browser check; those sources are conservatively labeled publisher_search_result or pubmed_search_result. No such index view is claimed to be full-text reading.",
+    "AMPSphere is dated by its Cell first online/article date 2024-06-05, not its 2024-07-11 issue date. APEX similarly uses first online 2024-06-11, not its July issue date.",
+    "MAC-AMP is corroborated as published in ICLR 2026 by the official OpenReview PDF search-index header and the authors’ arXiv comment. The OpenReview browser verification prevented direct reading of the conference file; its source is therefore labeled publisher_search_result, and the accessible arXiv abstract is labeled abstract_page. No formal conference DOI or first-publication date was verified, so doi and online_date remain null; arXiv submission date is not reused as conference online_date.",
+    "AMP Challenge is a published Correspondence announcing a prospective benchmark, not completed benchmark results. Its page describes a final conclusion in 2027. It has no separate abstract; reading_status is conservatively metadata_only despite checking the introductory article text.",
+    "The antiviral WGAN-GP/BiLSTM paper is included as a computational generation example. The guide does not treat classifier predictions as experimental antiviral validation.",
+    "Experiments described in abstracts have not been independently audited. All evidence_review_status values remain pending and evidence_types/evidence_locators remain empty. No clinical efficacy is inferred from preclinical reports.",
+    "Two-round candidate design, Bayesian optimization using model scores, or iterative in-silico training is not automatically classified as experimental_feedback. A strict experimental-feedback category requires source-grounded confirmation that new measurements update the next design/model round.",
+    "Only public bibliographic metadata and original short reading guides are included. No peptide sequences, operational experimental methods, private research notes, images, or downloaded full texts are embedded.",
+    "Search hit counts were not reliably exposed and are null. Some narrow URL-path queries produced irrelevant results; those are preserved in the search audit but were not used to support paper entries.",
+    "2026-12-03：本批16条均采用正式出版版本，优先2024—2026；检索属于初始策展而非系统综述完整检索。",
+    "每条仅标记摘要核对。浏览器检索结果中即使可见部分正文，也未据此升级为全文精读或证据复核；evidence_review_status均pending，证据数组留空。",
+    "Nature、RSC、ACS、Oxford等部分原站直连返回Internal Error；相应sources明确使用publisher_search_result。PMC HFGuidedDesign全文页与PubMed两篇摘要页实际打开，conference_paper两篇官方摘要页实际打开。",
+    "PepMLM正式卷期为Nature Biotechnology 44 (2026)，首次正式online为2025-08-13；year与online_date分别保留，未用2023 arXiv预印本替代正式年份。",
+    "PEGASUS正式卷期为Journal of Medicinal Chemistry 69 (2026)，ACS与PubMed核对首次online为2025-12-22；ScienceDirect组织索引曾显示2026-01-07，未采用该二级聚合日期。",
+    "PepFlow · ensembles是Abdin与Kim的Nature Machine Intelligence 2024构象集合模型；PepFlow · co-design是Li等的ICML 2024多模态flow-matching共设计工作，二者为同名不同论文。",
+    "ICML PepFlow无核实到正式DOI，doi=null，保留PMLR稳定标识和官方URL；conference online_date未知留null，未将会议举办日期或arXiv提交日期当首次正式online日期。",
+    "PepGLAD官方NeurIPS proceedings页面列出正式DOI 10.52202/079017-2379；正式online日期未列明，留null。",
+    "RFpeptides与AfCycDesign采用2025正式版，2024/2023 bioRxiv仅作为related_identifiers，不分别计数。",
+    "HFGuidedDesign于2026-06-30电子发表，PMC另列2026-08-19 collection date；online_date采用前者。",
+    "本批不含泛蛋白RFdiffusion、BindCraft或AlphaFold3方法原文；只纳入直接研究肽/环肽的方法或环肽适用域与数据评价。",
+    "不将结构置信度、对接评分、性质预测、代理测量或候选生成直接解读为已证实的亲和力、通透性、临床有效性或安全性。",
+    "未保存原文摘要、具体肽序列或实验操作；导读与阅读问题均为简短原创中英文说明。",
+    "搜索日志保留原样查询和意向年份范围2022—2026；多数查询未使用引擎硬性年份过滤，因此该范围是筛选范围，不代表数据库自动检索过滤。result_count未知为null。",
+    "Publisher and PubMed indexed metadata or abstracts were used where direct pages were inaccessible.",
+    "PepLand uses the publisher publication date 2025-08-01; the issue label and PubMed issue date differ.",
+    "PepBenchmark is indexed in the official ICLR 2026 proceedings; the exact formal online date is not verified.",
+    "DRAMP 4.0 and 5.0 are separate database-update papers, not independent experimental datasets."
+  ]
+}

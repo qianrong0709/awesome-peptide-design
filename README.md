@@ -1,2 +1,60 @@
-# awesome-peptide-design
-Peptide Design Radar · 多肽设计雷达 — bilingual literature map for AI-guided peptide design, structure, properties and evaluation.
+# Peptide Design Radar · 多肽设计雷达
+
+连接序列、结构与功能的多肽设计文献库，为持续阅读和综述写作整理研究入口。
+
+[浏览网站](https://qianrong0709.github.io/awesome-peptide-design/) · [文献目录](docs/PAPERS.md) · [结构化数据](data/papers.json) · [检索记录](data/search-log.json)
+
+首批以 **2022—2026 年**为范围，优先补充 **2024—2026 年**研究，必要时保留早期基础工作。实时收录数量和年份分布见网站与数据。目录按公开来源进行定向整理，尚不构成系统、穷尽检索；题录、摘要与全文复核状态分别记录。
+
+## 收录什么
+
+按研究任务组织七类入口：序列挖掘与候选筛选、功能与性质预测、结构与相互作用、改造与多目标优化、从头生成与条件设计、实验反馈与闭环筛选、数据资源与评价。
+
+线性肽、环肽、修饰肽、非天然残基和不同功能类型使用交叉标签。蛋白质或小蛋白研究只有在其方法和评价与多肽设计直接相关时纳入，并注明对象边界。详细标准见 [收录范围](docs/SCOPE.md)。
+
+## 网站功能
+
+- 四个独立页面：概览、文献地图、文献库、收录方法。
+- 中文 / English 切换，覆盖导航、筛选、详情、文献导读和阅读问题；支持跨语言搜索。
+- 单一墨紫主题，以丁香和柔金点缀；首页为可暂停的肽链动画，遵循系统减弱动态设置。
+- 主题与年份热图直接进入文献筛选结果。
+- 关键词、主题、年份与核查进度筛选；待读、详情、最多三篇比较及 CSV 导出。
+- 语言和待读保存在当前浏览器，无账号与云端同步。
+
+`?lang=zh` 或 `?lang=en` 可指定语言，URL 参数优先于浏览器记忆，默认中文。题名、作者、DOI 等原始书目信息保持原文。页面不加载第三方字体、CDN、跟踪脚本或远程图像；原始论文通过读者主动点击的链接访问。
+
+## 本地运行与维护
+
+需要 Python 3；生成器与服务器仅使用标准库：
+
+```sh
+python3 scripts/serve.py
+```
+
+打开 [http://127.0.0.1:8766/](http://127.0.0.1:8766/)，也可在 macOS 双击 `Start.command`。端口被占用时使用 `python3 scripts/serve.py --port 8767`。
+
+`data/papers.json` 是唯一文献数据源；页面结构在 `templates/` 维护。修改后运行：
+
+```sh
+python3 scripts/build_catalog.py
+python3 scripts/build_catalog.py --check
+python3 scripts/build_site.py
+python3 scripts/build_site.py --check
+node scripts/check_site.cjs
+```
+
+根目录 HTML、`docs/PAPERS.md` 与 `data/papers.csv` 为生成文件。网站可由 GitHub Pages 从 `main` 分支根目录托管；仓库地址为 [qianrong0709/awesome-peptide-design](https://github.com/qianrong0709/awesome-peptide-design)。
+
+## 阅读与贡献
+
+- [范围与纳入标准](docs/SCOPE.md)
+- [综述问题框架](docs/REVIEW_OUTLINE.md)
+- [检索与更新流程](docs/SEARCH_PROTOCOL.md)
+- [字段与核查状态](docs/DATA_DICTIONARY.md)
+- [模板维护指南](docs/TEMPLATE_GUIDE.md)
+- [阅读卡模板](templates/PAPER_NOTE.md)
+- [贡献说明](CONTRIBUTING.md)
+
+每篇文献指定一个主类，其他任务、肽类与模型使用标签。预印本和正式版本合并关联；资源的更新论文可以分别记录，但不据此增加独立数据集数量。证据“待复核”表示尚未提取相应证据，不能解读为论文没有实验。
+
+热图描述本库收录分布，不能推断整个领域的研究数量。正式引用前仍需核对作者、卷期页码与版本。仓库仅保存公开题录、来源链接和简短原创导读；论文图文版权归原作者和出版方。未公开研究、实验数据、私人阅读笔记与全文 PDF 保存在站点目录以外的本机位置。
