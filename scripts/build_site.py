@@ -97,7 +97,7 @@ def render_pages():
             nav_links=navigation(page_id),
             page_content=content,
             page_overlays=overlays,
-            hero_script='  <script src="assets/hero.js?v=20261203-p1" defer></script>\n' if page_id == "home" else "",
+            hero_script='  <script src="assets/peptide-structure.js?v=20261203-p2" defer></script>\n<script src="assets/hero.js?v=20261203-p2" defer></script>\n' if page_id == "home" else "",
         )
     return rendered
 
@@ -128,7 +128,7 @@ def validate_pages(rendered):
                 raise ValueError(f"{filename}: primary navigation active state is incorrect")
             if link.get("aria-current") != ("page" if is_current else None):
                 raise ValueError(f"{filename}: primary navigation aria-current is incorrect")
-        expected_scripts = SHARED_SCRIPTS + (["assets/hero.js"] if page_id == "home" else [])
+        expected_scripts = SHARED_SCRIPTS + (["assets/peptide-structure.js", "assets/hero.js"] if page_id == "home" else [])
         if page.scripts != expected_scripts:
             raise ValueError(f"{filename}: unexpected script order or non-home hero script")
 

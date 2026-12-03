@@ -12,7 +12,7 @@
 | `assets/i18n.js` | 双语静态文案、语言记忆、页面标题和描述 |
 | `assets/catalog-core.js` / `assets/app.js` | 搜索、筛选、热图、详情、比较、待读与导出 |
 | `assets/styles.css` | 固定墨紫、丁香、柔金主题及响应式样式 |
-| `assets/hero.js` | 本地 Canvas 肽链与环形节点动画 |
+| `assets/hero.js` | 本地 Canvas 三维主链表面动画 |
 | `templates/site-shell.html` | 共用 head、图标、导航、语言按钮与页脚 |
 | `templates/pages/` | 概览、地图、文献库、收录方法四页内容及文献库对话框 |
 | `scripts/build_site.py` | 页面元信息、模板组合与静态结构检查 |
@@ -51,7 +51,7 @@ python3 scripts/serve.py
 
 四页 `body[data-page]` 分别为 `home`、`map`、`papers`、`about`；每页保留唯一 `main#main-content`、主标题、真实 HTML 导航和正确的 `aria-current`。共用 shell 按顺序加载配置、双语、数据核心和应用脚本，仅首页加载动画。
 
-当前只有 `data-theme="orchid"` 一种主题。主背景为 `#17131f`，卡片为 `#231c30`，正文为 `#f2edf6`，丁香为 `#d3b2f0`，柔金为 `#e1c18d`。肽链与环形节点是独立绘制的抽象构成，页面不依赖外部结构或素材。
+当前只有 `data-theme="orchid"` 一种主题。主背景为 `#17131f`，卡片为 `#231c30`，正文为 `#f2edf6`，丁香为 `#d3b2f0`，柔金为 `#e1c18d`。首页基于公开 PDB 1L2Y 的第一套 NMR 坐标绘制带状主链，坐标已保存在本地 `assets/peptide-structure.js`。结构保持固定，只作整体旋转；这不是分子动力学、折叠过程或结构预测。页面不依赖远程结构请求。
 
 保留动画暂停按钮、系统减弱动态、不可见与离屏暂停、30fps 绘制限制及设备像素比上限。改动时同时验证静止画面和移动端布局。
 

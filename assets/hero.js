@@ -1,17 +1,15 @@
-/* A local, abstract peptide motif: an open backbone and a cyclic path. */
+/* A shaded backbone surface from public PDB 1L2Y, chain A, NMR model 1.
+ * The coordinates stay fixed; the camera rotates. This is not a folding or MD simulation. */
 (function () {
   'use strict';
-
   var canvas = document.getElementById('space-canvas');
   if (!canvas) return;
   var root = document.documentElement;
   var motionToggle = document.getElementById('motion-toggle');
   var canvasUnavailable = false;
-
   function label(zh, en) {
     return window.RadarI18n && window.RadarI18n.lang() === 'en' ? en : zh;
   }
-
   function unavailable() {
     canvasUnavailable = true;
     canvas.setAttribute('data-canvas-unavailable', 'true');
@@ -23,164 +21,108 @@
     motionToggle.title = label('当前浏览器无法绘制动态。', 'This browser cannot draw the animation.');
   }
   window.addEventListener('radar-language-change', function () {
-    if (canvasUnavailable) unavailable();
-    else updateMotionControl();
+    if (canvasUnavailable) unavailable(); else updateMotionControl();
   });
-
   var ctx;
   try { ctx = canvas.getContext('2d', { alpha: true }); }
   catch (_) { unavailable(); return; }
-  if (!ctx) { unavailable(); return; }
+  if (!ctx || !window.PEPTIDE_STRUCTURE) { unavailable(); return; }
 
-  var TAU = Math.PI * 2;
-  var palette = {
-    lilac: [211, 178, 240],
-    gold: [225, 193, 141],
-    rose: [188, 137, 180],
-    ivory: [242, 237, 246]
-  };
-  var width = 0;
-  var height = 0;
-  var scale = 0;
-  var dpr = 1;
-  var frame = 0;
-  var previousTime = null;
-  var renderBudget = 0;
-  var renderInterval = 1 / 30;
-  var elapsed = 0;
-  var inView = true;
-  var userPaused = false;
+  var width = 0, height = 0, scale = 0, dpr = 1, frame = 0;
+  var previousTime = null, renderBudget = 0, renderInterval = 1 / 30, elapsed = 0;
+  var inView = true, userPaused = false;
   var pointer = { x: 0, y: 0, targetX: 0, targetY: 0 };
   var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
   var pointerQuery = window.matchMedia('(hover: hover) and (pointer: fine)');
   var reducedMotion = motionQuery.matches;
-
-  function rgba(color, alpha) {
-    return 'rgba(' + color.join(',') + ',' + alpha + ')';
+  var TAU = Math.PI * 2;
+  function add(a,b) { return [a[0]+b[0],a[1]+b[1],a[2]+b[2]]; }
+  function sub(a,b) { return [a[0]-b[0],a[1]-b[1],a[2]-b[2]]; }
+  function mul(a,s) { return [a[0]*s,a[1]*s,a[2]*s]; }
+  function dot(a,b) { return a[0]*b[0]+a[1]*b[1]+a[2]*b[2]; }
+  function cross(a,b) { return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]; }
+  function unit(a) { return mul(a,1/(Math.hypot(a[0],a[1],a[2])||1)); }
+  function mix(a,b,t) { return a.map(function(v,i){return v+(b[i]-v)*t;}); }
+  function smooth(a,b,x) { var t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t); }
+  function spline(points,t) {
+    var position=Math.min(points.length-1,Math.max(0,t*(points.length-1)));
+    var i=Math.min(points.length-2,Math.floor(position)), u=position-i;
+    var p0=points[Math.max(0,i-1)],p1=points[i],p2=points[i+1],p3=points[Math.min(points.length-1,i+2)];
+    return p1.map(function(v,k){return 0.5*((2*v)+(-p0[k]+p2[k])*u+(2*p0[k]-5*v+4*p2[k]-p3[k])*u*u+(-p0[k]+3*v-3*p2[k]+p3[k])*u*u*u);});
   }
-  function transform(p, yaw, tilt) {
-    var x = p.x * Math.cos(yaw) + p.z * Math.sin(yaw);
-    var z = -p.x * Math.sin(yaw) + p.z * Math.cos(yaw);
-    var y = p.y * Math.cos(tilt) - z * Math.sin(tilt);
-    z = p.y * Math.sin(tilt) + z * Math.cos(tilt);
-    var perspective = 5.8 / (5.8 - z);
-    return {
-      x: width * 0.5 + x * scale * perspective,
-      y: height * 0.47 + y * scale * perspective,
-      z: z,
-      perspective: perspective,
-      depth: Math.max(0, Math.min(1, (z + 1.6) / 3.2))
-    };
-  }
-  function turn(p, angle) {
-    return { x: p.x * Math.cos(angle) - p.y * Math.sin(angle), y: p.x * Math.sin(angle) + p.y * Math.cos(angle), z: p.z };
-  }
-  function backboneAt(t) {
-    return turn({ x: (t - 0.5) * 2.9, y: Math.sin(t * TAU * 1.8 + 0.2) * 0.46 - 0.15,
-      z: Math.cos(t * TAU * 1.8 + 0.2) * 0.48 }, -0.45);
-  }
-  function ringAt(t) {
-    var angle = t * TAU;
-    return { x: 0.54 + Math.cos(angle) * 0.58, y: 0.66 + Math.sin(angle) * 0.40,
-      z: -0.25 + Math.sin(angle) * 0.34 };
-  }
-
-  // Deterministic geometry is created once; no molecular data or assets are fetched.
-  var backbone = [];
-  var ring = [];
-  var branches = [];
-  var dust = [];
-  for (var n = 0; n <= 42; n += 1) backbone.push(backboneAt(n / 42));
-  for (var r = 0; r < 16; r += 1) ring.push(ringAt(r / 16));
-  for (var b = 3; b < 41; b += 5) {
-    var t = b / 42;
-    var base = backbone[b];
-    var direction = turn({ x: 0.045, y: Math.sin(t * TAU * 1.8 + 0.2) * 0.22, z: Math.cos(t * TAU * 1.8 + 0.2) * 0.22 }, -0.45);
-    branches.push({ base: base, tip: { x: base.x + direction.x, y: base.y + direction.y, z: base.z + direction.z } });
-  }
-  for (var d = 0; d < 50; d += 1) {
-    var a = d * 2.399963;
-    var radius = 0.8 + (d % 7) * 0.12;
-    dust.push({ x: Math.cos(a) * radius * 1.06, y: Math.sin(a) * radius * 0.83,
-      z: Math.sin(d * 1.37) * 0.5, size: d % 6 === 0 ? 1.5 : 0.8 });
-  }
-
-  function bead(p, color, radius, alpha, halo) {
-    if (halo) {
-      ctx.fillStyle = rgba(color, alpha * 0.045);
-      ctx.beginPath(); ctx.arc(p.x, p.y, radius * 4.2, 0, TAU); ctx.fill();
-      ctx.fillStyle = rgba(color, alpha * 0.10);
-      ctx.beginPath(); ctx.arc(p.x, p.y, radius * 2.2, 0, TAU); ctx.fill();
+  var structure=window.PEPTIDE_STRUCTURE;
+  var center=structure.ca.reduce(function(a,b){return add(a,b);},[0,0,0]).map(function(v){return v/structure.ca.length;});
+  var backbone=structure.ca.map(function(p){return sub(p,center);});
+  var carbonyl=structure.oxygen.map(function(p){return sub(p,center);});
+  var vertices=[],normals=[],faces=[],centers=[];
+  var steps=304, sides=12;
+  var previousWidth=null;
+  for(var i=0;i<=steps;i+=1) {
+    var t=i/steps,p=spline(backbone,t);
+    var tangent=unit(sub(spline(backbone,Math.min(1,t+0.001)),spline(backbone,Math.max(0,t-0.001))));
+    var oxygenDirection=sub(spline(carbonyl,t),p);
+    var ribbonWidth=unit(sub(oxygenDirection,mul(tangent,dot(tangent,oxygenDirection))));
+    if(previousWidth) {
+      // Transport the previous frame before gently aligning it with carbonyl orientation.
+      var transported=unit(sub(previousWidth,mul(tangent,dot(tangent,previousWidth))));
+      if(dot(transported,ribbonWidth)<0) ribbonWidth=mul(ribbonWidth,-1);
+      ribbonWidth=unit(mix(transported,ribbonWidth,0.16));
     }
-    ctx.fillStyle = rgba(color, alpha);
-    ctx.beginPath(); ctx.arc(p.x, p.y, radius, 0, TAU); ctx.fill();
-    if (radius > 2.3) {
-      ctx.fillStyle = rgba(palette.ivory, alpha * 0.65);
-      ctx.beginPath(); ctx.arc(p.x - radius * 0.18, p.y - radius * 0.23, radius * 0.30, 0, TAU); ctx.fill();
+    previousWidth=ribbonWidth;
+    var ribbonNormal=unit(cross(tangent,ribbonWidth));
+    var helix=1-smooth(0.38,0.50,t);
+    var endTaper=0.35+0.65*Math.min(smooth(0,0.04,t),1-smooth(0.96,1,t));
+    var halfWidth=(0.43+0.82*helix)*endTaper;
+    var thickness=(0.34-0.16*helix)*endTaper;
+    centers.push(p);
+    for(var j=0;j<sides;j+=1) {
+      var a=j*TAU/sides,co=Math.cos(a),si=Math.sin(a);
+      vertices.push(add(p,add(mul(ribbonWidth,co*halfWidth),mul(ribbonNormal,si*thickness))));
+      normals.push(unit(add(mul(ribbonWidth,co/halfWidth),mul(ribbonNormal,si/thickness))));
     }
   }
-  function segment(a, b, color, alpha, lineWidth) {
-    ctx.lineWidth = lineWidth;
-    ctx.strokeStyle = rgba(color, alpha);
-    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  for(var row=0;row<steps;row+=1) for(var side=0;side<sides;side+=1) {
+    var next=(side+1)%sides;
+    faces.push({ids:[row*sides+side,row*sides+next,(row+1)*sides+next,(row+1)*sides+side],t:(row+0.5)/steps});
   }
-
+  var modelRadius=Math.max.apply(null,vertices.map(function(p){return Math.hypot(p[0],p[1],p[2]);}));
+  var light=unit([-0.4,-0.65,1]);
+  function rotate(p,yaw,pitch) {
+    var roll=-0.34,rx=p[0]*Math.cos(roll)-p[1]*Math.sin(roll),ry=p[0]*Math.sin(roll)+p[1]*Math.cos(roll);
+    var x=rx*Math.cos(yaw)+p[2]*Math.sin(yaw),z=-rx*Math.sin(yaw)+p[2]*Math.cos(yaw);
+    return [x,ry*Math.cos(pitch)-z*Math.sin(pitch),ry*Math.sin(pitch)+z*Math.cos(pitch)];
+  }
   function drawScene() {
-    if (!width || !height) return;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, width, height);
-    ctx.lineCap = 'round';
-    var yaw = 0.22 + elapsed * 0.052 + pointer.x * 0.17;
-    var tilt = -0.1 + pointer.y * 0.11;
-    var glow = ctx.createRadialGradient(width * 0.5, height * 0.47, 0, width * 0.5, height * 0.47, scale * 1.65);
-    glow.addColorStop(0, rgba(palette.lilac, 0.045));
-    glow.addColorStop(0.65, rgba(palette.rose, 0.018));
-    glow.addColorStop(1, rgba(palette.lilac, 0));
-    ctx.fillStyle = glow; ctx.fillRect(0, 0, width, height);
-
-    dust.forEach(function (point) {
-      var p = transform(point, yaw * 0.2, tilt);
-      bead(p, point.size > 1 ? palette.gold : palette.lilac, point.size, 0.10 + p.depth * 0.13, false);
+    if(!width||!height) return;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,width,height);
+    var yaw=0.36+Math.sin(elapsed*(TAU/48))*0.46+pointer.x*0.12;
+    var pitch=-0.36+Math.sin(elapsed*(TAU/64))*0.10+pointer.y*0.08;
+    var projected=vertices.map(function(p){
+      var r=rotate(p,yaw,pitch),perspective=1/(1-r[2]/(modelRadius*7));
+      return {x:width*0.5+r[0]*scale*perspective,y:height*0.45+r[1]*scale*perspective,z:r[2]};
     });
-
-    // Paint bonds and nodes from back to front so depth stays clear while rotating.
-    var paths = [
-      { nodes: backbone.map(function (p) { return transform(p, yaw, tilt); }), color: palette.lilac, closed: false },
-      { nodes: ring.map(function (p) { return transform(p, yaw * 0.58 - 0.2, tilt + 0.15); }), color: palette.gold, closed: true }
-    ];
-    var layers = [];
-    paths.forEach(function (path, pathIndex) {
-      path.nodes.forEach(function (p, i) {
-        var next = path.nodes[i + 1] || (path.closed ? path.nodes[0] : null);
-        if (next) layers.push({ z: (p.z + next.z) * 0.5, a: p, b: next, color: path.color, line: true, cyclic: path.closed });
-        layers.push({ z: p.z, point: p, color: pathIndex === 0 && (i === 0 || i === 42) ? palette.gold : path.color,
-          end: !path.closed && (i === 0 || i === 42), cyclic: path.closed, highlight: i % 7 === 0 });
-      });
+    var rotatedNormals=normals.map(function(p){return rotate(p,yaw,pitch);});
+    var ordered=faces.map(function(f){return {face:f,z:f.ids.reduce(function(sum,id){return sum+projected[id].z;},0)/4};});
+    ordered.sort(function(a,b){return a.z-b.z;});
+    ctx.lineJoin='round';
+    ordered.forEach(function(item){
+      var f=item.face,normal=unit(f.ids.reduce(function(sum,id){return add(sum,rotatedNormals[id]);},[0,0,0]));
+      var diffuse=Math.max(0,dot(normal,light));
+      var rim=Math.pow(1-Math.abs(normal[2]),3)*0.11;
+      var specular=Math.pow(Math.max(0,dot(normal,unit([-0.2,-0.3,1]))),22)*0.25;
+      var depth=0.85+0.15*(item.z/modelRadius+1)/2;
+      var brightness=(0.32+diffuse*0.64+rim)*depth;
+      var gold=smooth(0.60,0.82,f.t);
+      var color=mix([205,162,235],[224,192,137],gold).map(function(v){return Math.min(255,Math.round(v*brightness+255*specular));});
+      ctx.fillStyle='rgb('+color.join(',')+')';
+      ctx.strokeStyle=ctx.fillStyle;
+      ctx.lineWidth=0.45;
+      ctx.beginPath();
+      f.ids.forEach(function(id,k){var p=projected[id];if(k)ctx.lineTo(p.x,p.y);else ctx.moveTo(p.x,p.y);});
+      ctx.closePath();ctx.fill();ctx.stroke();
     });
-    branches.forEach(function (branch) {
-      var a = transform(branch.base, yaw, tilt);
-      var b = transform(branch.tip, yaw, tilt);
-      layers.push({ z: (a.z + b.z) * 0.5, a: a, b: b, color: palette.rose, line: true, branch: true });
-      layers.push({ z: b.z, point: b, color: palette.rose, branch: true });
-    });
-    layers.sort(function (a, b) { return a.z - b.z; });
-    layers.forEach(function (layer) {
-      if (layer.line) {
-        var depth = (layer.a.depth + layer.b.depth) * 0.5;
-        segment(layer.a, layer.b, layer.color, layer.branch ? 0.23 : 0.18 + depth * 0.42, layer.branch ? 0.85 : 1.35);
-      } else {
-        var p = layer.point;
-        var radius = (layer.branch ? 1.65 : layer.end ? 4.2 : layer.cyclic ? 2.9 : 3.2) * p.perspective;
-        bead(p, layer.color, radius, (layer.branch ? 0.24 : 0.35) + p.depth * 0.53, layer.end || layer.highlight);
-      }
-    });
-
-    // One restrained highlight follows the open path without changing its geometry.
-    var progress = (elapsed * 0.025 + 0.28) % 1;
-    var active = transform(backboneAt(progress), yaw, tilt);
-    bead(active, palette.ivory, 2.3 * active.perspective, 0.64, true);
   }
-
   function canAnimate() {
     return !userPaused && !reducedMotion && inView && !document.hidden && width > 0 && height > 0;
   }
@@ -238,7 +180,7 @@
     width = Math.max(0, rect.width);
     height = Math.max(0, rect.height);
     dpr = Math.min(window.devicePixelRatio || 1, 2);
-    scale = Math.min(width / 3.65, height / 2.85);
+    scale = Math.min(width, height * 0.94) / (modelRadius * 2.60);
     var pixelWidth = Math.round(width * dpr);
     var pixelHeight = Math.round(height * dpr);
     if (canvas.width !== pixelWidth) canvas.width = pixelWidth;
