@@ -53,13 +53,13 @@ for (const [filename, [pageName, mainId]] of Object.entries(pages)) {
     if (match[1].startsWith('data:')) continue;
     const target = new URL(match[1].replace(/&amp;/g, '&'), 'http://local.test/' + filename);
     if (target.origin !== 'http://local.test') {
-      assert.equal(target.href, 'https://github.com/qianrong0709/awesome-peptide-design', 'Only the explicit repository link is external');
+      assert.ok(['https://github.com/qianrong0709/awesome-peptide-design', 'https://www.rcsb.org/structure/2MGO'].includes(target.href), 'Only explicit repository and structure source links are external');
       continue;
     }
     assert.ok(fs.existsSync(path.join(root, decodeURIComponent(target.pathname))), 'Missing local asset: ' + match[1]);
   }
-  assert.equal(html.includes('src="assets/hero.js?v=20261203-p2"'), pageName === 'home', 'Only home loads peptide animation');
-  assert.equal(html.includes('src="assets/peptide-structure.js?v=20261203-p2"'), pageName === 'home', 'Only home loads the local structure');
+  assert.equal(html.includes('src="assets/hero.js?v=20261203-p3"'), pageName === 'home', 'Only home loads peptide animation');
+  assert.equal(html.includes('src="assets/peptide-structure.js?v=20261203-p3"'), pageName === 'home', 'Only home loads the local structure');
   if (pageName !== 'home') assert.ok(!html.includes('id="home"'), 'Home content is not hidden in subpages');
 }
 console.log('OK: catalogue operations, four static pages, native links, page identity and local assets.');

@@ -1,0 +1,67 @@
+/* Standalone local homepage panel. Prefix all styles to avoid the catalogue UI. */
+.year-panel {
+  --year-paper: var(--paper, #17131f);
+  --year-ink: var(--ink, #f2edf6);
+  --year-muted: var(--muted, #c2b6cd);
+  --year-line: var(--line, #493b56);
+  --year-action: var(--action, #d3b2f0);
+  width: 100%; height: 420px; padding: 8px 8px 0;
+  display: grid; grid-template-rows: auto minmax(90px, 1fr) auto auto auto; gap: 10px;
+  color: var(--year-ink); font: inherit;
+}
+.year-panel[hidden] { display: none !important; }
+.year-panel *, .year-panel *::before, .year-panel *::after { box-sizing: border-box; }
+.year-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.year-panel-header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.year-current { display: flex; align-items: baseline; gap: 12px; }
+.year-current strong { font-family: inherit; font-size: 27px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.year-current>span { font-size: 13px; color: var(--year-muted); }
+.year-scope { color: var(--year-muted); font-size: 12px; }
+.year-plot { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: stretch; gap: clamp(8px, 3vw, 24px); border-bottom: 1px solid var(--year-line); }
+.year-plot-button { display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 0; min-height: 90px; padding: 0 5px 8px; border: 0; background: none; color: var(--year-muted); cursor: pointer; font: inherit; text-align: center; }
+.year-plot-count { display: block; height: 19px; font-size: 12px; line-height: 19px; font-variant-numeric: tabular-nums; }
+.year-plot-track { position: relative; display: block; flex: 1; width: min(100%, 54px); min-height: 42px; }
+.year-plot-fill { position: absolute; display: flex; flex-direction: column-reverse; inset: 0; overflow: hidden; border-radius: 3px 3px 0 0; transform-origin: center bottom; transform: scaleY(var(--year-share, 0)); opacity: .42; transition: opacity 160ms ease; }
+.year-plot-segment { display: block; flex: var(--year-part, 0) 0 0; min-height: 0; background: var(--year-color, var(--year-action)); }
+.year-plot-year { display: block; font-size: 12px; line-height: 18px; font-variant-numeric: tabular-nums; }
+.year-plot-button[aria-pressed="true"] { color: var(--year-ink); }
+.year-plot-button[aria-pressed="true"] .year-plot-fill { opacity: 1; }
+.year-plot-button[aria-pressed="true"] .year-plot-year { color: var(--year-action); }
+.year-topics { display: flex; flex-wrap: wrap; gap: 3px 12px; min-height: 35px; align-content: start; }
+.year-topic { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; color: var(--year-muted); font-size: 11px; line-height: 15px; }
+.year-topic i { flex: none; width: 5px; height: 5px; border-radius: 1px; background: var(--year-color, var(--year-action)); }
+.year-topic[data-count="0"] { opacity: .45; }
+.year-topic-count { font-variant-numeric: tabular-nums; color: var(--year-ink); }
+.year-reading { display: flex; flex-direction: column; min-height: 78px; border-top: 1px solid var(--year-line); }
+.year-reading-link { display: flex; align-items: center; justify-content: space-between; min-height: 39px; gap: 12px; border-bottom: 1px solid var(--year-line); color: var(--year-ink); text-decoration: none; }
+.year-reading-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+.year-reading-meta { color: var(--year-muted); font-size: 11px; white-space: nowrap; }
+.year-reading-empty { display: flex; align-items: center; min-height: 39px; color: var(--year-muted); font-size: 12px; margin: 0; }
+.year-panel-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.year-play { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 3px; border: 0; background: none; color: var(--year-action); cursor: pointer; font: inherit; font-size: 12px; }
+.year-play:disabled { opacity: .5; cursor: default; }
+.year-play-icon { display: inline-block; width: 12px; font-size: 10px; line-height: 1; text-align: center; }
+.year-all { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 3px; color: var(--year-muted); text-decoration: none; font-size: 12px; }
+.year-panel :is(button,a):focus-visible { outline: 2px solid var(--focus, #e1c18d); outline-offset: 3px; border-radius: 2px; }
+@media (hover: hover) and (pointer: fine) {
+  .year-plot-button:hover .year-plot-fill { opacity: .8; }
+  .year-plot-button[aria-pressed="true"]:hover .year-plot-fill { opacity: 1; }
+  .year-reading-link:hover .year-reading-name, .year-all:hover { color: var(--year-action); }
+}
+@media (max-width: 600px) {
+  .year-panel { height: 340px; padding: 0; gap: 6px; }
+  .year-current strong { font-size: 24px; }
+  .year-current>span, .year-scope { font-size: 11px; }
+  .year-plot { gap: 12px; }
+  .year-plot-button { padding-inline: 2px; }
+  .year-topics { gap: 2px 9px; min-height: 31px; }
+  .year-topic { font-size: 10px; line-height: 14px; gap: 4px; }
+  .year-reading { min-height: 72px; }
+  .year-reading-link { min-height: 36px; gap: 8px; }
+  .year-reading-name { font-size: 12px; }
+  .year-reading-meta { font-size: 10px; }
+  .year-play, .year-all { min-height: 36px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .year-plot-fill { transition: none; }
+}

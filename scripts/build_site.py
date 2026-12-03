@@ -97,7 +97,7 @@ def render_pages():
             nav_links=navigation(page_id),
             page_content=content,
             page_overlays=overlays,
-            hero_script='  <script src="assets/peptide-structure.js?v=20261203-p2" defer></script>\n<script src="assets/hero.js?v=20261203-p2" defer></script>\n' if page_id == "home" else "",
+            hero_script='  <script src="assets/vendor/3Dmol-min.js?v=20261203-p3" defer></script>\n  <script src="assets/peptide-structure.js?v=20261203-p3" defer></script>\n<script src="assets/hero.js?v=20261203-p3" defer></script>\n  <script src="assets/year-panel.js?v=20261203-p3" defer></script>\n  <script src="assets/exhibit.js?v=20261203-p3" defer></script>\n' if page_id == "home" else "",
         )
     return rendered
 
@@ -128,15 +128,15 @@ def validate_pages(rendered):
                 raise ValueError(f"{filename}: primary navigation active state is incorrect")
             if link.get("aria-current") != ("page" if is_current else None):
                 raise ValueError(f"{filename}: primary navigation aria-current is incorrect")
-        expected_scripts = SHARED_SCRIPTS + (["assets/peptide-structure.js", "assets/hero.js"] if page_id == "home" else [])
+        expected_scripts = SHARED_SCRIPTS + (["assets/vendor/3Dmol-min.js", "assets/peptide-structure.js", "assets/hero.js", "assets/year-panel.js", "assets/exhibit.js"] if page_id == "home" else [])
         if page.scripts != expected_scripts:
             raise ValueError(f"{filename}: unexpected script order or non-home hero script")
 
         for tag, reference, attributes in page.references:
             url = urlsplit(reference)
             if url.scheme or url.netloc:
-                approved_github = "https://github.com/qianrong0709/awesome-peptide-design"
-                if (tag == "a" and reference == approved_github
+                approved_links = {"https://github.com/qianrong0709/awesome-peptide-design", "https://www.rcsb.org/structure/2MGO"}
+                if (tag == "a" and reference in approved_links
                         and attributes.get("target") == "_blank"
                         and "noopener" in attributes.get("rel", "").split()):
                     continue
@@ -155,7 +155,7 @@ def validate_pages(rendered):
                 raise ValueError(f"{filename}: legacy single-page navigation: {reference}")
 
         required = {
-            "home": {"home", "hero-stats", "space-canvas", "motion-toggle"},
+            "home": {"home", "hero-stats", "peptide-viewer", "motion-toggle"},
             "map": {"landscape", "heatmap", "topic-grid"},
             "papers": {"library", "paper-grid", "compare-tray", "detail-dialog", "compare-dialog", "toast"},
             "about": {"method", "about"},

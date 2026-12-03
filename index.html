@@ -8,13 +8,17 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>多肽设计雷达 · Peptide Design Radar</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <script src="assets/site-config.js?v=20261203-p2"></script>
-  <script src="assets/i18n.js?v=20261203-p2"></script>
-  <link rel="stylesheet" href="assets/styles.css?v=20261203-p2">
-  <script src="assets/catalog-core.js?v=20261203-p2" defer></script>
-  <script src="assets/app.js?v=20261203-p2" defer></script>
-  <script src="assets/peptide-structure.js?v=20261203-p2" defer></script>
-<script src="assets/hero.js?v=20261203-p2" defer></script>
+  <script src="assets/site-config.js?v=20261203-p3"></script>
+  <script src="assets/i18n.js?v=20261203-p3"></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261203-p3">
+  <link rel="stylesheet" href="assets/year-panel.css?v=20261203-p3">
+  <script src="assets/catalog-core.js?v=20261203-p3" defer></script>
+  <script src="assets/app.js?v=20261203-p3" defer></script>
+  <script src="assets/vendor/3Dmol-min.js?v=20261203-p3" defer></script>
+  <script src="assets/peptide-structure.js?v=20261203-p3" defer></script>
+<script src="assets/hero.js?v=20261203-p3" defer></script>
+  <script src="assets/year-panel.js?v=20261203-p3" defer></script>
+  <script src="assets/exhibit.js?v=20261203-p3" defer></script>
 </head>
 <body data-page="home">
   <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="i-peptide" viewBox="0 0 24 24"><path d="m5 16 4-9 6 10 4-9"/><circle cx="5" cy="16" r="2"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/><circle cx="19" cy="8" r="2"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6Z"/></symbol><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4Z"/></symbol><symbol id="i-bookmark-filled" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4Z" fill="currentColor"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 7a7 7 0 0 1 11.6-1L20 9M4 15l2.3 3A7 7 0 0 0 18 17"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h9a4 4 0 0 1 0 8H8a4 4 0 0 0 0 8"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 15h8"/></symbol><symbol id="i-loop" viewBox="0 0 24 24"><path d="m17 3 4 4-4 4M7 21l-4-4 4-4M21 7H9a6 6 0 0 0-6 6M3 17h12a6 6 0 0 0 6-6"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 3v17h17M8 15v-4m5 4V7m5 8V4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h1m-1 7h1m-1 7h1"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol></defs></svg>
@@ -36,9 +40,33 @@
           <div class="hero-actions"><a class="button button-mint" href="papers.html"><span data-i18n="home.explore">开始探索文献</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a><a class="button button-dark" href="map.html"><span data-i18n="home.map">查看文献地图</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a></div>
           <div class="hero-topics"><span data-i18n="home.representation">序列</span><i>—</i><span data-i18n="home.generation">结构</span><i>—</i><span data-i18n="home.exploration">功能</span><i>—</i><span data-i18n="home.feedback">设计</span></div>
         </div>
-        <div class="space-visual">
-          <canvas id="space-canvas" aria-hidden="true"></canvas>
-          <div class="visual-bottom"><button id="motion-toggle" type="button" aria-pressed="false">暂停动态</button></div>
+        <div class="space-visual molecular-exhibit">
+          <div class="exhibit-tabs" role="tablist" aria-label="首页展示" data-i18n-aria-label="exhibit.tabs">
+            <button type="button" role="tab" id="molecule-tab" aria-controls="molecule-panel" aria-selected="true" data-exhibit="molecule" data-i18n="exhibit.molecule">分子结构</button>
+            <button type="button" role="tab" id="research-tab" aria-controls="peptide-year-panel" aria-selected="false" tabindex="-1" data-exhibit="research" data-i18n="exhibit.research">研究进展</button>
+          </div>
+          <section class="molecule-panel" id="molecule-panel" role="tabpanel" aria-labelledby="molecule-tab">
+            <div class="molecule-heading"><div><h2 data-i18n="exhibit.name">催产素</h2><p>Oxytocin <span aria-hidden="true">·</span> <span data-i18n="exhibit.residues">9 个残基</span></p></div><a href="https://www.rcsb.org/structure/2MGO" target="_blank" rel="noopener">PDB 2MGO <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a></div>
+            <div class="molecule-stage" id="peptide-viewer" role="img" aria-label="催产素三维原子结构，可拖动旋转" data-i18n-aria-label="exhibit.viewer"><p class="molecule-fallback" id="molecule-status" data-i18n="exhibit.loading">正在载入分子结构…</p></div>
+            <div class="molecule-toolbar"><div class="molecule-styles" role="group" aria-label="分子显示方式" data-i18n-aria-label="exhibit.styles"><button type="button" data-molecule-style="sticks" aria-pressed="true" data-i18n="exhibit.sticks">球棍</button><button type="button" data-molecule-style="spheres" aria-pressed="false" data-i18n="exhibit.spheres">空间填充</button></div><button id="motion-toggle" type="button" aria-pressed="false">暂停旋转</button></div>
+            <div class="molecule-caption"><p id="molecule-hint" data-i18n="exhibit.hint">拖动旋转，滚轮缩放</p><div class="element-key" aria-label="元素颜色" data-i18n-aria-label="exhibit.elements"><span><i style="--element:#d7d5de"></i>C</span><span><i style="--element:#6e9ce8"></i>N</span><span><i style="--element:#e67d76"></i>O</span><span><i style="--element:#e5bf65"></i>S</span></div></div>
+          </section>
+          <section class="year-panel" id="peptide-year-panel" role="tabpanel" aria-labelledby="research-tab" hidden>
+  <h2 class="year-sr-only" id="year-panel-title">按年份浏览本库文献</h2>
+  <header class="year-panel-header">
+    <div class="year-current"><strong id="year-current">2026</strong><span id="year-current-count">—</span></div>
+    <span class="year-scope" id="year-scope">本库收录</span>
+  </header>
+  <div class="year-plot" id="year-plot" role="group" aria-label="选择发表年份"></div>
+  <div class="year-topics" id="year-topics" aria-label="所选年份的主题分布"></div>
+  <div class="year-reading" id="year-reading" aria-label="阅读入口"></div>
+  <footer class="year-panel-footer">
+    <button class="year-play" id="year-play" type="button" aria-pressed="false" disabled><span class="year-play-icon" aria-hidden="true">▶</span><span id="year-play-label">播放年份</span></button>
+    <a class="year-all" id="year-all" href="papers.html?year=2026">查看这一年 <span aria-hidden="true">↗</span></a>
+  </footer>
+  <p class="year-sr-only" id="year-panel-status" role="status" aria-live="polite"></p>
+</section>
+
         </div>
         <div class="hero-stats" id="hero-stats" aria-label="文献库统计" data-i18n-aria-label="home.stats"><div><strong>—</strong><span data-i18n="home.paperCount">收录文献</span></div><div><strong>07</strong><span data-i18n="home.dimensions">研究维度</span></div><div><strong>—</strong><span data-i18n="home.years">发表年份跨度</span></div><div><strong>—</strong><span data-i18n="home.updated">最近核对</span></div></div>
       </div>
