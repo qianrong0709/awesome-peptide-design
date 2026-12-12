@@ -35,7 +35,7 @@ PAGE_SCRIPTS = {
     "reviews": ["assets/reviews.js"],
 }
 PAGE_STYLES = {"atlas": ["assets/atlas.css"], "reviews": ["assets/reviews.css"]}
-VERSION = "20261212-p4"
+VERSION = "20261212-p5"
 
 def page_assets(page_id):
     styles = [f'  <link rel="stylesheet" href="{path}?v={VERSION}">' for path in PAGE_STYLES.get(page_id, [])]

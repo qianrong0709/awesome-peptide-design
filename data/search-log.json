@@ -960,6 +960,32 @@
         "All evidence fields remain pending/empty. Abstract descriptions of experimental or clinical progress are not independently audited claims. Source presence and curation category do not certify model performance or therapeutic efficacy.",
         "Queries with no exact or relevant results are retained in the search audit; unavailable hit counts remain null."
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "purpose": "Original research expansion after the review update",
+      "added_records": 41,
+      "sources": [
+        "PubMed ESearch and EFetch XML metadata/abstracts",
+        "Publisher/PubMed indexed records for ProT-Diff and C2PO"
+      ],
+      "searches": [
+        {
+          "query": "peptide AND (deep learning OR generative OR machine learning OR diffusion OR language model); 2022–2026; exclude review",
+          "result_count": null
+        },
+        {
+          "query": "(cyclic peptide OR peptide binder OR peptide design) AND (diffusion OR deep learning OR language model OR machine learning); 2022–2026; exclude review",
+          "result_count": null
+        }
+      ],
+      "screening_notes": [
+        "100 and 60 relevance-ranked records retrieved; not a systematic or exhaustive search.",
+        "Excluded preprints with unresolved formal-version status, corrections, editorials, unrelated proteomics and duplicate works.",
+        "Experimental feedback category requires new measurements guiding subsequent selection; classifier-only feedback GAN remains generation_design.",
+        "Original publication year and electronic ArticleDate are separate; missing electronic dates remain null.",
+        "Only metadata and original short reading guides are published; raw abstracts remain outside the website."
+      ]
     }
   ]
 }

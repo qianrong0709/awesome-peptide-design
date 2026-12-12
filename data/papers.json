@@ -2312,6 +2312,1586 @@
       "evidence_types": [],
       "evidence_locators": [],
       "id": "PEP-0050"
+    },
+    {
+      "id": "PEP-0051",
+      "short_name": "Ensemble AMP identification",
+      "title": "Ensemble Machine Learning and Predicted Properties Promote Antimicrobial Peptide Identification",
+      "year": 2024,
+      "online_date": "2024-07-07",
+      "venue": "Interdisciplinary sciences, computational life sciences",
+      "publication_status": "published",
+      "doi": "10.1007/s12539-024-00640-z",
+      "related_identifiers": [
+        "pmid:38972032"
+      ],
+      "primary_category": "discovery_mining",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "结合集成学习与预测性质对抗菌肽候选进行识别。",
+      "reading_question": "候选来源、同源去重和实际筛选分母分别怎样影响发现结论？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines ensemble predictors with inferred sequence and physicochemical properties for AMP identification.",
+          "reading_question": "How do candidate provenance, homology control and screening denominators affect the discovery claim?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38972032/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0052",
+      "short_name": "Nonhemolytic ACP discovery",
+      "title": "Machine Learning Guided Discovery of Non-Hemolytic Membrane Disruptive Anticancer Peptides",
+      "year": 2022,
+      "online_date": "2022-08-05",
+      "venue": "ChemMedChem",
+      "publication_status": "published",
+      "doi": "10.1002/cmdc.202200291",
+      "related_identifiers": [
+        "pmid:35880810"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "language_models",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "结合生成、遗传搜索与活性及溶血分类，探索抗癌肽候选。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects sequence generation, genetic search and activity/hemolysis classifiers for anticancer peptide discovery.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35880810/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0053",
+      "short_name": "CIT-8 sequence optimization",
+      "title": "Antimicrobial peptide developed with machine learning sequence optimization targets drug resistant Staphylococcus aureus in mice",
+      "year": 2025,
+      "online_date": "2025-04-22",
+      "venue": "The Journal of clinical investigation",
+      "publication_status": "published",
+      "doi": "10.1172/jci185430",
+      "related_identifiers": [
+        "pmid:40261713"
+      ],
+      "primary_category": "optimization",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "将已有肽的截短、替换与机器学习序列优化相连。",
+      "reading_question": "优化了哪些目标，计算评分、实验测量与候选选择预算如何分开比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects template modification with machine-learning-assisted sequence optimization.",
+          "reading_question": "Which objectives are optimized, and how are model scores, measurements and candidate-selection budgets distinguished?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40261713/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0054",
+      "short_name": "Active learning for pore-forming peptides",
+      "title": "An active machine learning discovery platform for membrane-disrupting and pore-forming peptides",
+      "year": 2024,
+      "online_date": "2024-06-26",
+      "venue": "Physical chemistry chemical physics : PCCP",
+      "publication_status": "published",
+      "doi": "10.1039/d4cp01404a",
+      "related_identifiers": [
+        "pmid:38873737"
+      ],
+      "primary_category": "discovery_mining",
+      "tags": [
+        "prediction_representation",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "以主动选样搜索短肽空间，连接膜破坏性质预测与实验检验。",
+      "reading_question": "候选来源、同源去重和实际筛选分母分别怎样影响发现结论？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses active selection to explore short-peptide space and connect membrane-property predictions to experimental tests.",
+          "reading_question": "How do candidate provenance, homology control and screening denominators affect the discovery claim?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38873737/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0055",
+      "short_name": "PeptideBERT",
+      "title": "PeptideBERT: A Language Model Based on Transformers for Peptide Property Prediction",
+      "year": 2023,
+      "online_date": "2023-11-13",
+      "venue": "The journal of physical chemistry letters",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jpclett.3c02398",
+      "related_identifiers": [
+        "pmid:37956397"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "language_models",
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "用预训练表示连接溶血、溶解性和抗污附等性质预测。",
+      "reading_question": "训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Adapts pretrained sequence representations to hemolysis, solubility and nonfouling prediction.",
+          "reading_question": "How are related sequences or structures separated, and how is applicability to new conditions or modifications tested?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37956397/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0056",
+      "short_name": "panCleave",
+      "title": "Molecular de-extinction of ancient antimicrobial peptides enabled by machine learning",
+      "year": 2023,
+      "online_date": "2023-07-28",
+      "venue": "Cell host & microbe",
+      "publication_status": "published",
+      "doi": "10.1016/j.chom.2023.07.001",
+      "related_identifiers": [
+        "pmid:37516110"
+      ],
+      "primary_category": "discovery_mining",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "以蛋白酶切位点预测为入口挖掘古蛋白组中的候选肽。",
+      "reading_question": "候选来源、同源去重和实际筛选分母分别怎样影响发现结论？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses cleavage-site prediction to prospect for peptide candidates in ancient proteomes.",
+          "reading_question": "How do candidate provenance, homology control and screening denominators affect the discovery claim?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37516110/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0057",
+      "short_name": "LassoESM",
+      "title": "LassoESM a tailored language model for enhanced lasso peptide property prediction",
+      "year": 2025,
+      "online_date": "2025-09-29",
+      "venue": "Nature communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-025-63412-3",
+      "related_identifiers": [
+        "pmid:41022741"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "language_models",
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "针对套索肽的酶底物兼容性和功能预测学习专门表示。",
+      "reading_question": "训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Learns lasso-peptide representations for enzyme–substrate compatibility and functional prediction.",
+          "reading_question": "How are related sequences or structures separated, and how is applicability to new conditions or modifications tested?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41022741/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0058",
+      "short_name": "AMPGP",
+      "title": "AMPGP: Discovering Highly Effective Antimicrobial Peptides via Deep Learning",
+      "year": 2025,
+      "online_date": "2025-08-18",
+      "venue": "Journal of chemical information and modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.5c00647",
+      "related_identifiers": [
+        "pmid:40825014"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "adversarial",
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "将注意力生成对抗网络与多通道预测连接，用于抗菌肽候选发现。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects attention-based adversarial generation with multichannel prediction for AMP discovery.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40825014/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0059",
+      "short_name": "ML-guided directed evolution",
+      "title": "Machine learning and genetic algorithm-guided directed evolution for the development of antimicrobial peptides",
+      "year": 2025,
+      "online_date": "2024-03-01",
+      "venue": "Journal of advanced research",
+      "publication_status": "published",
+      "doi": "10.1016/j.jare.2024.02.016",
+      "related_identifiers": [
+        "pmid:38431124"
+      ],
+      "primary_category": "optimization",
+      "tags": [
+        "prediction_representation",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "以机器学习和遗传算法指导已有抗菌肽的定向改造。",
+      "reading_question": "优化了哪些目标，计算评分、实验测量与候选选择预算如何分开比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines machine learning and genetic algorithms to guide modification of existing antimicrobial peptides.",
+          "reading_question": "Which objectives are optimized, and how are model scores, measurements and candidate-selection budgets distinguished?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38431124/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0060",
+      "short_name": "DL design of 15-residue AMPs",
+      "title": "Deep Learning Accelerates the Development of Antimicrobial Peptides Comprising 15 Amino Acids",
+      "year": 2025,
+      "online_date": "2025-03-27",
+      "venue": "Assay and drug development technologies",
+      "publication_status": "published",
+      "doi": "10.1089/adt.2025.011",
+      "related_identifiers": [
+        "pmid:40139786"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "围绕固定短肽长度探索深度学习辅助的设计与候选验证。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Studies deep-learning-assisted design and candidate assessment under a fixed short-peptide length.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40139786/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0061",
+      "short_name": "AP_Sin / AP_Gen",
+      "title": "Machine Learning Accelerates De Novo Design of Antimicrobial Peptides",
+      "year": 2024,
+      "online_date": "2024-02-28",
+      "venue": "Interdisciplinary sciences, computational life sciences",
+      "publication_status": "published",
+      "doi": "10.1007/s12539-024-00612-3",
+      "related_identifiers": [
+        "pmid:38416364"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "将活性识别器与新序列生成结合，构成从预测到设计的阅读入口。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects an activity predictor and sequence generator in a prediction-to-design pipeline.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38416364/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0062",
+      "short_name": "Quantum latent-space optimization",
+      "title": "Quantum Annealing Designs Nonhemolytic Antimicrobial Peptides in a Discrete Latent Space",
+      "year": 2023,
+      "online_date": "2023-04-13",
+      "venue": "ACS medicinal chemistry letters",
+      "publication_status": "published",
+      "doi": "10.1021/acsmedchemlett.2c00487",
+      "related_identifiers": [
+        "pmid:37197452"
+      ],
+      "primary_category": "optimization",
+      "tags": [
+        "vae",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "在离散潜空间中结合多目标评分与量子退火优化。",
+      "reading_question": "优化了哪些目标，计算评分、实验测量与候选选择预算如何分开比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines multi-objective scoring and quantum annealing in a discrete peptide latent space.",
+          "reading_question": "Which objectives are optimized, and how are model scores, measurements and candidate-selection budgets distinguished?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37197452/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0063",
+      "short_name": "AI-expert self-assembly",
+      "title": "Machine learning overcomes human bias in the discovery of self-assembling peptides",
+      "year": 2022,
+      "online_date": "2022-10-31",
+      "venue": "Nature chemistry",
+      "publication_status": "published",
+      "doi": "10.1038/s41557-022-01055-3",
+      "related_identifiers": [
+        "pmid:36316409"
+      ],
+      "primary_category": "optimization",
+      "tags": [
+        "prediction_representation",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "连接蒙特卡洛树搜索、随机森林和模拟，探索自组装短肽。",
+      "reading_question": "优化了哪些目标，计算评分、实验测量与候选选择预算如何分开比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines tree search, random forests and simulation to explore self-assembling short peptides.",
+          "reading_question": "Which objectives are optimized, and how are model scores, measurements and candidate-selection budgets distinguished?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36316409/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0064",
+      "short_name": "Latent diffusion AMP design",
+      "title": "Artificial intelligence using a latent diffusion model enables the generation of diverse and potent antimicrobial peptides",
+      "year": 2025,
+      "online_date": "2025-02-05",
+      "venue": "Science advances",
+      "publication_status": "published",
+      "doi": "10.1126/sciadv.adp7171",
+      "related_identifiers": [
+        "pmid:39908380"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "diffusion_flow",
+        "peptide-design"
+      ],
+      "relevance_note": "以潜空间扩散和模拟辅助筛选提出多样化抗菌与抗真菌候选。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses latent diffusion and simulation-assisted selection to propose diverse antibacterial and antifungal candidates.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39908380/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0065",
+      "short_name": "Standard-to-modified extrapolation",
+      "title": "How to build machine learning models able to extrapolate from standard to modified peptides",
+      "year": 2025,
+      "online_date": "2025-11-27",
+      "venue": "Journal of cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-025-01115-z",
+      "related_identifiers": [
+        "pmid:41310881"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "检查标准肽训练模型迁移到修饰肽时的表示与划分问题。",
+      "reading_question": "数据来源、表示、划分与适用域怎样影响方法比较和外部泛化？",
+      "translations": {
+        "en": {
+          "relevance_note": "Examines representations and dataset splits when transferring models from standard to modified peptides.",
+          "reading_question": "How do data provenance, representations, splits and applicability domains affect comparisons and external generalization?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41310881/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0066",
+      "short_name": "GPR α/β-peptide feedback",
+      "title": "Machine learning-driven discovery of highly selective antifungal peptides containing non-canonical β-amino acids",
+      "year": 2025,
+      "online_date": "2025-02-20",
+      "venue": "Chemical science",
+      "publication_status": "published",
+      "doi": "10.1039/d4sc06689h",
+      "related_identifiers": [
+        "pmid:40028619"
+      ],
+      "primary_category": "experimental_feedback",
+      "tags": [
+        "prediction_representation",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "以高斯过程不确定性指导选样，并用迭代实验测量探索非天然肽选择性。",
+      "reading_question": "新增实验结果更新了哪一步，选样策略、每轮预算与停止条件如何报告？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses Gaussian-process uncertainty and iterative measurements to explore the selectivity of noncanonical peptides.",
+          "reading_question": "Which step is updated by new measurements, and how are selection policy, round budgets and stopping criteria reported?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40028619/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0067",
+      "short_name": "AMPTrans-lstm",
+      "title": "Application of a deep generative model produces novel and diverse functional peptides against microbial resistance",
+      "year": 2023,
+      "online_date": "2022-12-19",
+      "venue": "Computational and structural biotechnology journal",
+      "publication_status": "published",
+      "doi": "10.1016/j.csbj.2022.12.029",
+      "related_identifiers": [
+        "pmid:36618982"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "language_models",
+        "peptide-design"
+      ],
+      "relevance_note": "将预训练、迁移学习和序列转换结合用于功能性肽生成。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines pretraining, transfer learning and sequence conversion for functional peptide generation.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36618982/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0068",
+      "short_name": "CREMP",
+      "title": "CREMP: Conformer-rotamer ensembles of macrocyclic peptides for machine learning",
+      "year": 2024,
+      "online_date": "2024-08-09",
+      "venue": "Scientific data",
+      "publication_status": "published",
+      "doi": "10.1038/s41597-024-03698-y",
+      "related_identifiers": [
+        "pmid:39122750"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "peptide-design"
+      ],
+      "relevance_note": "为大环肽构象与转子状态学习提供可追溯的计算构象集合。",
+      "reading_question": "数据来源、表示、划分与适用域怎样影响方法比较和外部泛化？",
+      "translations": {
+        "en": {
+          "relevance_note": "Provides computational conformer–rotamer ensembles for macrocyclic peptide learning and evaluation.",
+          "reading_question": "How do data provenance, representations, splits and applicability domains affect comparisons and external generalization?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39122750/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0069",
+      "short_name": "UniDL4BioPep",
+      "title": "UniDL4BioPep: a universal deep learning architecture for binary classification in peptide bioactivity",
+      "year": 2023,
+      "online_date": null,
+      "venue": "Briefings in bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bib/bbad135",
+      "related_identifiers": [
+        "pmid:37020337"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "language_models",
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "以预训练序列表示和统一架构比较多种肽活性分类任务。",
+      "reading_question": "训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses pretrained embeddings and a unified architecture across peptide bioactivity classification tasks.",
+          "reading_question": "How are related sequences or structures separated, and how is applicability to new conditions or modifications tested?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37020337/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0070",
+      "short_name": "HYDRA",
+      "title": "Hybrid Diffusion Model for Stable, Affinity-Driven, Receptor-Aware Peptide Generation",
+      "year": 2024,
+      "online_date": "2024-08-28",
+      "venue": "Journal of chemical information and modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.4c01020",
+      "related_identifiers": [
+        "pmid:39193724"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "diffusion_flow",
+        "structure_conditioning",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "将受体条件扩散生成与结合评分优化结合，用于肽结合物设计。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines receptor-conditioned diffusion and affinity-oriented optimization for peptide binder design.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39193724/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0071",
+      "short_name": "Permeability across barriers",
+      "title": "Predicting Peptide Permeability Across Diverse Barriers: A Systematic Investigation",
+      "year": 2024,
+      "online_date": "2024-07-20",
+      "venue": "Molecular pharmaceutics",
+      "publication_status": "published",
+      "doi": "10.1021/acs.molpharmaceut.4c00478",
+      "related_identifiers": [
+        "pmid:39031123"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "比较不同肽类型、表示与膜屏障下的通透性预测。",
+      "reading_question": "训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Compares permeability prediction across peptide types, representations and membrane barriers.",
+          "reading_question": "How are related sequences or structures separated, and how is applicability to new conditions or modifications tested?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39031123/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0072",
+      "short_name": "Feedback GAN AMP design",
+      "title": "De Novo Antimicrobial Peptide Design with Feedback Generative Adversarial Networks",
+      "year": 2024,
+      "online_date": "2024-05-18",
+      "venue": "International journal of molecular sciences",
+      "publication_status": "published",
+      "doi": "10.3390/ijms25105506",
+      "related_identifiers": [
+        "pmid:38791544"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "adversarial",
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "比较分类器反馈如何影响生成对抗网络的肽候选分布；不等同实验闭环。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Examines classifier feedback in adversarial peptide generation; computational feedback is distinct from a laboratory loop.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38791544/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0073",
+      "short_name": "HighFold",
+      "title": "HighFold: accurately predicting structures of cyclic peptides and complexes with head-to-tail and disulfide bridge constraints",
+      "year": 2024,
+      "online_date": null,
+      "venue": "Briefings in bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bib/bbae215",
+      "related_identifiers": [
+        "pmid:38706323"
+      ],
+      "primary_category": "structure_interactions",
+      "tags": [
+        "structure_conditioning",
+        "peptide-design"
+      ],
+      "relevance_note": "把首尾环化与二硫键约束引入环肽及其复合物结构预测。",
+      "reading_question": "结构或对接基准怎样划分，非天然残基、环化和未知靶点下的误差如何评估？",
+      "translations": {
+        "en": {
+          "relevance_note": "Introduces head-to-tail and disulfide constraints into cyclic peptide and complex prediction.",
+          "reading_question": "How are structural or docking benchmarks split, and how are errors for cyclization, modified residues and unseen targets assessed?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38706323/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0074",
+      "short_name": "RFdiffusion short-peptide case study",
+      "title": "RoseTTAFold diffusion-guided short peptide design: a case study of binders against Keap1/Nrf2",
+      "year": 2025,
+      "online_date": "2025-03-01",
+      "venue": "Computational and structural biotechnology journal",
+      "publication_status": "published",
+      "doi": "10.1016/j.csbj.2025.02.032",
+      "related_identifiers": [
+        "pmid:40123800"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "diffusion_flow",
+        "structure_conditioning",
+        "peptide-design"
+      ],
+      "relevance_note": "以特定靶点的短肽结合物案例研究扩散骨架与序列设计的衔接。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Studies diffusion-backbone and sequence-design integration in a target-specific short-peptide binder case.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40123800/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0075",
+      "short_name": "CycDiff-DPO",
+      "title": "Design of permeability-optimized target-binding macrocycles via direct preference optimization",
+      "year": 2026,
+      "online_date": "2026-04-09",
+      "venue": "Chemical science",
+      "publication_status": "published",
+      "doi": "10.1039/d6sc01722c",
+      "related_identifiers": [
+        "pmid:41982931"
+      ],
+      "primary_category": "optimization",
+      "tags": [
+        "diffusion_flow",
+        "structure_conditioning",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "把预测通透性偏好引入靶点结合大环肽的扩散设计。",
+      "reading_question": "优化了哪些目标，计算评分、实验测量与候选选择预算如何分开比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Introduces predictor-derived permeability preferences into target-binding macrocycle diffusion design.",
+          "reading_question": "Which objectives are optimized, and how are model scores, measurements and candidate-selection budgets distinguished?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41982931/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0076",
+      "short_name": "HighFold2",
+      "title": "Predicting the structures of cyclic peptides containing unnatural amino acids by HighFold2",
+      "year": 2025,
+      "online_date": null,
+      "venue": "Briefings in bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bib/bbaf202",
+      "related_identifiers": [
+        "pmid:40350698"
+      ],
+      "primary_category": "structure_interactions",
+      "tags": [
+        "structure_conditioning",
+        "peptide-design"
+      ],
+      "relevance_note": "扩展环肽结构预测以容纳非天然残基表示。",
+      "reading_question": "结构或对接基准怎样划分，非天然残基、环化和未知靶点下的误差如何评估？",
+      "translations": {
+        "en": {
+          "relevance_note": "Extends cyclic peptide structure prediction to representations of noncanonical residues.",
+          "reading_question": "How are structural or docking benchmarks split, and how are errors for cyclization, modified residues and unseen targets assessed?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40350698/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0077",
+      "short_name": "HighFold3",
+      "title": "Accurate structure prediction of cyclic peptides containing unnatural amino acids using HighFold3",
+      "year": 2025,
+      "online_date": null,
+      "venue": "Briefings in bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bib/bbaf488",
+      "related_identifiers": [
+        "pmid:40975836"
+      ],
+      "primary_category": "structure_interactions",
+      "tags": [
+        "structure_conditioning",
+        "peptide-design"
+      ],
+      "relevance_note": "研究非天然氨基酸环肽的结构预测能力与化学表示约束。",
+      "reading_question": "结构或对接基准怎样划分，非天然残基、环化和未知靶点下的误差如何评估？",
+      "translations": {
+        "en": {
+          "relevance_note": "Studies structural prediction of noncanonical cyclic peptides and the constraints of chemical representation.",
+          "reading_question": "How are structural or docking benchmarks split, and how are errors for cyclization, modified residues and unseen targets assessed?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40975836/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0078",
+      "short_name": "MOFormer",
+      "title": "MOFormer: navigating the antimicrobial peptide design space with Pareto-based multi-objective transformer",
+      "year": 2025,
+      "online_date": null,
+      "venue": "Briefings in bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bib/bbaf376",
+      "related_identifiers": [
+        "pmid:41206110"
+      ],
+      "primary_category": "optimization",
+      "tags": [
+        "language_models",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "用条件Transformer和Pareto多目标准则组织抗菌肽设计。",
+      "reading_question": "优化了哪些目标，计算评分、实验测量与候选选择预算如何分开比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Organizes antimicrobial peptide design with conditional Transformers and Pareto-based objectives.",
+          "reading_question": "Which objectives are optimized, and how are model scores, measurements and candidate-selection budgets distinguished?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41206110/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0079",
+      "short_name": "Small-data cyclic inhibitor design",
+      "title": "Combination of Coevolutionary Information and Supervised Learning Enables Generation of Cyclic Peptide Inhibitors with Enhanced Potency from a Small Data Set",
+      "year": 2024,
+      "online_date": "2024-11-20",
+      "venue": "ACS central science",
+      "publication_status": "published",
+      "doi": "10.1021/acscentsci.4c01428",
+      "related_identifiers": [
+        "pmid:39735311"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "prediction_representation",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "连接共进化信息、随机森林与蒙特卡洛搜索，在小数据条件下设计环肽。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines coevolutionary information, random forests and Monte Carlo search for small-data cyclic peptide design.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39735311/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0080",
+      "short_name": "Multi_CycGT",
+      "title": "Multi_CycGT: A Deep Learning-Based Multimodal Model for Predicting the Membrane Permeability of Cyclic Peptides",
+      "year": 2024,
+      "online_date": "2024-01-25",
+      "venue": "Journal of medicinal chemistry",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jmedchem.3c01611",
+      "related_identifiers": [
+        "pmid:38270541"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "peptide-design"
+      ],
+      "relevance_note": "整合图卷积与Transformer提取环肽通透性相关表示。",
+      "reading_question": "训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Integrates graph convolution and Transformer features for cyclic peptide permeability prediction.",
+          "reading_question": "How are related sequences or structures separated, and how is applicability to new conditions or modifications tested?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38270541/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0081",
+      "short_name": "Generative calcineurin modulators",
+      "title": "Funneling modulatory peptide design with generative models: Discovery and characterization of disruptors of calcineurin protein-protein interactions",
+      "year": 2023,
+      "online_date": "2023-02-02",
+      "venue": "PLoS computational biology",
+      "publication_status": "published",
+      "doi": "10.1371/journal.pcbi.1010874",
+      "related_identifiers": [
+        "pmid:36730443"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "peptide-design"
+      ],
+      "relevance_note": "以天然相互作用伙伴为线索，将生成模型与调节性肽结合物设计相连。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects natural interaction partners with generative design of modulatory peptide binders.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36730443/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0082",
+      "short_name": "NCPepFold",
+      "title": "NCPepFold: Accurate Prediction of Noncanonical Cyclic Peptide Structures via Cyclization Optimization with Multigranular Representation",
+      "year": 2025,
+      "online_date": "2025-04-21",
+      "venue": "Journal of chemical theory and computation",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jctc.5c00139",
+      "related_identifiers": [
+        "pmid:40255206"
+      ],
+      "primary_category": "structure_interactions",
+      "tags": [
+        "structure_conditioning",
+        "peptide-design"
+      ],
+      "relevance_note": "用环化位置与多粒度表示建模非天然环肽结构。",
+      "reading_question": "结构或对接基准怎样划分，非天然残基、环化和未知靶点下的误差如何评估？",
+      "translations": {
+        "en": {
+          "relevance_note": "Models noncanonical cyclic peptides using cyclization-position and multigranular representations.",
+          "reading_question": "How are structural or docking benchmarks split, and how are errors for cyclization, modified residues and unseen targets assessed?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40255206/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0083",
+      "short_name": "Generative model comparison",
+      "title": "Generative models for antimicrobial peptide design: auto-encoders and beyond",
+      "year": 2026,
+      "online_date": "2026-05-09",
+      "venue": "BioData mining",
+      "publication_status": "published",
+      "doi": "10.1186/s13040-026-00558-w",
+      "related_identifiers": [
+        "pmid:42106831"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "vae",
+        "language_models",
+        "peptide-design"
+      ],
+      "relevance_note": "比较多种自编码和序列生成模型；题名虽概括领域，原文属于比较研究。",
+      "reading_question": "数据来源、表示、划分与适用域怎样影响方法比较和外部泛化？",
+      "translations": {
+        "en": {
+          "relevance_note": "Compares autoencoder and sequence-generation models as an original benchmarking study rather than a review.",
+          "reading_question": "How do data provenance, representations, splits and applicability domains affect comparisons and external generalization?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42106831/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0084",
+      "short_name": "GPCR binder-design assessment",
+      "title": "Assessment of generative de novo peptide design methods for G protein-coupled receptors",
+      "year": 2026,
+      "online_date": "2026-08-27",
+      "venue": "PloS one",
+      "publication_status": "published",
+      "doi": "10.1371/journal.pone.0355549",
+      "related_identifiers": [
+        "pmid:42658811"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "structure_conditioning",
+        "peptide-design"
+      ],
+      "relevance_note": "评价生成式肽设计方法在GPCR结合物任务中的适用性。",
+      "reading_question": "数据来源、表示、划分与适用域怎样影响方法比较和外部泛化？",
+      "translations": {
+        "en": {
+          "relevance_note": "Assesses generative peptide design methods in the GPCR binder-design setting.",
+          "reading_question": "How do data provenance, representations, splits and applicability domains affect comparisons and external generalization?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42658811/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0085",
+      "short_name": "MCPerm",
+      "title": "A Multi-Modal Contrastive Learning Framework for Cyclic Peptide Permeability Prediction",
+      "year": 2026,
+      "online_date": null,
+      "venue": "IEEE transactions on computational biology and bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1109/tcbbio.2025.3643437",
+      "related_identifiers": [
+        "pmid:41379908"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "language_models",
+        "peptide-design"
+      ],
+      "relevance_note": "通过多模态对比学习整合环肽的序列、拓扑和几何表示。",
+      "reading_question": "训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Integrates sequence, topology and geometry through multimodal contrastive learning for cyclic peptide prediction.",
+          "reading_question": "How are related sequences or structures separated, and how is applicability to new conditions or modifications tested?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41379908/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0086",
+      "short_name": "Multi-CGAN",
+      "title": "Multi-CGAN: Deep Generative Model-Based Multiproperty Antimicrobial Peptide Design",
+      "year": 2024,
+      "online_date": "2023-12-22",
+      "venue": "Journal of chemical information and modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.3c01881",
+      "related_identifiers": [
+        "pmid:38135439"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "adversarial",
+        "peptide-design"
+      ],
+      "relevance_note": "从单性质标注数据学习多性质条件下的抗菌肽生成。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Learns multi-property conditional peptide generation from singly annotated training data.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38135439/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0087",
+      "short_name": "AVP-GPT",
+      "title": "Antiviral Peptide-Generative Pre-Trained Transformer (AVP-GPT): A Deep Learning-Powered Model for Antiviral Peptide Design with High-Throughput Discovery and Exceptional Potency",
+      "year": 2024,
+      "online_date": "2024-10-25",
+      "venue": "Viruses",
+      "publication_status": "published",
+      "doi": "10.3390/v16111673",
+      "related_identifiers": [
+        "pmid:39599788"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "language_models",
+        "peptide-design"
+      ],
+      "relevance_note": "用自回归序列模型和任务迁移探索抗病毒肽候选。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses autoregressive sequence modeling and task adaptation to explore antiviral peptide candidates.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39599788/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0088",
+      "short_name": "PepBAN",
+      "title": "PepBAN: A Deep Learning Framework with Bilinear Attention and Adversarial Learning for Peptide-Protein Interaction Prediction",
+      "year": 2025,
+      "online_date": "2025-08-25",
+      "venue": "Journal of chemical information and modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.5c01713",
+      "related_identifiers": [
+        "pmid:40854162"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "language_models",
+        "peptide-design"
+      ],
+      "relevance_note": "以双线性注意力与域对抗学习建模肽与蛋白的相互作用预测。",
+      "reading_question": "训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses bilinear attention and domain-adversarial learning for peptide–protein interaction prediction.",
+          "reading_question": "How are related sequences or structures separated, and how is applicability to new conditions or modifications tested?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40854162/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0089",
+      "short_name": "DiffPepBuilder",
+      "title": "Target-Specific De Novo Peptide Binder Design with DiffPepBuilder",
+      "year": 2024,
+      "online_date": "2024-09-12",
+      "venue": "Journal of chemical information and modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.4c00975",
+      "related_identifiers": [
+        "pmid:39266056"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "diffusion_flow",
+        "structure_conditioning",
+        "peptide-design"
+      ],
+      "relevance_note": "以几何扩散联合设计靶点结合肽的序列与结构。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses geometric diffusion to jointly design sequences and structures of target-binding peptides.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39266056/",
+          "level": "pubmed_api_metadata_and_abstract"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0090",
+      "short_name": "ProT-Diff",
+      "title": "ProT-Diff: A Modularized and Efficient Strategy for De Novo Generation of Antimicrobial Peptide Sequences by Integrating Protein Language and Diffusion Models",
+      "year": 2024,
+      "online_date": "2024-09-25",
+      "venue": "Advanced Science",
+      "publication_status": "published",
+      "doi": "10.1002/advs.202406305",
+      "related_identifiers": [
+        "pmid:39319609"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "language_models",
+        "diffusion_flow",
+        "peptide-design"
+      ],
+      "relevance_note": "在蛋白语言表示空间中结合扩散生成与候选筛选。",
+      "reading_question": "条件怎样进入生成过程，候选多样性、可开发性与实际功能分别如何验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines protein-language representations, diffusion generation and candidate selection.",
+          "reading_question": "How do conditions enter generation, and how are diversity, developability and measured function evaluated separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39319609/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0091",
+      "short_name": "C2PO",
+      "title": "C2PO: an ML-powered optimizer of the membrane permeability of cyclic peptides through chemical modification",
+      "year": 2025,
+      "online_date": "2025-11-11",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-025-01109-x",
+      "related_identifiers": [
+        "pmid:41219827"
+      ],
+      "primary_category": "optimization",
+      "tags": [
+        "prediction_representation",
+        "search_optimization",
+        "peptide-design"
+      ],
+      "relevance_note": "以化学修饰搜索优化环肽的预测通透性，并约束陌生化学结构。",
+      "reading_question": "优化了哪些目标，计算评分、实验测量与候选选择预算如何分开比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Searches chemical modifications to improve predicted cyclic peptide permeability while controlling unfamiliar chemistry.",
+          "reading_question": "Which objectives are optimized, and how are model scores, measurements and candidate-selection budgets distinguished?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41219827/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
     }
   ]
 }

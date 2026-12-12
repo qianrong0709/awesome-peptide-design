@@ -98,7 +98,7 @@
     });}
   function renderAll(){preserveFocus(function(){staticCopy();renderWorkbench();renderMatrix();renderRouteDescriptions();renderComparison();renderEvidence();renderReading();});}
   function error(){hasFailed=true;var box=$('#atlas-loading');box.hidden=false;box.replaceChildren(node('p','',L('设计图谱暂时无法载入，可先进入文献库。','The design atlas could not load. Continue with the paper library.')));var link=node('a','',L('打开文献库','Open the paper library'));link.href=localURL('papers.html');box.appendChild(link);}
-  function sameOriginJSON(path){var url=new URL(path,document.baseURI);if(url.origin!==location.origin)throw new Error('Atlas data must be same-origin');url.searchParams.set('v','20261212-p4');return fetch(url.href,{cache:'no-cache',credentials:'same-origin'}).then(function(r){if(!r.ok)throw new Error('Atlas data unavailable');return r.json();});}
+  function sameOriginJSON(path){var url=new URL(path,document.baseURI);if(url.origin!==location.origin)throw new Error('Atlas data must be same-origin');url.searchParams.set('v','20261212-p5');return fetch(url.href,{cache:'no-cache',credentials:'same-origin'}).then(function(r){if(!r.ok)throw new Error('Atlas data unavailable');return r.json();});}
   staticCopy();$('#atlas-loading').textContent=L('正在整理设计图谱…','Loading the design atlas…');
   Promise.all([sameOriginJSON('data/atlas.json'),sameOriginJSON((window.SITE_CONFIG&&window.SITE_CONFIG.dataUrl)||'data/papers.json')]).then(function(result){
     data=result[0];catalog=result[1];
