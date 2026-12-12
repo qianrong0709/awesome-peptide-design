@@ -14,11 +14,11 @@
 | `assets/styles.css` | 固定墨紫、丁香、柔金主题及响应式样式 |
 | `assets/hero.js` | 本地 3Dmol.js 原子结构展示 |
 | `templates/site-shell.html` | 共用 head、图标、导航、语言按钮与页脚 |
-| `templates/pages/` | 概览、地图、文献库、收录方法四页内容及文献库对话框 |
+| `templates/pages/` | 首页、设计总览、综述导读、地图、文献库、收录方法内容及文献库对话框 |
 | `scripts/build_site.py` | 页面元信息、模板组合与静态结构检查 |
 | `scripts/build_catalog.py` | 文献校验、Markdown 目录及 CSV 生成 |
 
-根目录的四个 HTML、`docs/PAPERS.md` 和 `data/papers.csv` 由脚本生成，应修改对应源文件。文献卡片从数据读取，无须逐项写入 HTML。
+根目录的六个 HTML、`docs/PAPERS.md` 和 `data/papers.csv` 由脚本生成，应修改对应源文件。文献卡片从数据读取，无须逐项写入 HTML。
 
 ## 修改文献
 
@@ -49,7 +49,7 @@ python3 scripts/serve.py
 
 ## 页面与动画约定
 
-四页 `body[data-page]` 分别为 `home`、`map`、`papers`、`about`；每页保留唯一 `main#main-content`、主标题、真实 HTML 导航和正确的 `aria-current`。共用 shell 按顺序加载配置、双语、数据核心和应用脚本，仅首页加载动画。
+六页 `body[data-page]` 分别为 `home`、`atlas`、`reviews`、`map`、`papers`、`about`；每页保留唯一 `main#main-content`、主标题、真实 HTML 导航和正确的 `aria-current`。共用 shell 按顺序加载配置、双语、数据核心和应用脚本，仅首页加载动画。
 
 当前只有 `data-theme="orchid"` 一种主题。主背景为 `#17131f`，卡片为 `#231c30`，正文为 `#f2edf6`，丁香为 `#d3b2f0`，柔金为 `#e1c18d`。首页的真实分子视图采用 PDB 2MGO 链 A、第 1 个 NMR 模型，由本地 3Dmol.js 渲染；另一页签根据本地文献记录显示年度切片。源结构、渲染器及许可均在 `assets/`，不依赖远程加载。
 
@@ -63,8 +63,12 @@ python3 scripts/serve.py
 
 ## 检查与公开边界
 
-`build_site.py --check` 检查模板输出、唯一 ID、导航、片段目标和脚本分配；文献生成器检查数据字段、标识和证据状态。浏览器另行检查中文与英文、四页跳转、筛选、详情、比较、待读、CSV、暂停与移动端。
+`build_site.py --check` 检查模板输出、唯一 ID、导航、片段目标和脚本分配；文献生成器检查数据字段、标识和证据状态。浏览器另行检查中文与英文、六页跳转、筛选、详情、比较、待读、CSV、暂停与移动端。
 
 站点目录只放可公开的题录、原创导读和必要界面文件。全文 PDF、未公开研究、实验数据和私人笔记放在站点目录以外；`.gitignore` 不控制服务器访问，也不阻止系统同步。检索与生成不会自动发布，公开前审阅实际待发布文件。
 
 原子视图的交互与播放在 `assets/hero.js`，年度面板在 `assets/year-panel.js`、`assets/year-panel.css`，页签控制在 `assets/exhibit.js`。只在首页加载分子渲染器与这些交互脚本。
+
+## 设计总览与综述导读
+
+`templates/pages/atlas.html`、`assets/atlas.js` 与 `assets/atlas.css` 使用 `data/atlas.json` 的双语任务与显式方法映射；所有论文 ID 须存在于主文献数据中。`templates/pages/reviews.html` 与 `assets/reviews.js/css` 从主数据筛选综述和观点，不维护另一份题录。新增原始研究时同步审查适用的方法映射；不要自动把任务标签当作模型架构。

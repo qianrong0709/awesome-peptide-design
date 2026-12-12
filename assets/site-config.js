@@ -1,7 +1,7 @@
 /* Peptide catalogue presentation; paper metadata lives in data/papers.json. */
 window.SITE_CONFIG = {
   "name": "Peptide Design Radar",
-  "dataUrl": "data/papers.json?v=20261203-p1",
+  "dataUrl": "data/papers.json?v=20261212-p4",
   "storageKey": "peptide-design-radar:saved:v1",
   "accent": "#d3b2f0",
   "categories": {

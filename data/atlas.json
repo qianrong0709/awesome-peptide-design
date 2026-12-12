@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-12",
+  "default_task": "generation_design",
+  "title": {
+    "zh": "AI 多肽设计，从问题读到方法。",
+    "en": "AI peptide design, from questions to methods."
+  },
+  "intro": {
+    "zh": "先区分要解决的任务，再看模型怎样提出候选、施加约束和连接验证。",
+    "en": "Start with the task, then examine how models propose candidates, impose constraints and connect with validation."
+  },
+  "framework_note": {
+    "zh": "这是本库的阅读框架。任务按主要贡献归类，模型与策略可以交叉；它不是唯一的领域分类。",
+    "en": "An editorial reading framework for this collection. Tasks follow the main contribution; models and strategies can overlap. This is not a universal taxonomy."
+  },
+  "tasks": [
+    {
+      "id": "discovery_mining",
+      "label": {
+        "zh": "序列挖掘与候选筛选",
+        "en": "Sequence mining and screening"
+      },
+      "short": {
+        "zh": "从已有序列中找候选",
+        "en": "Find candidates in existing sequences"
+      },
+      "question": {
+        "zh": "哪些天然序列值得进入下一轮验证？",
+        "en": "Which natural sequences deserve the next round of validation?"
+      },
+      "inputs": {
+        "zh": "基因组、宏基因组、蛋白组或既有肽库。",
+        "en": "Genomes, metagenomes, proteomes or existing peptide libraries."
+      },
+      "outputs": {
+        "zh": "被识别、排序并去重的候选序列。",
+        "en": "Identified, prioritized and deduplicated candidate sequences."
+      },
+      "boundary": {
+        "zh": "挖掘发现不等于从头生成；来源覆盖和同源性会影响新颖性判断。",
+        "en": "Mining is distinct from de novo generation; source coverage and homology affect novelty claims."
+      },
+      "comparison_focus": {
+        "zh": "检查候选来源、序列家族划分、筛选分母与实际送测比例。",
+        "en": "Compare candidate sources, sequence-family splits, selection denominators and the fraction tested."
+      },
+      "representative_ids": [
+        "PEP-0001",
+        "PEP-0003",
+        "PEP-0004",
+        "PEP-0011"
+      ],
+      "color": "#bdb0dc",
+      "nav_label": {
+        "zh": "序列挖掘",
+        "en": "Sequence mining"
+      }
+    },
+    {
+      "id": "property_prediction",
+      "label": {
+        "zh": "功能与性质预测",
+        "en": "Function and property prediction"
+      },
+      "short": {
+        "zh": "把序列变成可检验的预测",
+        "en": "Turn sequences into testable predictions"
+      },
+      "question": {
+        "zh": "活性、毒性和可开发性能否被可靠预测？",
+        "en": "Can activity, toxicity and developability be predicted reliably?"
+      },
+      "inputs": {
+        "zh": "序列、化学连接、结构或多模态特征与性质标签。",
+        "en": "Sequences, chemical connectivity, structures or multimodal features with property labels."
+      },
+      "outputs": {
+        "zh": "性质估计、分类结果或候选排序。",
+        "en": "Property estimates, classifications or candidate rankings."
+      },
+      "boundary": {
+        "zh": "预测分数不是实验测量；不同测定体系的标签不能直接混合比较。",
+        "en": "Predicted scores are not measurements; labels from different assays are not directly interchangeable."
+      },
+      "comparison_focus": {
+        "zh": "关注同源泄漏、外部测试、适用域、标签条件与不确定性。",
+        "en": "Examine homology leakage, external tests, applicability domains, assay conditions and uncertainty."
+      },
+      "representative_ids": [
+        "PEP-0006",
+        "PEP-0026",
+        "PEP-0027",
+        "PEP-0035"
+      ],
+      "color": "#caa9b5",
+      "nav_label": {
+        "zh": "性质预测",
+        "en": "Prediction"
+      }
+    },
+    {
+      "id": "structure_interactions",
+      "label": {
+        "zh": "结构与相互作用",
+        "en": "Structure and interactions"
+      },
+      "short": {
+        "zh": "理解构象与靶点识别",
+        "en": "Understand conformations and recognition"
+      },
+      "question": {
+        "zh": "肽会形成什么构象，又怎样与靶点结合？",
+        "en": "Which conformations can a peptide adopt, and how does it recognize a target?"
+      },
+      "inputs": {
+        "zh": "肽序列、化学拓扑、靶点结构或复合物信息。",
+        "en": "Peptide sequences, chemical topology, target structures or complex information."
+      },
+      "outputs": {
+        "zh": "单一结构、构象集合、结合姿势或复合物模型。",
+        "en": "Structures, conformational ensembles, binding poses or complex models."
+      },
+      "boundary": {
+        "zh": "结构置信度和对接分数不等于结合亲和力；环化与非天然残基须核查支持范围。",
+        "en": "Structural confidence and docking scores are not binding affinity; verify support for cyclization and non-canonical residues."
+      },
+      "comparison_focus": {
+        "zh": "区分结构预测、构象采样与对接，比较拓扑约束和独立结构验证。",
+        "en": "Distinguish prediction, ensemble sampling and docking; compare topology constraints and independent structural validation."
+      },
+      "representative_ids": [
+        "PEP-0018",
+        "PEP-0029",
+        "PEP-0030"
+      ],
+      "color": "#9faed6",
+      "nav_label": {
+        "zh": "结构互作",
+        "en": "Structure"
+      }
+    },
+    {
+      "id": "optimization",
+      "label": {
+        "zh": "改造与多目标优化",
+        "en": "Modification and multi-objective optimization"
+      },
+      "short": {
+        "zh": "在既有候选上做取舍",
+        "en": "Improve candidates under competing objectives"
+      },
+      "question": {
+        "zh": "怎样保留所需功能，同时改善其他性质？",
+        "en": "How can a desired function be retained while other properties improve?"
+      },
+      "inputs": {
+        "zh": "种子序列或化学结构、目标性质、约束和评分反馈。",
+        "en": "Seed sequences or chemical structures, objectives, constraints and scoring feedback."
+      },
+      "outputs": {
+        "zh": "改造候选、性质权衡或目标导向的候选集合。",
+        "en": "Modified candidates, property trade-offs or goal-directed candidate sets."
+      },
+      "boundary": {
+        "zh": "模型评分驱动的优化不自动等于实验闭环；多目标最好同时报告失败与冲突。",
+        "en": "Optimization driven by model scores is not automatically an experimental loop; report failures and competing objectives."
+      },
+      "comparison_focus": {
+        "zh": "比较优化对象、可编辑范围、评分调用预算及送测前后的收益。",
+        "en": "Compare optimization targets, editable regions, scoring budgets and gains before and after testing."
+      },
+      "representative_ids": [
+        "PEP-0005",
+        "PEP-0012",
+        "PEP-0022"
+      ],
+      "color": "#d9ba8b",
+      "nav_label": {
+        "zh": "改造优化",
+        "en": "Optimization"
+      }
+    },
+    {
+      "id": "generation_design",
+      "label": {
+        "zh": "从头生成与条件设计",
+        "en": "De novo and conditional design"
+      },
+      "short": {
+        "zh": "提出满足条件的新候选",
+        "en": "Propose new candidates under conditions"
+      },
+      "question": {
+        "zh": "怎样在序列、结构和功能约束下提出新肽？",
+        "en": "How can new peptides be proposed under sequence, structural and functional constraints?"
+      },
+      "inputs": {
+        "zh": "训练分布，以及可选的靶点、功能、骨架或局部片段条件。",
+        "en": "A training distribution with optional target, function, backbone or fragment conditions."
+      },
+      "outputs": {
+        "zh": "新序列、新骨架或序列与结构的联合候选。",
+        "en": "New sequences, backbones or joint sequence–structure candidates."
+      },
+      "boundary": {
+        "zh": "生成、评分和验证是不同环节；新颖性、可合成性与功能须分别检验。",
+        "en": "Generation, scoring and validation are separate stages; novelty, synthesizability and function need separate checks."
+      },
+      "comparison_focus": {
+        "zh": "区分无条件与条件生成、序列与结构共设计，追问模型是否真正利用了条件。",
+        "en": "Distinguish unconditional generation, conditioning and co-design; ask whether the model actually uses its conditions."
+      },
+      "representative_ids": [
+        "PEP-0002",
+        "PEP-0007",
+        "PEP-0008",
+        "PEP-0009"
+      ],
+      "color": "#d1a6e4",
+      "nav_label": {
+        "zh": "从头设计",
+        "en": "Generation"
+      }
+    },
+    {
+      "id": "experimental_feedback",
+      "label": {
+        "zh": "实验反馈与闭环筛选",
+        "en": "Experimental feedback and iteration"
+      },
+      "short": {
+        "zh": "让测量改变下一轮选择",
+        "en": "Let measurements change the next decision"
+      },
+      "question": {
+        "zh": "新测量怎样影响候选、模型或选样策略？",
+        "en": "How do new measurements change candidates, models or selection?"
+      },
+      "inputs": {
+        "zh": "候选与测量结果，包括环化、活性、稳定性等设计相关终点。",
+        "en": "Candidates and measurements of design-relevant endpoints such as cyclization, activity or stability."
+      },
+      "outputs": {
+        "zh": "更新后的约束、优先级、模型或下一轮候选。",
+        "en": "Updated constraints, priorities, models or candidates for another round."
+      },
+      "boundary": {
+        "zh": "这个专题也收录设计相关的前瞻实验研究；一次验证不能据此称为多轮实验闭环。",
+        "en": "This topic also includes design-relevant prospective experiments; a single validation round does not establish an iterative experimental loop."
+      },
+      "comparison_focus": {
+        "zh": "逐项记录新增测量、回流对象、轮次数、候选分母和对照。",
+        "en": "Record new measurements, what is updated, the number of rounds, candidate denominators and controls."
+      },
+      "representative_ids": [
+        "PEP-0031"
+      ],
+      "color": "#b0c8ae",
+      "nav_label": {
+        "zh": "实验反馈",
+        "en": "Feedback"
+      }
+    },
+    {
+      "id": "evaluation_resources",
+      "label": {
+        "zh": "数据资源与评价",
+        "en": "Data resources and evaluation"
+      },
+      "short": {
+        "zh": "为所有任务提供共同尺度",
+        "en": "Provide common ground across tasks"
+      },
+      "question": {
+        "zh": "用什么数据和评价设置判断进展？",
+        "en": "Which data and evaluation settings support a claim of progress?"
+      },
+      "inputs": {
+        "zh": "数据资源、任务定义、实验条件、划分规则和比较基线。",
+        "en": "Resources, task definitions, assay conditions, split rules and comparison baselines."
+      },
+      "outputs": {
+        "zh": "可复用数据、基准、适用域分析或标准化评价协议。",
+        "en": "Reusable data, benchmarks, applicability analyses or standardized protocols."
+      },
+      "boundary": {
+        "zh": "资源版本不是独立数据集；本库收录分布也不是整个领域的数量分布。",
+        "en": "Resource releases are not independent datasets; this collection is not a census of the field."
+      },
+      "comparison_focus": {
+        "zh": "检查数据重叠、负样本、近重复、分母、预算与版本关系。",
+        "en": "Check data overlap, negatives, near duplicates, denominators, budgets and version relationships."
+      },
+      "representative_ids": [
+        "PEP-0014",
+        "PEP-0024",
+        "PEP-0025",
+        "PEP-0028"
+      ],
+      "color": "#c6b48d",
+      "nav_label": {
+        "zh": "资源评价",
+        "en": "Evaluation"
+      }
+    }
+  ],
+  "families": [
+    {
+      "id": "prediction_representation",
+      "kind": "architecture",
+      "label": {
+        "zh": "预测与表示学习",
+        "en": "Prediction and representation"
+      },
+      "description": {
+        "zh": "以监督学习、预训练表示或不确定性建模连接输入与性质；可以服务于挖掘、排序和可靠性评价。",
+        "en": "Connects inputs with properties through supervised learning, learned representations or uncertainty modeling; can support mining, ranking and reliability assessment."
+      },
+      "paper_ids": [
+        "PEP-0001",
+        "PEP-0004",
+        "PEP-0006",
+        "PEP-0010",
+        "PEP-0011",
+        "PEP-0026",
+        "PEP-0027",
+        "PEP-0028",
+        "PEP-0031",
+        "PEP-0035"
+      ]
+    },
+    {
+      "id": "vae",
+      "kind": "architecture",
+      "label": {
+        "zh": "变分自编码器",
+        "en": "Variational autoencoders"
+      },
+      "description": {
+        "zh": "通过编码、潜变量与解码组织序列生成、类似物提出或潜空间优化。",
+        "en": "Organizes sequence generation, analogue proposals or latent optimization through encoding, latent variables and decoding."
+      },
+      "paper_ids": [
+        "PEP-0002",
+        "PEP-0012"
+      ]
+    },
+    {
+      "id": "adversarial",
+      "kind": "architecture",
+      "label": {
+        "zh": "对抗生成",
+        "en": "Adversarial generation"
+      },
+      "description": {
+        "zh": "以生成器与判别信号学习候选分布；本库入口为抗病毒肽的混合生成研究。",
+        "en": "Learns candidate distributions through a generator and adversarial signal; represented here by a hybrid antiviral-peptide study."
+      },
+      "paper_ids": [
+        "PEP-0008"
+      ]
+    },
+    {
+      "id": "language_models",
+      "kind": "architecture",
+      "label": {
+        "zh": "语言模型与智能体",
+        "en": "Language models and agents"
+      },
+      "description": {
+        "zh": "既包括用于表示与预测的蛋白语言模型，也包括掩码设计、自回归生成及语言模型智能体；这些用途不能等同。",
+        "en": "Includes protein language models for representation or prediction, masked design, autoregressive generation and language-model agents; these uses are distinct."
+      },
+      "paper_ids": [
+        "PEP-0005",
+        "PEP-0006",
+        "PEP-0009",
+        "PEP-0011",
+        "PEP-0013",
+        "PEP-0015",
+        "PEP-0021"
+      ]
+    },
+    {
+      "id": "diffusion_flow",
+      "kind": "architecture",
+      "label": {
+        "zh": "扩散与流模型",
+        "en": "Diffusion and flow models"
+      },
+      "description": {
+        "zh": "涵盖序列或几何空间中的扩散、离散扩散与流匹配；生成任务与构象采样、对接任务分别归类。",
+        "en": "Covers diffusion, discrete diffusion and flow matching in sequence or geometric spaces; generation, ensemble sampling and docking remain distinct tasks."
+      },
+      "paper_ids": [
+        "PEP-0007",
+        "PEP-0013",
+        "PEP-0016",
+        "PEP-0018",
+        "PEP-0019",
+        "PEP-0020",
+        "PEP-0023",
+        "PEP-0029"
+      ]
+    },
+    {
+      "id": "structure_conditioning",
+      "kind": "control",
+      "label": {
+        "zh": "结构条件与共设计",
+        "en": "Structural conditioning and co-design"
+      },
+      "description": {
+        "zh": "以靶点几何、化学连接或结构反馈约束建模与设计，是跨模型家族的控制方式。",
+        "en": "Uses target geometry, chemical connectivity or structural feedback to constrain modeling and design; a control strategy across model families."
+      },
+      "paper_ids": [
+        "PEP-0016",
+        "PEP-0017",
+        "PEP-0019",
+        "PEP-0020",
+        "PEP-0023",
+        "PEP-0029",
+        "PEP-0030"
+      ]
+    },
+    {
+      "id": "search_optimization",
+      "kind": "control",
+      "label": {
+        "zh": "目标导向搜索与策略",
+        "en": "Goal-directed search and policies"
+      },
+      "description": {
+        "zh": "本库显式入口包括贝叶斯优化与强化学习；它们可与生成模型组合，不是互斥的生成架构。",
+        "en": "Explicit entry points here include Bayesian optimization and reinforcement learning; they can be combined with generators and are not mutually exclusive generator architectures."
+      },
+      "paper_ids": [
+        "PEP-0012",
+        "PEP-0015",
+        "PEP-0022"
+      ]
+    }
+  ],
+  "axes": [
+    {
+      "label": {
+        "zh": "任务",
+        "en": "Task"
+      },
+      "text": {
+        "zh": "要解决什么问题？挖掘、预测、建模、生成、优化或反馈。",
+        "en": "What problem is addressed: mining, prediction, modeling, generation, optimization or feedback?"
+      }
+    },
+    {
+      "label": {
+        "zh": "模型与策略",
+        "en": "Models and strategies"
+      },
+      "text": {
+        "zh": "怎样组织表示、候选分布、条件信号与搜索？",
+        "en": "How are representations, candidate distributions, conditions and search organized?"
+      }
+    },
+    {
+      "label": {
+        "zh": "肽的对象",
+        "en": "Peptide scope"
+      },
+      "text": {
+        "zh": "线性、环状、非天然残基与不同功能端点，是另一组交叉标签。",
+        "en": "Linear or cyclic peptides, non-canonical residues and functional endpoints form another set of cross-cutting labels."
+      }
+    }
+  ],
+  "comparison_dimensions": [
+    {
+      "label": {
+        "zh": "候选与对象",
+        "en": "Candidates and scope"
+      },
+      "question": {
+        "zh": "候选来自已有库还是新生成？肽长、拓扑、残基与修饰支持到哪里？",
+        "en": "Are candidates retrieved or generated? Which lengths, topologies, residues and modifications are supported?"
+      }
+    },
+    {
+      "label": {
+        "zh": "条件与约束",
+        "en": "Conditions and constraints"
+      },
+      "question": {
+        "zh": "靶点、功能或骨架条件怎样进入模型？约束在生成前、中还是后实施？",
+        "en": "How do target, function or backbone conditions enter the model? Are constraints applied before, during or after generation?"
+      }
+    },
+    {
+      "label": {
+        "zh": "数据与泛化",
+        "en": "Data and generalization"
+      },
+      "question": {
+        "zh": "同源序列、近重复、母肽变体与跨库重叠怎样隔离？外部测试回答了什么？",
+        "en": "How are homologues, near duplicates, parent-peptide variants and cross-database overlaps separated? What does external testing establish?"
+      }
+    },
+    {
+      "label": {
+        "zh": "预算与权衡",
+        "en": "Budgets and trade-offs"
+      },
+      "question": {
+        "zh": "报告了多少采样、评分、合成和送测？活性、毒性、稳定性与通透性怎样权衡？",
+        "en": "How many candidates were sampled, scored, synthesized and tested? How are activity, toxicity, stability and permeability balanced?"
+      }
+    },
+    {
+      "label": {
+        "zh": "证据与反馈",
+        "en": "Evidence and feedback"
+      },
+      "question": {
+        "zh": "结论依据预测、已有实验还是新实验？新测量是否真正更新了下一轮？",
+        "en": "Do conclusions rely on predictions, existing measurements or new experiments? Do new measurements actually update another round?"
+      }
+    }
+  ],
+  "evidence_levels": [
+    {
+      "label": {
+        "zh": "计算评价",
+        "en": "Computational evaluation"
+      },
+      "question": {
+        "zh": "指标、基线和划分是否公平？",
+        "en": "Are metrics, baselines and splits comparable?"
+      }
+    },
+    {
+      "label": {
+        "zh": "独立数据验证",
+        "en": "Independent-data validation"
+      },
+      "question": {
+        "zh": "在未见序列或新实验条件下能否泛化？",
+        "en": "Does the method generalize to unseen sequences or new assay settings?"
+      }
+    },
+    {
+      "label": {
+        "zh": "前瞻实验",
+        "en": "Prospective experiments"
+      },
+      "question": {
+        "zh": "实际合成与送测的分母、对照和成功定义是什么？",
+        "en": "What are the denominators, controls and success criteria for new synthesis and testing?"
+      }
+    },
+    {
+      "label": {
+        "zh": "实验反馈更新",
+        "en": "Updates from experimental feedback"
+      },
+      "question": {
+        "zh": "新增结果改变了哪个模型、约束或选样决策？",
+        "en": "Which model, constraint or selection decision changes after new measurements?"
+      }
+    }
+  ],
+  "evidence_note": {
+    "zh": "这些是阅读全文时要核查的维度，不是已给论文授予的证据等级。数据库验证、结构验证与多轮实验闭环须分别记录。",
+    "en": "These are dimensions to verify in full texts, not evidence grades already assigned to papers. Record database validation, structural validation and iterative experimental loops separately."
+  },
+  "reading_paths": [
+    {
+      "label": {
+        "zh": "先建立全局认识",
+        "en": "Start with the landscape"
+      },
+      "description": {
+        "zh": "从综述梳理任务与挑战，再沿下方任务进入原始研究。",
+        "en": "Use reviews to establish tasks and challenges, then follow a task into primary studies."
+      },
+      "target": "reviews"
+    },
+    {
+      "label": {
+        "zh": "从功能序列到候选优化",
+        "en": "From functional sequences to optimization"
+      },
+      "description": {
+        "zh": "比较天然挖掘、条件生成和目标导向改造，追踪候选来源与筛选分母。",
+        "en": "Compare natural mining, conditional generation and goal-directed modification; track candidate sources and selection denominators."
+      },
+      "paper_ids": [
+        "PEP-0003",
+        "PEP-0002",
+        "PEP-0012"
+      ]
+    },
+    {
+      "label": {
+        "zh": "从构象到靶点条件设计",
+        "en": "From conformations to target-conditioned design"
+      },
+      "description": {
+        "zh": "先区分构象采样与候选共设计，再比较几何条件与序列条件。",
+        "en": "Distinguish ensemble sampling from candidate co-design, then compare geometric and sequence conditioning."
+      },
+      "paper_ids": [
+        "PEP-0018",
+        "PEP-0019",
+        "PEP-0016",
+        "PEP-0021"
+      ]
+    }
+  ],
+  "mapping_basis": {
+    "zh": "技术路线按本库已核对的题名、摘要与标签逐条整理；矩阵只统计明确映射的研究条目。空格表示本库未配置对应映射，不代表该方向不存在。",
+    "en": "Technical routes are curated from the checked titles, abstracts and tags in this collection. The matrix counts only explicitly mapped studies. Empty cells indicate no mapped entry here, not an absence of research."
+  }
+}

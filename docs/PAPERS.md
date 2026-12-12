@@ -1,6 +1,6 @@
 # 多肽设计文献目录
 
-更新：2026-12-03（Asia/Shanghai）。共收录 36 篇文献。
+更新：2026-12-12（Asia/Shanghai）。共收录 50 篇文献。
 
 本目录由 `data/papers.json` 生成。按一个主类登记、用多标签关联；不重复计算同一篇论文。
 尚未完成系统检索；所有证据类型均应以各条目核查状态为准。空证据字段表示待核查，不表示没有实验。
@@ -13,11 +13,14 @@
 | PEP-0011 · [HMD-AMP](https://doi.org/10.1038/s41551-026-01630-w) | 2026 · Nature Biomedical Engineering | 关注蛋白语言模型对远缘抗菌肽的识别能力，将序列空间外推与候选验证联系起来。 | 摘要级初筛；证据待复核 |
 | PEP-0003 · [AMPSphere](https://doi.org/10.1016/j.cell.2024.05.013) | 2024 · Cell | 将全球宏基因组与微生物基因组转为大规模候选肽目录，展示天然序列空间挖掘如何衔接实验检验。 | 摘要级初筛；证据待复核 |
 | PEP-0004 · [APEX](https://doi.org/10.1038/s41551-024-01201-x) | 2024 · Nature Biomedical Engineering | 以多任务活性预测挖掘灭绝生物蛋白组中的候选短肽，为比较不同来源的可探索序列空间提供实例。 | 摘要级初筛；证据待复核 |
+| PEP-0044 · [AMP identification & design review](https://doi.org/10.1038/s44222-024-00152-x) | 2024 · Nature Reviews Bioengineering | 串联抗菌肽识别、性质预测和生成设计，适合建立从训练数据到候选验证的任务地图。 | 摘要级初筛；证据待复核 |
 | PEP-0001 · [AMPlify](https://doi.org/10.1186/s12864-022-08310-4) | 2022 · BMC Genomics | 以注意力模型排序基因组来源的候选短肽，是理解预测器怎样进入多肽发现流程的早期实例。 | 摘要级初筛；证据待复核 |
 
 ### PEP-0011 · HMD-AMP
 
 **题名：** Uncovering evolutionarily remote and highly potent antimicrobial peptides with protein language models
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -31,6 +34,8 @@
 
 **题名：** Discovery of antimicrobial peptides in the global microbiome with machine learning
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** AMP, metagenomics, sequence-mining, microbiome, catalogue
@@ -43,6 +48,8 @@
 
 **题名：** Deep-learning-enabled antibiotic discovery through molecular de-extinction
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** AMP, multitask-learning, proteome-mining, molecular-de-extinction
@@ -51,9 +58,25 @@
 
 **核查来源：** [publisher_search_result](https://www.nature.com/articles/s41551-024-01201-x)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/38862735/)
 
+### PEP-0044 · AMP identification & design review
+
+**题名：** Machine learning for antimicrobial peptide identification and design
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, AMP, machine-learning, discovery, generative-model
+
+**精读问题：** 分类、活性回归和从头生成各自解决什么问题？毒性、稳定性、数据划分与验证条件如何影响可比性？
+
+**核查来源：** [publisher_search_result](https://www.nature.com/articles/s44222-024-00152-x)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/39850516/)
+
 ### PEP-0001 · AMPlify
 
 **题名：** AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -68,6 +91,7 @@
 | 编号 / 工作 | 年份 / 出处 | 收录用途 | 核查状态 |
 |---|---|---|---|
 | PEP-0027 · [PEGASUS](https://doi.org/10.1021/acs.jmedchem.5c01836) | 2026（在线 2025-12-22） · Journal of Medicinal Chemistry | 结合代理测量与计算特征研究环肽通透性，并讨论通透性、极性与溶解度的共同约束。 | 摘要级初筛；证据待复核 |
+| PEP-0048 · [Membrane-active peptide design review](https://doi.org/10.1021/acs.chemrev.6c00100) | 2026 · Chemical Reviews | 围绕膜活性肽把构象、性质、靶标相互作用与递送联系起来，适合扩展只关注序列生成的综述视角。 | 摘要级初筛；证据待复核 |
 | PEP-0026 · [MultiCycPermea](https://doi.org/10.1186/s12915-025-02166-2) | 2025 · BMC Biology | 融合结构图像与序列信息预测环肽通透性，适合考察多模态表示的增益与边界。 | 摘要级初筛；证据待复核 |
 | PEP-0035 · [PepLand](https://doi.org/10.1093/bib/bbaf367) | 2025 · Briefings in Bioinformatics | 从原子与片段表示出发，讨论天然和非天然多肽性质预测的通用表示与迁移。 | 摘要级初筛；证据待复核 |
 | PEP-0006 · [PepNet](https://doi.org/10.1038/s42003-024-06911-1) | 2024 · Communications Biology | 用预训练蛋白语言模型提取短肽信息，同时预测抗菌与抗炎功能，可作为生成模型下游性质评估的阅读入口。 | 摘要级初筛；证据待复核 |
@@ -75,6 +99,8 @@
 ### PEP-0027 · PEGASUS
 
 **题名：** PEGASUS: Unlocking Polarity in Cell-Permeable Cyclic Peptides Using AI Models Built on Massively Parallel Biological Assays
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -84,9 +110,25 @@
 
 **核查来源：** [publisher_search_result](https://pubs.acs.org/doi/10.1021/acs.jmedchem.5c01836)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/41428990/)
 
+### PEP-0048 · Membrane-active peptide design review
+
+**题名：** Computational Platforms for Membrane-Active Peptide Therapeutic Design
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, membrane-active, structure-function, molecular-modeling, machine-learning, developability
+
+**精读问题：** 哪些问题适合统计学习，哪些需要物理建模或实验约束？设计指标与体内暴露、递送之间仍有哪些断点？
+
+**核查来源：** [publisher_search_result](https://pubs.acs.org/doi/10.1021/acs.chemrev.6c00100)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/42916407/)
+
 ### PEP-0026 · MultiCycPermea
 
 **题名：** MultiCycPermea: accurate and interpretable prediction of cyclic peptide permeability using a multimodal image-sequence model
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -100,6 +142,8 @@
 
 **题名：** PepLand: a large-scale pre-trained peptide representation model for a comprehensive landscape of both canonical and non-canonical amino acids
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** representation-learning, pretraining, non-canonical, GNN, permeability
@@ -111,6 +155,8 @@
 ### PEP-0006 · PepNet
 
 **题名：** PepNet: an interpretable neural network for anti-inflammatory and antimicrobial peptides prediction using a pre-trained protein language model
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -126,11 +172,14 @@
 |---|---|---|---|
 | PEP-0030 · [HighFold4](https://doi.org/10.1093/bib/bbag505) | 2026 · Briefings in Bioinformatics | 在环肽结构预测中显式表达化学连接，区分闭环拓扑与具体连接化学的约束。 | 摘要级初筛；证据待复核 |
 | PEP-0029 · [RAPiDock](https://doi.org/10.1038/s42256-025-01077-9) | 2025 · Nature Machine Intelligence | 面向蛋白—肽复合物的全原子扩散对接，连接结合姿势采样、物理约束与构象排序。 | 摘要级初筛；证据待复核 |
+| PEP-0047 · [Cyclic peptide design methods chapter](https://doi.org/10.1016/bs.mie.2025.09.016) | 2025 · Methods in Enzymology | 这篇综述性书章围绕环肽构象约束和骨架采样整理计算设计方法，连接机器学习与Rosetta路线。 | 摘要级初筛；证据待复核 |
 | PEP-0018 · [PepFlow · ensembles](https://doi.org/10.1038/s42256-024-00860-4) | 2024 · Nature Machine Intelligence | 以序列条件生成模型采样全原子肽构象集合，提供单一静态结构之外的阅读视角。 | 摘要级初筛；证据待复核 |
 
 ### PEP-0030 · HighFold4
 
 **题名：** HighFold4: extending AlphaFold3 to accurate cyclic peptide conformation prediction via custom chemical connectivity
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -144,6 +193,8 @@
 
 **题名：** Protein–peptide docking with a rational and accurate diffusion generative model
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** peptide-protein-docking, diffusion, all-atom, noncanonical-amino-acids
@@ -152,9 +203,25 @@
 
 **核查来源：** [publisher_search_result](https://www.nature.com/articles/s42256-025-01077-9)
 
+### PEP-0047 · Cyclic peptide design methods chapter
+
+**题名：** Computational cyclic peptide design machine learning & Rosetta based methods
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, book-chapter, cyclic-peptide, Rosetta, machine-learning, conformational-sampling
+
+**精读问题：** 环化与非天然残基如何改变采样和设计约束？不同路线对结构可行性的验证标准是否一致？
+
+**核查来源：** [abstract_page](https://pubmed.ncbi.nlm.nih.gov/41266039/)
+
 ### PEP-0018 · PepFlow · ensembles
 
 **题名：** Direct conformational sampling from peptide energy landscapes through hypernetwork-conditioned diffusion
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -176,6 +243,8 @@
 
 **题名：** A generative artificial intelligence approach for peptide antibiotic optimization
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** AMP, transformer-VAE, Bayesian-optimization, latent-space, template-optimization
@@ -188,6 +257,8 @@
 
 **题名：** PepINVENT: generative peptide design beyond natural amino acids
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** noncanonical-amino-acids, reinforcement-learning, masked-completion, multi-objective
@@ -199,6 +270,8 @@
 ### PEP-0005 · deepAMP
 
 **题名：** A Foundation Model Identifies Broad-Spectrum Antimicrobial Peptides against Drug-Resistant Bacterial Infection
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -216,19 +289,26 @@
 | PEP-0015 · [MAC-AMP](https://openreview.net/pdf?id=iW1zfncsbc) | 2026 · ICLR 2026 | 把多目标肽序列设计组织为多智能体评议与强化学习循环，可与VAE和扩散模型的评分及控制机制比较。 | 摘要级初筛；证据待复核 |
 | PEP-0021 · [PepMLM](https://doi.org/10.1038/s41587-025-02761-2) | 2026（在线 2025-08-13） · Nature Biotechnology | 从靶蛋白序列出发设计线性结合肽，适合与依赖靶点三维结构的方法对照阅读。 | 摘要级初筛；证据待复核 |
 | PEP-0023 · [HFGuidedDesign](https://doi.org/10.1039/d6sc02631a) | 2026 · Chemical Science | 在离散序列扩散过程中引入结构反馈，把环肽生成与复合物评价相连接。 | 摘要级初筛；证据待复核 |
+| PEP-0040 · [Generative AI for peptide drugs · review](https://doi.org/10.1039/d5cc04998a) | 2026（在线 2025-12-05） · Chemical Communications | 将生成架构、相互作用建模、筛选和递送联系起来，适合比较序列设计与结构感知设计的共同约束。 | 摘要级初筛；证据待复核 |
+| PEP-0050 · [Generative peptide discovery perspective](https://doi.org/10.1016/j.cclet.2026.113345) | 2026 · Chinese Chemical Letters | 这篇短篇概述（Short communication）按结构、序列与功能组织生成策略，重点讨论环肽、D肽和拓扑约束。 | 摘要级初筛；证据待复核 |
 | PEP-0007 · [AMPGen](https://doi.org/10.1038/s42003-025-08282-7) | 2025 · Communications Biology | 将进化信息条件、扩散生成和多阶段候选评分结合，用于缺乏稳定结构的功能短肽设计。 | 摘要级初筛；证据待复核 |
 | PEP-0008 · [AVP hybrid generator](https://doi.org/10.1038/s41598-025-11328-9) | 2025 · Scientific Reports | 把对抗生成与序列分类器组合到抗病毒肽场景，适合比较功能端点变化时生成与筛选框架的可迁移性。 | 摘要级初筛；证据待复核 |
 | PEP-0009 · [ProteoGPT](https://doi.org/10.1038/s41564-025-02114-4) | 2025 · Nature Microbiology | 以共享预训练语言模型连接天然序列挖掘和非天然候选生成，便于比较两条发现路径及其筛选偏差。 | 摘要级初筛；证据待复核 |
 | PEP-0010 · [DLFea4AMPGen](https://doi.org/10.1038/s41467-025-64378-y) | 2025 · Nature Communications | 依据模型归因提取功能相关片段并构造候选子空间，提供不同于端到端序列生成的设计思路。 | 摘要级初筛；证据待复核 |
 | PEP-0016 · [RFpeptides](https://doi.org/10.1038/s41589-025-01929-w) | 2025 · Nature Chemical Biology | 将扩散骨架生成扩展到靶点结合大环肽，并以结合实验和复合物结构连接设计与验证。 | 摘要级初筛；证据待复核 |
 | PEP-0017 · [AfCycDesign](https://doi.org/10.1038/s41467-025-59940-7) | 2025 · Nature Communications | 通过环状相对位置编码，把结构预测、序列重设计与从头环肽设计放入同一框架。 | 摘要级初筛；证据待复核 |
+| PEP-0039 · [Target-specific peptide design · review](https://doi.org/10.1016/j.drudis.2025.104300) | 2025 · Drug Discovery Today | 从蛋白相互作用界面与肽柔性出发，梳理靶点特异性肽结合物生成，连接结构条件与候选设计。 | 摘要级初筛；证据待复核 |
+| PEP-0045 · [AI methods for AMPs review](https://doi.org/10.1111/1751-7915.70072) | 2025 · Microbial Biotechnology | 把蛋白语言模型、图神经网络和结构引导策略放入抗菌肽发现与设计框架，补充模型家族之间的联系与局限。 | 摘要级初筛；证据待复核 |
 | PEP-0019 · [PepFlow · co-design](https://proceedings.mlr.press/v235/li24o.html) | 2024 · ICML 2024 · PMLR 235 | 联合建模残基类型、骨架与侧链，研究靶点条件下的全原子肽设计。 | 摘要级初筛；证据待复核 |
 | PEP-0020 · [PepGLAD](https://doi.org/10.52202/079017-2379) | 2024 · NeurIPS 2024 | 将全原子残基压缩到几何潜空间，在结合位点条件下进行肽序列与结构共设计。 | 摘要级初筛；证据待复核 |
 | PEP-0002 · [HydrAMP](https://doi.org/10.1038/s41467-023-36994-z) | 2023 · Nature Communications | 用条件变分自编码器将序列表示与抗菌属性分开，兼顾从头生成和模板类似物生成。 | 摘要级初筛；证据待复核 |
+| PEP-0046 · [Deep generative models review](https://doi.org/10.1039/d1dd00024a) | 2022 · Digital Discovery | 作为生成式多肽设计的早期方法导读，帮助区分序列表示、潜空间、生成架构与性质条件。 | 摘要级初筛；证据待复核 |
 
 ### PEP-0013 · ARCADIAMP
 
 **题名：** Discovery of potent low-toxicity antimicrobial peptides through diffusion modeling
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -242,6 +322,8 @@
 
 **题名：** MAC-AMP: A Closed-Loop Multi-Agent Collaboration System for Multi-Objective Antimicrobial Peptide Design
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** AMP, LLM-agent, multi-agent, reinforcement-learning, multi-objective, computational-feedback
@@ -253,6 +335,8 @@
 ### PEP-0021 · PepMLM
 
 **题名：** Target sequence-conditioned design of peptide binders using masked language modeling
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -266,6 +350,8 @@
 
 **题名：** HFGuidedDesign: de novo design of cyclic peptide binders via structure-guided discrete diffusion
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** cyclic-peptide, discrete-diffusion, structure-guidance, target-conditioned
@@ -274,9 +360,39 @@
 
 **核查来源：** [article_page](https://pmc.ncbi.nlm.nih.gov/articles/PMC13334703/)
 
+### PEP-0040 · Generative AI for peptide drugs · review
+
+**题名：** Peptide-based drug design using generative AI
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, therapeutic-peptides, generative-models, structure-aware, screening, delivery
+
+**精读问题：** 不同生成架构怎样编码条件，溶解性、免疫原性和毒性等限制在设计流程的哪个阶段被处理？
+
+**核查来源：** [article_page](https://pmc.ncbi.nlm.nih.gov/articles/PMC13060724/)；[publisher_search_result](https://pubs.rsc.org/en/content/articlepdf/2026/cc/d5cc04998a)
+
+### PEP-0050 · Generative peptide discovery perspective
+
+**题名：** Opportunities and challenges of artificial intelligence-driven peptide discovery
+
+**文献类型：** 观点与展望
+
+**发表状态：** 正式发表
+
+**标签：** perspective, short-communication, generative-model, cyclic-peptide, D-peptide, topology-constrained
+
+**精读问题：** 哪些条件由模型直接编码，哪些依赖生成后筛选？非天然残基和D肽的支持范围是否经独立验证？
+
+**核查来源：** [publisher_search_result](https://www.sciencedirect.com/science/article/pii/S1001841726009848)
+
 ### PEP-0007 · AMPGen
 
 **题名：** AMPGen: an evolutionary information-reserved and diffusion-driven generative model for de novo design of antimicrobial peptides
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -290,6 +406,8 @@
 
 **题名：** A hybrid framework of generative deep learning for antiviral peptide discovery
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** antiviral-peptide, WGAN-GP, BiLSTM, applicability-domain, computational-screening
@@ -301,6 +419,8 @@
 ### PEP-0009 · ProteoGPT
 
 **题名：** A generative artificial intelligence approach for the discovery of antimicrobial peptides against multidrug-resistant bacteria
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -314,6 +434,8 @@
 
 **题名：** DLFea4AMPGen de novo design of antimicrobial peptides by integrating features learned from deep learning models
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** AMP, feature-attribution, SHAP, sequence-subspace, multifunctional-peptide
@@ -325,6 +447,8 @@
 ### PEP-0016 · RFpeptides
 
 **题名：** Accurate de novo design of high-affinity protein-binding macrocycles using deep learning
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -338,6 +462,8 @@
 
 **题名：** Cyclic peptide structure prediction and design using AlphaFold2
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** cyclic-peptide, AlphaFold2, sequence-structure-codesign, structure-prediction
@@ -346,9 +472,39 @@
 
 **核查来源：** [publisher_search_result](https://www.nature.com/articles/s41467-025-59940-7)
 
+### PEP-0039 · Target-specific peptide design · review
+
+**题名：** Artificial intelligence in peptide-based drug design
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, therapeutic-peptides, PPI, target-conditioned, deep-generative-models
+
+**精读问题：** 靶点信息如何进入生成模型，结构匹配与真实结合及功能证据之间还存在哪些差距？
+
+**核查来源：** [abstract_page](https://pubmed.ncbi.nlm.nih.gov/39842504/)；[publisher_search_result](https://www.sciencedirect.com/science/article/pii/S1359644625000133)
+
+### PEP-0045 · AI methods for AMPs review
+
+**题名：** AI Methods for Antimicrobial Peptides: Progress and Challenges
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, AMP, protein-language-model, GNN, structure-guided, evaluation
+
+**精读问题：** 表示、任务标签与学习目标如何组合？新架构的优势是否能在相同数据和独立验证条件下保留？
+
+**核查来源：** [publisher_search_result](https://enviromicro-journals.onlinelibrary.wiley.com/doi/full/10.1111/1751-7915.70072)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/39754551/)；[article_search_result](https://pmc.ncbi.nlm.nih.gov/articles/PMC11702388/)
+
 ### PEP-0019 · PepFlow · co-design
 
 **题名：** Full-Atom Peptide Design based on Multi-modal Flow Matching
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -362,6 +518,8 @@
 
 **题名：** Full-Atom Peptide Design with Geometric Latent Diffusion
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** target-conditioned, latent-diffusion, sequence-structure-codesign, all-atom
@@ -374,6 +532,8 @@
 
 **题名：** Discovering highly potent antimicrobial peptides with deep generative model HydrAMP
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** AMP, conditional-VAE, latent-space, analogue-generation
@@ -381,6 +541,20 @@
 **精读问题：** 条件控制、潜空间变化和候选预筛选各自贡献了多少改进，如何与模板相似性区分？
 
 **核查来源：** [publisher_search_result](https://www.nature.com/articles/s41467-023-36994-z)
+
+### PEP-0046 · Deep generative models review
+
+**题名：** Deep generative models for peptide design
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, generative-model, VAE, GAN, representation, foundational
+
+**精读问题：** 生成表示是否可还原为有效多肽，模型学习的分布与功能优化目标又怎样连接？
+
+**核查来源：** [publisher_search_result](https://pubs.rsc.org/en/content/articlelanding/2022/dd/d1dd00024a)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/35769205/)
 
 ## 实验反馈与闭环筛选
 
@@ -391,6 +565,8 @@
 ### PEP-0031 · CycloPepper
 
 **题名：** CycloPepper: a machine learning platform for predicting cyclization outcomes and optimizing synthesis of therapeutic cyclopeptides
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -407,15 +583,23 @@
 | PEP-0014 · [AMP Challenge](https://doi.org/10.1186/s13059-026-04316-3) | 2026 · Genome Biology | 提出统一盲测以检验计算指标与实测肽功能之间的联系；这是一篇挑战赛计划说明，尚非完成的模型排名。 | 题录已核对；证据待复核 |
 | PEP-0033 · [DRAMP 5.0](https://doi.org/10.1093/nar/gkag989) | 2026 · Nucleic Acids Research | 以序列与结构联合记录连接非天然残基、化学修饰和AI设计数据整理；是DRAMP数据库的后续更新论文。 | 摘要级初筛；证据待复核 |
 | PEP-0036 · [PepBenchmark](https://proceedings.iclr.cc/paper_files/paper/2026/hash/56a225639da77e8f7c0409f6d5ba996b-Abstract-Conference.html) | 2026 · ICLR 2026 | 将数据整理、预处理和模型评价放在同一框架内，作为比较多肽预测研究的基准入口。 | 摘要级初筛；证据待复核 |
+| PEP-0041 · [Data-driven peptide therapeutic design · review](https://doi.org/10.1093/bib/bbag220) | 2026 · Briefings in Bioinformatics | 综合传统机器学习、生成模型、强化学习和语言模型，用于对照序列与结构两条设计路线及其数据需求。 | 摘要级初筛；证据待复核 |
+| PEP-0042 · [Therapeutic peptide AI evidence · review](https://doi.org/10.3390/biom16101445) | 2026 · Biomolecules | 按肽类别、分子表示与验证深度审视AI设计，适合在综述写作中建立方法与转化证据分开的比较维度。 | 摘要级初筛；证据待复核 |
+| PEP-0043 · [Disease-first peptide translation · review](https://doi.org/10.2147/dddt.s652879) | 2026 · Drug Design, Development and Therapy | 以疾病需求和可开发性约束反推设计空间，帮助把生成序列、实验候选与治疗应用三个层级分开讨论。 | 摘要级初筛；证据待复核 |
+| PEP-0049 · [AMP database comparison review](https://doi.org/10.1016/j.peptides.2026.171523) | 2026 · Peptides | 比较APD、CAMP、DBAASP、dbAMP与DRAMP的收录范围、注释与访问方式，为模型数据来源的选择提供导读。 | 摘要级初筛；证据待复核 |
 | PEP-0025 · [Cyclic permeability benchmark](https://doi.org/10.1186/s13321-025-01083-4) | 2025 · Journal of Cheminformatics | 系统比较环肽通透性预测的表示、模型和数据划分，帮助建立比单一分数更完整的评价。 | 摘要级初筛；证据待复核 |
 | PEP-0032 · [DRAMP 4.0](https://doi.org/10.1093/nar/gkae1046) | 2025（在线 2024-11-11） · Nucleic Acids Research | 整理稳定性、溶血和细胞毒性注释，为多目标多肽设计提供数据来源；与后续5.0版本分别记录更新内容。 | 摘要级初筛；证据待复核 |
 | PEP-0034 · [dbAMP 3.0](https://doi.org/10.1093/nar/gkae1019) | 2025（在线 2024-11-14） · Nucleic Acids Research | 提供活性与结构注释的资源入口，适合检查实验标签与计算预测字段在训练数据中的边界。 | 摘要级初筛；证据待复核 |
 | PEP-0028 · [Permeability applicability domain](https://doi.org/10.1039/d4dd00056k) | 2024 · Digital Discovery | 以共形预测和外部数据讨论环肽性质模型的适用域，补充点预测之外的不确定性视角。 | 摘要级初筛；证据待复核 |
+| PEP-0037 · [Autonomous peptide discovery · review](https://doi.org/10.1093/bib/bbae275) | 2024 · Briefings in Bioinformatics | 把分类、数值预测、生成和验证连接为设计流程，适合作为建立AI多肽设计全局框架的起点。 | 摘要级初筛；证据待复核 |
+| PEP-0038 · [AI peptide drug discovery · perspective review](https://doi.org/10.3390/biom14101303) | 2024 · Biomolecules | 以叙述性综述梳理AI参与多肽设计、筛选和优化的方式，适合入门后再定位具体方法论文。 | 摘要级初筛；证据待复核 |
 | PEP-0024 · [CycPeptMPDB](https://doi.org/10.1021/acs.jcim.2c01573) | 2023 · Journal of Chemical Information and Modeling | 汇集环肽结构与实验通透性数据，为性质预测的数据来源和任务定义提供入口。 | 摘要级初筛；证据待复核 |
 
 ### PEP-0014 · AMP Challenge
 
 **题名：** AMP Challenge: towards a standardized, community-wide benchmark for AI-driven antimicrobial peptide design
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -429,6 +613,8 @@
 
 **题名：** DRAMP 5.0: an update integrating sequence and structure in a novel FASTS format for AI-driven design of antimicrobial peptides
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** database, AMP, non-canonical, representation, FASTS
@@ -441,6 +627,8 @@
 
 **题名：** PepBenchmark: A Standardized Benchmark for Peptide Machine Learning
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** benchmark, dataset, non-canonical, data-splitting, representation
@@ -449,9 +637,67 @@
 
 **核查来源：** [conference_search_result](https://proceedings.iclr.cc/paper_files/paper/2026/hash/56a225639da77e8f7c0409f6d5ba996b-Abstract-Conference.html)；[conference_search_result](https://openreview.net/forum?id=NskQgtSdll)
 
+### PEP-0041 · Data-driven peptide therapeutic design · review
+
+**题名：** Contemporary data-driven innovations in peptide-based therapeutic design
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, therapeutic-peptides, machine-learning, reinforcement-learning, language-models, structure-aware
+
+**精读问题：** 不同学习范式各解决什么任务，数据稀缺与验证缺口是否会改变方法之间的可比较性？
+
+**核查来源：** [article_page](https://academic.oup.com/bib/article/27/3/bbag220/8687186)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/42153319/)
+
+### PEP-0042 · Therapeutic peptide AI evidence · review
+
+**题名：** Artificial Intelligence for Therapeutic Peptide Discovery and Development
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, therapeutic-peptides, representation, data-quality, developability, evidence-framework
+
+**精读问题：** 方法学可靠性和转化深度应怎样分别记录，基准完整性与前瞻性证据需要哪些明确条件？
+
+**核查来源：** [article_page](https://www.mdpi.com/2218-273X/16/10/1445)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/42939699/)
+
+### PEP-0043 · Disease-first peptide translation · review
+
+**题名：** From AI-Generated Sequences to Therapeutic Peptide Candidates: A Disease-First Perspective on Computational Design, Developability, and Application
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, therapeutic-peptides, target-conditioned, multi-objective, developability, translation
+
+**精读问题：** 适应证、递送和安全要求怎样在生成之前限定设计问题，哪些后续实验才能支持候选继续开发？
+
+**核查来源：** [abstract_page](https://pubmed.ncbi.nlm.nih.gov/43081133/)
+
+### PEP-0049 · AMP database comparison review
+
+**题名：** Antimicrobial peptide databases: A detailed comparison and complementary features
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, AMP, database, data-quality, interoperability, data-curation
+
+**精读问题：** 不同数据库怎样记录活性条件、修饰与重复序列？整合训练集时哪些字段必须保留和统一？
+
+**核查来源：** [publisher_search_result](https://www.sciencedirect.com/science/article/pii/S0196978126000604)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/42790680/)
+
 ### PEP-0025 · Cyclic permeability benchmark
 
 **题名：** Systematic benchmarking of 13 AI methods for predicting cyclic peptide membrane permeability
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -465,6 +711,8 @@
 
 **题名：** DRAMP 4.0: an open-access data repository dedicated to the clinical translation of antimicrobial peptides
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** database, AMP, stability, hemolysis
@@ -476,6 +724,8 @@
 ### PEP-0034 · dbAMP 3.0
 
 **题名：** dbAMP 3.0: updated resource of antimicrobial activity and structural annotation of peptides in the post-pandemic era
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 
@@ -489,6 +739,8 @@
 
 **题名：** A methodology to correctly assess the applicability domain of cell membrane permeability predictors for cyclic peptides
 
+**文献类型：** 研究与资源
+
 **发表状态：** 正式发表
 
 **标签：** cyclic-peptide, membrane-permeability, uncertainty, conformal-prediction
@@ -497,9 +749,39 @@
 
 **核查来源：** [publisher_search_result](https://pubs.rsc.org/en/content/articlelanding/2024/dd/d4dd00056k)
 
+### PEP-0037 · Autonomous peptide discovery · review
+
+**题名：** Peptide-based drug discovery through artificial intelligence: towards an autonomous design of therapeutic peptides
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, therapeutic-peptides, prediction, generative-models, validation-pipeline
+
+**精读问题：** 分类器、亲和力预测器和生成器分别承担什么任务，文中提出的自动化流程哪些环节仍需实验支持？
+
+**核查来源：** [publisher_search_result](https://academic.oup.com/bib/article/25/4/bbae275/7690345)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/38856172/)
+
+### PEP-0038 · AI peptide drug discovery · perspective review
+
+**题名：** Future Perspective: Harnessing the Power of Artificial Intelligence in the Generation of New Peptide Drugs
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, therapeutic-peptides, screening, optimization, responsible-ai
+
+**精读问题：** 综述中的设计、筛选和优化案例各依赖什么数据，应用展望与已经完成的验证应怎样区分？
+
+**核查来源：** [article_page](https://www.mdpi.com/2218-273X/14/10/1303)；[pubmed_search_result](https://pubmed.ncbi.nlm.nih.gov/39456236/)
+
 ### PEP-0024 · CycPeptMPDB
 
 **题名：** CycPeptMPDB: A Comprehensive Database of Membrane Permeability of Cyclic Peptides
+
+**文献类型：** 研究与资源
 
 **发表状态：** 正式发表
 

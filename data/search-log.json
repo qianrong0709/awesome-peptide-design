@@ -638,5 +638,328 @@
     "PepLand uses the publisher publication date 2025-08-01; the issue label and PubMed issue date differ.",
     "PepBenchmark is indexed in the official ICLR 2026 proceedings; the exact formal online date is not verified.",
     "DRAMP 4.0 and 5.0 are separate database-update papers, not independent experimental datasets."
+  ],
+  "updated_on": "2026-12-12",
+  "updates": [
+    {
+      "date": "2026-12-12",
+      "purpose": "Reviews and perspectives for AI peptide design; existing research records are not claimed to have been re-audited",
+      "added_records": 14,
+      "searches": [
+        {
+          "date": "2026-12-12",
+          "query": "review artificial intelligence peptide therapeutics discovery development 2024 2025 Nature Review",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "peptide drug discovery artificial intelligence review 2023 2024 2025 PubMed",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Peptide-based drug design using generative AI\" DOI 2026",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Contemporary data-driven innovations in peptide-based therapeutic design\" DOI",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Artificial Intelligence for Therapeutic Peptide Discovery and Development\" DOI",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Future Perspective: Harnessing the Power of Artificial Intelligence in the Generation of New Peptide Drugs\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"From AI-Generated Sequences to Therapeutic Peptide Candidates\" DOI",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Peptide-based drug design using generative AI\" \"First published\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "review artificial intelligence peptide therapeutics design 2022 2023 general review data-driven",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubs.rsc.org \"d5cc04998a\" \"First published\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubmed.ncbi.nlm.nih.gov/38856172 \"Peptide-based drug discovery\" DOI",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:academic.oup.com \"Peptide-based drug discovery through artificial intelligence\" Published",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:dovepress.com \"From AI-Generated Sequences to Therapeutic Peptide Candidates\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"d5cc04998a\" \"December\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"d5cc04998a\" \"First published on\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"bbae275\" \"Authors\" Cabas-Mora",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubs.rsc.org/en/content/articlelanding/2026/cc/d5cc04998a \"05 Dec 2025\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Peptide-based drug design using generative AI\" \"05 December 2025\"",
+          "source": "public web search; primary publishers and PubMed/PMC indexes",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubmed.ncbi.nlm.nih.gov antimicrobial peptide design artificial intelligence generative review 2024 2025",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubmed.ncbi.nlm.nih.gov cyclic peptides machine learning review 2024 2025 2026",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubmed.ncbi.nlm.nih.gov peptide generative artificial intelligence review 2026",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "antimicrobial peptide generative AI review 2024 2025 Nature Reviews machine learning",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "cyclic peptide machine learning review 2024 2025 computational design review",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Generative models for antimicrobial peptide design: auto-encoders and beyond\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Machine learning for antimicrobial peptide identification and design\" \"Published\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"AI Methods for Antimicrobial Peptides: Progress and Challenges\" doi",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Opportunities and challenges of artificial intelligence-driven peptide discovery\" doi",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Computational cyclic peptide design machine learning & Rosetta based methods\" doi",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Deep generative models for peptide design\" doi",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Computational Platforms for Membrane-Active Peptide Therapeutic Design\" doi",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Antimicrobial Peptide Databases and Prediction Tools\" \"Toward a Standard Evaluation Framework\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Computational cyclic peptide design machine learning\" \"10.\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubmed.ncbi.nlm.nih.gov/43001936 \"Antimicrobial Peptide Databases\" \"Review\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Computational cyclic peptide design machine learning\" \"DOI\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Deep generative models for peptide design\" \"First published\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Computational Platforms for Membrane-Active Peptide Therapeutic Design\" \"Published\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Antimicrobial peptide databases: A detailed comparison and complementary features\" journal",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"AI Methods for Antimicrobial Peptides\" \"First published\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"d1dd00024a\" \"2022\" \"Published\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"d1dd00024a\" \"First\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"1751-7915.70072\" \"January\" \"2025\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubs.rsc.org \"d1dd00024a\" \"31 March 2022\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pmc.ncbi.nlm.nih.gov/articles/PMC11702388 \"2025 Jan 4\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "site:pubmed.ncbi.nlm.nih.gov/35769205 \"2022 Mar 31\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Machine learning for antimicrobial peptide identification and design\" \"Abstract\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Deep generative models for peptide design\" \"Abstract\" site:pubmed.ncbi.nlm.nih.gov",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Antimicrobial peptide databases: A detailed comparison\" \"Peptides\" \"2026\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        },
+        {
+          "date": "2026-12-12",
+          "query": "\"Opportunities and challenges of artificial intelligence-driven peptide discovery\" \"113345\" \"2026\"",
+          "source": "public web search; primary publisher, PubMed or PMC index",
+          "result_count": null
+        }
+      ],
+      "verification_notes": [
+        "This is targeted curation of broad AI-enabled peptide-design reviews, not an exhaustive systematic review. All seven records are formally published reviews; title words such as Perspective are not used to override the publisher or PubMed article classification.",
+        "The academic-search MCP tools named in the skill were not mounted. Public web retrieval of primary publisher/PubMed/PMC pages and primary-source search indexes was used; no secondary source was needed for included metadata.",
+        "Only metadata and abstracts were checked. Some page responses exposed additional body text, but fulltext_reviewed and reviewed evidence status were not assigned. Short reading guides and questions are original editorial orientation, not extracted claims of model performance or clinical success.",
+        "For bbae275, the OUP publisher page indexes publication on 2024-06-10, whereas PubMed displays an issue/record date of 2024-05-23. online_date follows the publisher publication date. The distinction is retained rather than silently copying the PubMed record date.",
+        "For bbag220, the directly accessed OUP publication history explicitly states Published: 19 May 2026. PubMed displays 2026-05-04 as its publication/issue date. online_date follows the publisher history.",
+        "For d5cc04998a, year=2026 follows Chemical Communications 62(3), 672–691. RSC publisher PDF search-index text explicitly states Published on 05 December 2025; online_date therefore records 2025-12-05. PMC author-manuscript availability in April 2026 and the 2026-01-13 collection date are not reused as first-online dates.",
+        "For the Ventura Biomolecules 2026 review, the directly accessed publisher page gives DOI 10.3390/biom16101445, volume 16 issue 10 article 1445, published 2026-10-03. Some PMC/PubMed indexed text renders an inconsistent DOI (biom160101445); that malformed value is not used. Publisher title, author and abstract identify the included article.",
+        "Future Perspective is explicitly classified Review on the MDPI publication page, so article_type remains review. Review scope labels are editorial reading categories, not mutually exclusive model-family assignments.",
+        "No clinical guidance, peptide sequences, laboratory procedures, full abstracts, private notes or downloaded full texts are included. Evidence arrays remain empty pending independent full-text review.",
+        "Query result counts were not reliably exposed and remain null. Searches used general public topic words or public identifiers only. Final candidate screening was restricted to formal publication years 2022–2026, prioritizing 2024–2026; the query engine did not consistently enforce a hard year filter.",
+        "These are targeted public-source reading entrances, not a systematic or exhaustive search. Core academic-search MCP tools were unavailable; primary publisher, PubMed and PMC pages/indexes were used through public web search.",
+        "All seven entries were checked at metadata/abstract level. Direct access often failed for Nature, Wiley, ACS, RSC, ScienceDirect or PubMed; corresponding sources are conservatively labelled publisher_search_result, pubmed_search_result or article_search_result. The Methods in Enzymology PubMed abstract page was directly opened and read. No paper is labelled fulltext_reviewed.",
+        "No full abstracts, downloaded full texts, figures, peptide sequences, private notes, or experimental procedures are stored in this output; reading notes and questions are concise original paraphrases.",
+        "Machine learning for antimicrobial peptide identification and design is a publisher-labelled Review Article; formal online date is 2024-02-26, issue date is May 2024.",
+        "AI Methods for Antimicrobial Peptides uses the PMC epub date 2025-01-04. Some institutional catalogues display a month-level issue placeholder as 2025-01-01; that placeholder is not used as first-online date.",
+        "Deep generative models for peptide design uses the PubMed Article date 2022-03-31 as first formal online date; its PubMed publication/collection date also appears as 2022-06-13. These dates are not substituted for each other.",
+        "Computational cyclic peptide design machine learning & Rosetta based methods is a review-style book chapter in Methods in Enzymology, volume 723, pages 455–476. publication_format is book_chapter and both reading notes state that format. PubMed first online is 2025-10-27.",
+        "Computational Platforms for Membrane-Active Peptide Therapeutic Design uses the ACS Published Online date 2026-09-01. PubMed also shows a later issue publication date of 2026-10-14. ACS lists Martin B. Ulmschneider in addition to the authors visible in the shorter PubMed index.",
+        "Antimicrobial peptide databases: A detailed comparison and complementary features is a publisher-labelled Review article in Peptides (2026), volume 201, article 171523; PubMed Article date is 2026-09-25 and issue date is October 2026.",
+        "Opportunities and challenges of artificial intelligence-driven peptide discovery is labelled Short communication by Chinese Chemical Letters. It is retained as an editorially grouped perspective/overview, not asserted to be the publisher's formal Review article type. publication_format is short_communication. It is an in-press journal pre-proof available online 2026-08-26, not an arXiv-style preprint; the final issue assignment was not verified.",
+        "Excluded from the review collection: Generative models for antimicrobial peptide design: auto-encoders and beyond (10.1186/s13040-026-00558-w) is a Research article presenting a comparative analysis, despite its overview-like title. The JCIM AMP database/prediction evaluation paper (10.1021/acs.jcim.6c02141) combines a survey with new benchmarking; it is not included in this review-only batch.",
+        "All evidence fields remain pending/empty. Abstract descriptions of experimental or clinical progress are not independently audited claims. Source presence and curation category do not certify model performance or therapeutic efficacy.",
+        "Queries with no exact or relevant results are retained in the search audit; unavailable hit counts remain null."
+      ]
+    }
   ]
 }

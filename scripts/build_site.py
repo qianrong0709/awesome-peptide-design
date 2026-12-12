@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the four local HTML pages using only the Python standard library."""
+"""Render the static HTML pages using only the Python standard library."""
 
 import argparse
 from html import escape
@@ -15,6 +15,10 @@ TEMPLATES = ROOT / "templates"
 PAGES = (
     ("home", "index.html", "概览", "多肽设计雷达 · Peptide Design Radar",
      "Peptide Design Radar — 连接序列、结构与功能的多肽设计文献地图。"),
+    ("atlas", "atlas.html", "设计总览", "AI 设计总览 · 多肽设计雷达",
+     "按研究任务、模型家族与证据组织 AI 多肽设计方法及对应文献。"),
+    ("reviews", "reviews.html", "综述导读", "综述导读 · 多肽设计雷达",
+     "从多肽 AI 设计综述与观点进入研究脉络，继续追踪原始研究证据。"),
     ("map", "map.html", "文献地图", "文献地图 · 多肽设计雷达",
      "按研究主题与发表年份浏览多肽设计文献，寻找新的阅读入口。"),
     ("papers", "papers.html", "文献库", "文献库 · 多肽设计雷达",
@@ -25,6 +29,19 @@ PAGES = (
 SHARED_SCRIPTS = [
     "assets/site-config.js", "assets/i18n.js", "assets/catalog-core.js", "assets/app.js",
 ]
+PAGE_SCRIPTS = {
+    "home": ["assets/vendor/3Dmol-min.js", "assets/peptide-structure.js", "assets/hero.js", "assets/year-panel.js", "assets/exhibit.js"],
+    "atlas": ["assets/atlas.js"],
+    "reviews": ["assets/reviews.js"],
+}
+PAGE_STYLES = {"atlas": ["assets/atlas.css"], "reviews": ["assets/reviews.css"]}
+VERSION = "20261212-p4"
+
+def page_assets(page_id):
+    styles = [f'  <link rel="stylesheet" href="{path}?v={VERSION}">' for path in PAGE_STYLES.get(page_id, [])]
+    scripts = [f'  <script src="{path}?v={VERSION}" defer></script>' for path in PAGE_SCRIPTS.get(page_id, [])]
+    return "\n".join(styles + scripts) + "\n" if styles or scripts else ""
+
 
 
 class PageStructure(HTMLParser):
@@ -97,7 +114,7 @@ def render_pages():
             nav_links=navigation(page_id),
             page_content=content,
             page_overlays=overlays,
-            hero_script='  <script src="assets/vendor/3Dmol-min.js?v=20261203-p3" defer></script>\n  <script src="assets/peptide-structure.js?v=20261203-p3" defer></script>\n<script src="assets/hero.js?v=20261203-p3" defer></script>\n  <script src="assets/year-panel.js?v=20261203-p3" defer></script>\n  <script src="assets/exhibit.js?v=20261203-p3" defer></script>\n' if page_id == "home" else "",
+            hero_script=page_assets(page_id),
         )
     return rendered
 
@@ -121,14 +138,14 @@ def validate_pages(rendered):
         if len(skip) != 1 or skip[0].get("href") != "#main-content":
             raise ValueError(f"{filename}: skip link must point to #main-content")
         if [link.get("href") for link in page.nav_links] != [item[1] for item in PAGES]:
-            raise ValueError(f"{filename}: primary navigation must link to all four HTML pages")
+            raise ValueError(f"{filename}: primary navigation must link to all six HTML pages")
         for link in page.nav_links:
             is_current = link.get("href") == filename
             if ("active" in link.get("class", "").split()) != is_current:
                 raise ValueError(f"{filename}: primary navigation active state is incorrect")
             if link.get("aria-current") != ("page" if is_current else None):
                 raise ValueError(f"{filename}: primary navigation aria-current is incorrect")
-        expected_scripts = SHARED_SCRIPTS + (["assets/vendor/3Dmol-min.js", "assets/peptide-structure.js", "assets/hero.js", "assets/year-panel.js", "assets/exhibit.js"] if page_id == "home" else [])
+        expected_scripts = SHARED_SCRIPTS + PAGE_SCRIPTS.get(page_id, [])
         if page.scripts != expected_scripts:
             raise ValueError(f"{filename}: unexpected script order or non-home hero script")
 
@@ -159,6 +176,8 @@ def validate_pages(rendered):
             "map": {"landscape", "heatmap", "topic-grid"},
             "papers": {"library", "paper-grid", "compare-tray", "detail-dialog", "compare-dialog", "toast"},
             "about": {"method", "about"},
+            "atlas": {"design-atlas", "atlas-content"},
+            "reviews": {"reviews-hub", "review-list"},
         }
         all_sections = set.union(*required.values())
         if not required[page_id].issubset(page.ids):
@@ -185,7 +204,7 @@ def main():
             print("Out-of-date HTML: " + ", ".join(stale), file=sys.stderr)
             print("Run: python3 scripts/build_site.py", file=sys.stderr)
             return 1
-        print("OK: four HTML pages match templates; IDs, navigation and local references are valid.")
+        print("OK: six HTML pages match templates; IDs, navigation and local references are valid.")
         return 0
     for filename, source in rendered.items():
         (ROOT / filename).write_text(source, encoding="utf-8")

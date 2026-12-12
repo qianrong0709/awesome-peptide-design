@@ -401,3 +401,17 @@ html[lang="en"] .method-steps summary>span[data-i18n] { line-height: 1.6; }
   .molecule-heading h2 { font-size: 18px; }
   .molecule-caption { align-items: flex-start; gap: 10px; }
 }
+
+/* Six destinations keep their full labels; smaller screens can scroll the navigation. */
+.header nav { gap: 20px; }
+.nav-link { white-space: nowrap; flex: none; }
+.article-kind { color: var(--focus); font-size: 11px; }
+@media(max-width:1100px) {
+  .header-inner { flex-wrap:wrap; gap:0 16px; padding-top:12px; }
+  .header nav { order:3; width:100%; margin-left:0; justify-content:flex-start; gap:27px; min-height:52px; overflow-x:auto; scrollbar-width:thin; }
+  .language-control { margin-left:auto; }
+  .nav-link.active:after { bottom:4px; }
+}
+@media(max-width:580px) { .header nav { gap:24px; min-height:48px; }.nav-link { font-size:12px; } }
+
+@media(max-width:1100px) { .header nav { scrollbar-width:none; } .header nav::-webkit-scrollbar { display:none; } }

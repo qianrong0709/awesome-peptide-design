@@ -27,7 +27,7 @@ FIELDS = [
     "tags", "relevance_note", "reading_question", "sources", "metadata_verified_on",
     "reading_status", "evidence_review_status", "evidence_types", "evidence_locators",
 ]
-CSV_FIELDS = FIELDS + ["authors"]
+CSV_FIELDS = FIELDS + ["article_type", "review_scope", "authors"]
 
 
 def normalized_title(title):
@@ -50,6 +50,8 @@ def validate(data):
         missing = set(FIELDS) - p.keys()
         if missing:
             raise ValueError(f"{p.get('id', '?')}: missing fields {sorted(missing)}")
+        if p.get("article_type", "research") not in ("research", "review", "perspective"):
+            raise ValueError("Invalid article type")
         pid = p["id"]
         if not re.fullmatch(r"PEP-\d{4}", pid) or pid in ids:
             raise ValueError(f"Invalid or duplicate ID: {pid}")
@@ -147,7 +149,7 @@ def render(data):
         text.append("")
         for p in group:
             text += [f"### {p['id']} · {p['short_name']}", "", f"**题名：** {p['title']}", "",
-                     f"**发表状态：** {'预印本（未经同行评议）' if p['publication_status'] == 'preprint' else '正式发表'}", "",
+                     f"**文献类型：** {dict(research='研究与资源', review='综述', perspective='观点与展望').get(p.get('article_type', 'research'))}", "", f"**发表状态：** {'预印本（未经同行评议）' if p['publication_status'] == 'preprint' else '正式发表'}", "",
                      f"**标签：** {', '.join(p['tags'])}", "", f"**精读问题：** {p['reading_question']}", "",
                      "**核查来源：** " + "；".join(f"[{source['level']}]({source['url']})" for source in p["sources"]), ""]
     stream = io.StringIO(newline="")

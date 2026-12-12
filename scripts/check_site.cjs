@@ -19,7 +19,7 @@ assert.deepEqual(filter({ savedOnly: true }, new Set([savedPaper.id])).map(p => 
 assert.equal(filter({ sort: 'year-asc' })[0].year, 2022);
 const matrix = core.counts(catalog.papers, Object.keys(catalog.categories), Array.from({ length: 5 }, (_, i) => 2022 + i));
 assert.equal(Object.values(matrix).flatMap(Object.values).reduce((a, b) => a + b, 0), catalog.papers.length);
-const csv = core.toCSV(filter({ year: '2022' }), catalog.categories);
+const csv = core.toCSV(filter({ year: '2022', articleType: 'research' }), catalog.categories);
 assert.ok(csv.startsWith('\ufeff'));
 assert.equal(csv.split('\r\n').length, 3); // Header + AMPlify + final newline.
 assert.ok(csv.includes('10.1186/s12864-022-08310-4'));
@@ -40,7 +40,22 @@ assert.deepEqual(filter({ query: 'negative sampling', category: 'evaluation_reso
 const escaped = core.toCSV([{ ...catalog.papers[0], title: '=1+1', relevance_note: 'a,"b"' }], catalog.categories);
 assert.ok(escaped.includes('"\'=1+1"'));
 assert.ok(escaped.includes('"a,""b"""'));
-const pages = { 'index.html': ['home', 'hero-stats'], 'map.html': ['map', 'heatmap'], 'papers.html': ['papers', 'paper-grid'], 'about.html': ['about', 'method'] };
+const reviews = filter({ articleType: 'review' });
+const perspectives = filter({ articleType: 'perspective' });
+const research = filter({ articleType: 'research' });
+assert.ok(reviews.length >= 10 && perspectives.length >= 1);
+assert.equal(reviews.length + perspectives.length + research.length, catalog.papers.length);
+assert.equal(research.length, 36, 'Original research/resource records retain stable IDs and type');
+assert.ok(reviews.some(p => p.doi === '10.1038/s44222-024-00152-x'));
+assert.ok(!research.some(p => p.tags.includes('review')));
+assert.ok(core.toCSV(reviews, catalog.categories, 'en').includes('Article type'));
+const atlas = JSON.parse(fs.readFileSync(path.join(root, 'data/atlas.json'), 'utf8'));
+assert.deepEqual(new Set(atlas.tasks.map(x => x.id)), new Set(Object.keys(catalog.categories)));
+for (const family of atlas.families) {
+  assert.equal(family.paper_ids.length, new Set(family.paper_ids).size);
+  for (const id of family.paper_ids) assert.ok(research.some(p => p.id === id), 'Family mapping references research/resource ID: ' + id);
+}
+const pages = { 'index.html': ['home', 'hero-stats'], 'map.html': ['map', 'heatmap'], 'papers.html': ['papers', 'paper-grid'], 'about.html': ['about', 'method'], 'atlas.html': ['atlas', 'design-atlas'], 'reviews.html': ['reviews', 'reviews-hub'] };
 for (const [filename, [pageName, mainId]] of Object.entries(pages)) {
   const html = fs.readFileSync(path.join(root, filename), 'utf8');
   assert.ok(html.includes('data-page="' + pageName + '"'), 'Missing page identity: ' + filename);
@@ -58,8 +73,8 @@ for (const [filename, [pageName, mainId]] of Object.entries(pages)) {
     }
     assert.ok(fs.existsSync(path.join(root, decodeURIComponent(target.pathname))), 'Missing local asset: ' + match[1]);
   }
-  assert.equal(html.includes('src="assets/hero.js?v=20261203-p3"'), pageName === 'home', 'Only home loads peptide animation');
-  assert.equal(html.includes('src="assets/peptide-structure.js?v=20261203-p3"'), pageName === 'home', 'Only home loads the local structure');
+  assert.equal(html.includes('src="assets/hero.js?v=20261212-p4"'), pageName === 'home', 'Only home loads peptide animation');
+  assert.equal(html.includes('src="assets/peptide-structure.js?v=20261212-p4"'), pageName === 'home', 'Only home loads the local structure');
   if (pageName !== 'home') assert.ok(!html.includes('id="home"'), 'Home content is not hidden in subpages');
 }
-console.log('OK: catalogue operations, four static pages, native links, page identity and local assets.');
+console.log('OK: catalogue operations, six static pages, native links, page identity and local assets.');

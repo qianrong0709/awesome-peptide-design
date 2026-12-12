@@ -6,6 +6,8 @@
   const L = function (zh, en) { return i18n.lang() === 'en' ? en : zh; };
   const localized = function (paper, key) { return i18n.lang() === 'en' && paper.translations && paper.translations.en ? paper.translations.en[key] : paper[key]; };
   function readingLabel(status) { return L({ metadata_only: '已核对元数据', abstract_checked: '已核对摘要', fulltext_reviewed: '已读全文' }[status], { metadata_only: 'Metadata checked', abstract_checked: 'Abstract checked', fulltext_reviewed: 'Full text reviewed' }[status]) || status; }
+  function articleType(p) { return p.article_type || 'research'; }
+  function articleTypeLabel(type) { return L({ research: '研究与资源', review: '综述', perspective: '观点与展望' }[type], { research: 'Research & resources', review: 'Review', perspective: 'Perspective' }[type]) || type; }
   function categoryLabel(id) { return i18n.lang() === 'en' ? (config.categories[id] || {}).label_en || id : categories[id]; }
   const $ = function (selector) { return document.querySelector(selector); };
   const escape = function (value) { return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -20,7 +22,7 @@
     if (page !== 'home') return false;
     const oldParams = new URLSearchParams(location.search);
     const legacyTarget = legacyRoutes[location.hash.slice(1)];
-    const hasPaperFilters = ['q', 'category', 'year', 'reading', 'tag', 'saved', 'sort', 'view'].some(function (key) { return oldParams.has(key); });
+    const hasPaperFilters = ['q', 'category', 'year', 'reading', 'tag', 'saved', 'sort', 'view', 'type', 'paper'].some(function (key) { return oldParams.has(key); });
     if (!legacyTarget && !hasPaperFilters) return false;
     const target = new URL(legacyTarget || 'papers.html', location.href);
     target.search = location.search;
@@ -29,7 +31,7 @@
   }
   if (redirectLegacyHome()) return;
   if (page === 'home') window.addEventListener('hashchange', redirectLegacyHome);
-  const state = { query: params.get('q') || '', category: params.get('category') || '', year: params.get('year') || '', reading: params.get('reading') || '', tag: params.get('tag') || '', savedOnly: params.get('saved') === '1', sort: params.get('sort') || 'year-desc', view: params.get('view') === 'list' ? 'list' : 'cards' };
+  const state = { articleType: params.get('type') || '', query: params.get('q') || '', category: params.get('category') || '', year: params.get('year') || '', reading: params.get('reading') || '', tag: params.get('tag') || '', savedOnly: params.get('saved') === '1', sort: params.get('sort') || 'year-desc', view: params.get('view') === 'list' ? 'list' : 'cards' };
   let activeDetailId = null, failed = false;
   let catalog, papers = [], categories = {}, current = [], saved = new Set(), compare = new Set(), storageAvailable = true, toastTimer;
 
@@ -66,6 +68,8 @@
   }
   function restoreURL() {
     const restored = new URLSearchParams(location.search);
+    state.articleType = restored.get('type') || '';
+    if (!['research', 'review', 'perspective'].includes(state.articleType)) state.articleType = '';
     state.query = restored.get('q') || '';
     state.category = restored.get('category') || '';
     state.year = restored.get('year') || '';
@@ -85,7 +89,8 @@
   }
   function syncURL() {
     const url = new URL(location.href);
-    ['q', 'category', 'year', 'reading', 'tag', 'saved', 'sort', 'view'].forEach(function (key) { url.searchParams.delete(key); });
+    ['q', 'category', 'year', 'reading', 'tag', 'saved', 'sort', 'view', 'type'].forEach(function (key) { url.searchParams.delete(key); });
+    if (state.articleType) url.searchParams.set('type', state.articleType);
     if (state.query) url.searchParams.set('q', state.query);
     ['category', 'year', 'reading', 'tag'].forEach(function (key) { if (state[key]) url.searchParams.set(key, state[key]); });
     if (state.savedOnly) url.searchParams.set('saved', '1');
@@ -133,6 +138,7 @@
     $('#year-filter option[value=""]').textContent = L('全部年份', 'All years');
     $('#year-filter').value = state.year;
     $('#reading-filter').value = state.reading;
+    $('#type-filter').value = state.articleType;
     if ($('#search').value !== state.query) $('#search').value = state.query;
     $('#sort').value = state.sort;
     $('#saved-filter').setAttribute('aria-pressed', state.savedOnly);
@@ -140,6 +146,7 @@
     $('#view-cards').setAttribute('aria-pressed', state.view === 'cards');
     $('#view-list').setAttribute('aria-pressed', state.view === 'list');
     const filters = [];
+    if (state.articleType) filters.push(['articleType', articleTypeLabel(state.articleType)]);
     if (state.category) filters.push(['category', categoryLabel(state.category)]);
     if (state.year) filters.push(['year', state.year + L(' 年', '')]);
     if (state.reading) filters.push(['reading', readingLabel(state.reading)]);
@@ -151,7 +158,7 @@
   function paperCard(p) {
     const tags = p.tags.slice(0, 3).map(function (tag) { return '<button type="button" class="tag" data-tag="' + escape(tag) + '">' + escape(tag) + '</button>'; }).join('') + (p.tags.length > 3 ? '<button type="button" class="tag tag-more" data-detail="' + escape(p.id) + '" aria-label="' + escape(L('查看 ' + p.short_name + ' 的完整标签', 'View all tags for ' + p.short_name)) + '">' + L('另 ' + (p.tags.length - 3) + ' 项', '+' + (p.tags.length - 3) + ' more') + '</button>' : '');
     const saveAction = saved.has(p.id) ? L('移出待读', 'Remove from reading list') : L('加入待读', 'Save to reading list');
-    return '<article class="paper-card" data-paper-id="' + escape(p.id) + '" style="' + topicStyle(p.primary_category) + '"><div class="paper-top"><span class="paper-category">' + escape(categoryLabel(p.primary_category)) + '</span><button class="save-button" type="button" data-save="' + escape(p.id) + '" aria-pressed="' + saved.has(p.id) + '" aria-label="' + escape(saveAction + ': ' + p.short_name) + '" title="' + escape(saveAction) + '">' + icon(saved.has(p.id) ? 'bookmark-filled' : 'bookmark') + '</button></div><h3 class="paper-title"><button type="button" data-detail="' + escape(p.id) + '">' + escape(p.short_name) + '</button></h3><p class="paper-subtitle">' + escape(p.title) + '</p><div class="paper-meta"><span>' + p.year + '</span><span>' + escape(p.venue) + '</span>' + (p.publication_status === 'preprint' ? '<span>' + L('预印本', 'Preprint') + '</span>' : '') + '</div><p class="paper-description">' + escape(localized(p, 'relevance_note')) + '</p><div class="paper-tags">' + tags + '</div><div class="paper-bottom"><span><i class="status-dot"></i>' + escape(readingLabel(p.reading_status)) + '</span><div class="paper-actions"><button type="button" data-compare="' + escape(p.id) + '" aria-pressed="' + compare.has(p.id) + '" aria-label="' + escape((compare.has(p.id) ? L('取消比较：', 'Remove from comparison: ') : L('加入比较：', 'Add to comparison: ')) + p.short_name) + '">' + icon(compare.has(p.id) ? 'check' : 'plus') + (compare.has(p.id) ? L('已选', 'Selected') : L('比较', 'Compare')) + '</button><button type="button" class="detail-button" data-detail="' + escape(p.id) + '" aria-label="' + escape(L('阅读入口：', 'Read paper: ') + p.short_name) + '">' + L('阅读入口', 'Read paper') + ' ' + icon('arrow-up-right') + '</button></div></div></article>';
+    return '<article class="paper-card" data-paper-id="' + escape(p.id) + '" style="' + topicStyle(p.primary_category) + '"><div class="paper-top"><span class="paper-category">' + escape(categoryLabel(p.primary_category)) + '</span><button class="save-button" type="button" data-save="' + escape(p.id) + '" aria-pressed="' + saved.has(p.id) + '" aria-label="' + escape(saveAction + ': ' + p.short_name) + '" title="' + escape(saveAction) + '">' + icon(saved.has(p.id) ? 'bookmark-filled' : 'bookmark') + '</button></div><h3 class="paper-title"><button type="button" data-detail="' + escape(p.id) + '">' + escape(p.short_name) + '</button></h3><p class="paper-subtitle">' + escape(p.title) + '</p><div class="paper-meta"><span class="article-kind">' + escape(articleTypeLabel(articleType(p))) + '</span><span>' + p.year + '</span><span>' + escape(p.venue) + '</span>' + (p.publication_status === 'preprint' ? '<span>' + L('预印本', 'Preprint') + '</span>' : '') + '</div><p class="paper-description">' + escape(localized(p, 'relevance_note')) + '</p><div class="paper-tags">' + tags + '</div><div class="paper-bottom"><span><i class="status-dot"></i>' + escape(readingLabel(p.reading_status)) + '</span><div class="paper-actions"><button type="button" data-compare="' + escape(p.id) + '" aria-pressed="' + compare.has(p.id) + '" aria-label="' + escape((compare.has(p.id) ? L('取消比较：', 'Remove from comparison: ') : L('加入比较：', 'Add to comparison: ')) + p.short_name) + '">' + icon(compare.has(p.id) ? 'check' : 'plus') + (compare.has(p.id) ? L('已选', 'Selected') : L('比较', 'Compare')) + '</button><button type="button" class="detail-button" data-detail="' + escape(p.id) + '" aria-label="' + escape(L('阅读入口：', 'Read paper: ') + p.short_name) + '">' + L('阅读入口', 'Read paper') + ' ' + icon('arrow-up-right') + '</button></div></div></article>';
   }
   function renderResults() {
     current = core.filterPapers(papers, state, saved);
@@ -164,11 +171,12 @@
   function renderTray() { $('#compare-tray').hidden = compare.size === 0; $('#compare-count').textContent = compare.size; $('#open-compare').disabled = compare.size < 2; }
   function update() { renderFilters(); renderResults(); renderTray(); syncURL(); document.querySelectorAll('.heat-cell').forEach(function (cell) { const active = cell.dataset.category === state.category && cell.dataset.year === String(state.year); cell.classList.toggle('is-active', active); cell.setAttribute('aria-pressed', active); }); }
   function toLibrary() { $('#library').scrollIntoView({ behavior: 'instant' }); }
-  function reset() { state.query = ''; state.category = ''; state.year = ''; state.reading = ''; state.tag = ''; state.savedOnly = false; update(); }
+  function reset() { state.articleType = ''; state.query = ''; state.category = ''; state.year = ''; state.reading = ''; state.tag = ''; state.savedOnly = false; update(); }
   function openDetail(id) {
     const p = papers.find(function (paper) { return paper.id === id; });
     if (!p) return;
     activeDetailId = id;
+    const detailURL = new URL(location.href); detailURL.searchParams.set('paper', id); history.replaceState(null, '', detailURL);
     const dialog = $('#detail-dialog'), wasOpen = dialog.open, scroll = dialog.scrollTop;
     const focusedURL = document.activeElement && dialog.contains(document.activeElement) ? document.activeElement.href : null;
     const yearLabel = p.publication_status === 'published' ? L('正式发表年份', 'Publication year') : L('预印本年份', 'Preprint year');
@@ -177,8 +185,8 @@
       const host = new URL(source.url).hostname;
       return '<a href="' + safeURL(source.url) + '" target="_blank" rel="noopener noreferrer">' + L('来源 ', 'Source ') + (index + 1) + ' · ' + escape(host) + ' ' + icon('arrow-up-right') + '</a>';
     }).join('');
-    const evidence = p.evidence_review_status === 'reviewed' ? L('全文证据已复核；请结合阅读卡中的证据位置与适用范围理解。', 'Full-text evidence reviewed. Consult the reading card for evidence locations and scope.') : L('全文证据待复核。当前记录用于定位与阅读，尚未提取确定的实验结论；此状态不代表论文没有实验。', 'Full-text evidence is awaiting review. This entry is a reading guide; experimental conclusions have not been independently extracted. This status does not mean the paper has no experiments.');
-    $('#detail-content').innerHTML = '<div class="detail-body"><h2 id="detail-heading">' + escape(p.title) + '</h2><p class="detail-full-title">' + L('简称：', 'Index name: ') + escape(p.short_name) + ' · ' + escape(categoryLabel(p.primary_category)) + '</p><div class="detail-metadata"><p>' + yearLabel + ': <time datetime="' + p.year + '">' + p.year + '</time> · ' + escape(p.venue) + '</p><p>' + L('首次在线：', 'First online: ') + online + '</p><p>' + escape(readingLabel(p.reading_status)) + ' · ' + L('元数据核对：', 'Metadata checked: ') + '<time datetime="' + escape(p.metadata_verified_on) + '">' + escape(p.metadata_verified_on) + '</time></p></div><div class="detail-block"><h3>' + L('为什么收录', 'Why it is included') + '</h3><p>' + escape(localized(p, 'relevance_note')) + '</p></div><div class="question-box"><h3>' + L('带着这个问题阅读', 'A question for your reading') + '</h3><p>' + escape(localized(p, 'reading_question')) + '</p></div><div class="paper-tags">' + p.tags.map(function (tag) { return '<span class="tag">' + escape(tag) + '</span>'; }).join('') + '</div><div class="evidence-note">' + evidence + '</div><div class="source-links"><a href="' + sourceURL(p) + '" target="_blank" rel="noopener noreferrer">' + L('原始论文', 'Original paper') + ' ' + icon('arrow-up-right') + '</a>' + sources + '</div><div class="detail-doi">' + (p.doi ? 'DOI / ' + escape(p.doi) : L('标识 / ', 'Identifiers / ') + escape(p.related_identifiers.join(' · '))) + '</div></div>';
+    const evidence = articleType(p) !== 'research' ? L('综述与观点用于建立问题框架。涉及具体方法或实验结论时，请继续核对其引用的原始研究。', 'Reviews and perspectives frame the questions. Follow their citations to the original studies when assessing methods or experimental claims.') : p.evidence_review_status === 'reviewed' ? L('全文证据已复核；请结合阅读卡中的证据位置与适用范围理解。', 'Full-text evidence reviewed. Consult the reading card for evidence locations and scope.') : L('全文证据待复核。当前记录用于定位与阅读，尚未提取确定的实验结论；此状态不代表论文没有实验。', 'Full-text evidence is awaiting review. This entry is a reading guide; experimental conclusions have not been independently extracted. This status does not mean the paper has no experiments.');
+    $('#detail-content').innerHTML = '<div class="detail-body"><h2 id="detail-heading">' + escape(p.title) + '</h2><p class="detail-full-title">' + L('简称：', 'Index name: ') + escape(p.short_name) + ' · ' + escape(categoryLabel(p.primary_category)) + '</p><div class="detail-metadata"><p>' + escape(articleTypeLabel(articleType(p))) + (p.publication_format === 'book_chapter' ? L(' · 综述性书章', ' · Review chapter') : '') + '</p><p>' + yearLabel + ': <time datetime="' + p.year + '">' + p.year + '</time> · ' + escape(p.venue) + '</p><p>' + L('首次在线：', 'First online: ') + online + '</p><p>' + escape(readingLabel(p.reading_status)) + ' · ' + L('元数据核对：', 'Metadata checked: ') + '<time datetime="' + escape(p.metadata_verified_on) + '">' + escape(p.metadata_verified_on) + '</time></p></div><div class="detail-block"><h3>' + L('为什么收录', 'Why it is included') + '</h3><p>' + escape(localized(p, 'relevance_note')) + '</p></div><div class="question-box"><h3>' + L('带着这个问题阅读', 'A question for your reading') + '</h3><p>' + escape(localized(p, 'reading_question')) + '</p></div><div class="paper-tags">' + p.tags.map(function (tag) { return '<span class="tag">' + escape(tag) + '</span>'; }).join('') + '</div><div class="evidence-note">' + evidence + '</div><div class="source-links"><a href="' + sourceURL(p) + '" target="_blank" rel="noopener noreferrer">' + L('原始论文', 'Original paper') + ' ' + icon('arrow-up-right') + '</a>' + sources + '</div><div class="detail-doi">' + (p.doi ? 'DOI / ' + escape(p.doi) : L('标识 / ', 'Identifiers / ') + escape(p.related_identifiers.join(' · '))) + '</div></div>';
     if (!wasOpen) dialog.showModal();
     if (focusedURL) { const link = Array.from(dialog.querySelectorAll('a[href]')).find(a => a.href === focusedURL); if (link) link.focus({ preventScroll: true }); }
     dialog.scrollTop = wasOpen ? scroll : 0;
@@ -192,6 +200,7 @@
     const tableFocused = document.activeElement === previousTable;
     const selected = Array.from(compare).map(function (id) { return papers.find(function (p) { return p.id === id; }); });
     const fields = [
+      [L('文献类型', 'Article type'), function (p) { return articleTypeLabel(articleType(p)); }],
       [L('题名', 'Title'), function (p) { return p.title; }],
       [L('发表年份', 'Publication year'), function (p) { return p.year + (p.online_date ? L('（首次在线 ', ' (first online ') + p.online_date + L('）', ')') : ''); }],
       [L('研究主题', 'Research theme'), function (p) { return categoryLabel(p.primary_category); }],
@@ -233,6 +242,7 @@
     });
     $('#search').addEventListener('input', function (event) { state.query = event.target.value; update(); });
     $('#year-filter').addEventListener('change', function (event) { state.year = event.target.value; update(); });
+    $('#type-filter').addEventListener('change', function (event) { state.articleType = event.target.value; update(); });
     $('#reading-filter').addEventListener('change', function (event) { state.reading = event.target.value; update(); });
     $('#sort').addEventListener('change', function (event) { state.sort = event.target.value; update(); });
     $('#saved-filter').addEventListener('click', function () { state.savedOnly = !state.savedOnly; update(); });
@@ -248,6 +258,7 @@
       const link = document.createElement('a'); link.href = url; link.download = 'peptide-design-' + catalog.updated_on + '-' + i18n.lang() + '.csv'; document.body.appendChild(link); link.click(); link.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 1000); showToast(L('已导出当前 ' + current.length + ' 篇文献。', 'Exported ' + current.length + ' papers.'));
     });
     document.querySelectorAll('dialog').forEach(function (dialog) {
+      if (dialog.id === 'detail-dialog') dialog.addEventListener('close', function () { const url = new URL(location.href); url.searchParams.delete('paper'); history.replaceState(null, '', url); activeDetailId = null; });
       dialog.querySelector('.dialog-close').addEventListener('click', function () { dialog.close(); });
       dialog.addEventListener('click', function (event) { const rect = dialog.getBoundingClientRect(); if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close(); });
     });
@@ -272,6 +283,8 @@
         const years = Array.from({ length: maxYear - minYear + 1 }, function (_, index) { return maxYear - index; });
         $('#year-filter').innerHTML = '<option value="">' + L('全部年份', 'All years') + '</option>' + years.map(function (year) { return '<option value="' + year + '">' + year + '</option>'; }).join('');
         loadSaved(); setUpEvents(); restoreURL();
+        const deepPaper = params.get('paper');
+        if (deepPaper) openDetail(deepPaper);
       }
     } catch (error) {
       failed = true;

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "scope_status": "curated",
   "languages": [
@@ -12,8 +12,8 @@
     "from_year": 2022,
     "to_year": 2026,
     "priority_from_year": 2024,
-    "searched_through": "2026-12-03",
-    "selection": "targeted curation of public peptide-design literature"
+    "searched_through": "2026-12-12",
+    "selection": "Targeted public curation; 2026-12-12 update adds reviews and perspectives. Existing research records retain their individual verification dates."
   },
   "categories": {
     "discovery_mining": "序列挖掘与候选筛选",
@@ -60,7 +60,8 @@
           "reading_question": "Which selection steps connect classifier performance to measured activity among genome-mined candidates?"
         }
       },
-      "id": "PEP-0001"
+      "id": "PEP-0001",
+      "article_type": "research"
     },
     {
       "short_name": "HydrAMP",
@@ -99,7 +100,8 @@
           "reading_question": "How much improvement comes from conditioning, latent variation, and preselection, and how is it separated from template similarity?"
         }
       },
-      "id": "PEP-0002"
+      "id": "PEP-0002",
+      "article_type": "research"
     },
     {
       "short_name": "AMPSphere",
@@ -140,7 +142,8 @@
           "reading_question": "How should catalogue novelty, the hit rate of selected tested candidates, and habitat coverage be interpreted separately?"
         }
       },
-      "id": "PEP-0003"
+      "id": "PEP-0003",
+      "article_type": "research"
     },
     {
       "short_name": "APEX",
@@ -184,7 +187,8 @@
           "reading_question": "How do paleoproteome annotation uncertainty, similarity to extant sequences, and prediction errors affect the discovery claims?"
         }
       },
-      "id": "PEP-0004"
+      "id": "PEP-0004",
+      "article_type": "research"
     },
     {
       "short_name": "deepAMP",
@@ -222,7 +226,8 @@
           "reading_question": "How does the second design round use information from the first, and can model optimization be separated from experimental selection?"
         }
       },
-      "id": "PEP-0005"
+      "id": "PEP-0005",
+      "article_type": "research"
     },
     {
       "short_name": "PepNet",
@@ -260,7 +265,8 @@
           "reading_question": "Do the explanations capture stable functional signals, and how is generalization to low-homology sequences and new data sources tested?"
         }
       },
-      "id": "PEP-0006"
+      "id": "PEP-0006",
+      "article_type": "research"
     },
     {
       "short_name": "AMPGen",
@@ -300,7 +306,8 @@
           "reading_question": "How much of the final performance comes from the generator versus physicochemical filters, the discriminator, and target-specific scoring?"
         }
       },
-      "id": "PEP-0007"
+      "id": "PEP-0007",
+      "article_type": "research"
     },
     {
       "short_name": "AVP hybrid generator",
@@ -338,7 +345,8 @@
           "reading_question": "Do generated candidates remain within the classifier applicability domain, and which conclusions still require independent activity measurements?"
         }
       },
-      "id": "PEP-0008"
+      "id": "PEP-0008",
+      "article_type": "research"
     },
     {
       "short_name": "ProteoGPT",
@@ -383,7 +391,8 @@
           "reading_question": "Under comparable selection criteria, how do mining and generation differ in novelty, functional coverage, and validation outcomes?"
         }
       },
-      "id": "PEP-0009"
+      "id": "PEP-0009",
+      "article_type": "research"
     },
     {
       "short_name": "DLFea4AMPGen",
@@ -427,7 +436,8 @@
           "reading_question": "Do high-attribution fragments retain function in new combinations, and how do subspace size and candidate selection affect validation?"
         }
       },
-      "id": "PEP-0010"
+      "id": "PEP-0010",
+      "article_type": "research"
     },
     {
       "short_name": "HMD-AMP",
@@ -471,7 +481,8 @@
           "reading_question": "How is evolutionary remoteness defined, and is the gain at low similarity independent of training overlap and candidate selection?"
         }
       },
-      "id": "PEP-0011"
+      "id": "PEP-0011",
+      "article_type": "research"
     },
     {
       "short_name": "ApexGO",
@@ -509,7 +520,8 @@
           "reading_question": "How are template relatedness, edit constraints, and measured improvements balanced, and do predicted gains match experimental gains?"
         }
       },
-      "id": "PEP-0012"
+      "id": "PEP-0012",
+      "article_type": "research"
     },
     {
       "short_name": "ARCADIAMP",
@@ -554,7 +566,8 @@
           "reading_question": "Which sequence distributions change through iteration, and do activity, toxicity, and novelty trade-offs persist in independent experiments?"
         }
       },
-      "id": "PEP-0013"
+      "id": "PEP-0013",
+      "article_type": "research"
     },
     {
       "short_name": "AMP Challenge",
@@ -592,7 +605,8 @@
           "reading_question": "How will shared testing address candidate selection, assay conditions, and missing negative results, and when will final outcomes become available?"
         }
       },
-      "id": "PEP-0014"
+      "id": "PEP-0014",
+      "article_type": "research"
     },
     {
       "short_name": "MAC-AMP",
@@ -638,7 +652,8 @@
           "reading_question": "Does simulated review improve independent evaluation, and how is computational feedback distinguished from learning driven by new experiments?"
         }
       },
-      "id": "PEP-0015"
+      "id": "PEP-0015",
+      "article_type": "research"
     },
     {
       "short_name": "RFpeptides",
@@ -678,7 +693,8 @@
           "reading_question": "How does cyclic encoding affect backbone diversity, and what gaps remain between computational selection and experimental hits?"
         }
       },
-      "id": "PEP-0016"
+      "id": "PEP-0016",
+      "article_type": "research"
     },
     {
       "short_name": "AfCycDesign",
@@ -718,7 +734,8 @@
           "reading_question": "How well does structural confidence reflect experimental folding, and what limits apply to cyclization chemistry and noncanonical residues?"
         }
       },
-      "id": "PEP-0017"
+      "id": "PEP-0017",
+      "article_type": "research"
     },
     {
       "short_name": "PepFlow · ensembles",
@@ -755,7 +772,8 @@
           "reading_question": "How are different energy regions represented, and how should ensemble quality under macrocyclic constraints be evaluated independently?"
         }
       },
-      "id": "PEP-0018"
+      "id": "PEP-0018",
+      "article_type": "research"
     },
     {
       "short_name": "PepFlow · co-design",
@@ -795,7 +813,8 @@
           "reading_question": "Which sources of error change when sequence, backbone and side chains are generated jointly rather than in separate stages?"
         }
       },
-      "id": "PEP-0019"
+      "id": "PEP-0019",
+      "article_type": "research"
     },
     {
       "short_name": "PepGLAD",
@@ -834,7 +853,8 @@
           "reading_question": "Does binding-site geometric normalization help the model generalize to receptor shapes outside the training set?"
         }
       },
-      "id": "PEP-0020"
+      "id": "PEP-0020",
+      "article_type": "research"
     },
     {
       "short_name": "PepMLM",
@@ -873,7 +893,8 @@
           "reading_question": "How is specificity tested in sequence-only conditional design, and how do sequence-similarity splits change generalization conclusions?"
         }
       },
-      "id": "PEP-0021"
+      "id": "PEP-0021",
+      "article_type": "research"
     },
     {
       "short_name": "PepINVENT",
@@ -917,7 +938,8 @@
           "reading_question": "How much do optimized properties depend on surrogate scores, and how are chemical validity and synthesizability checked separately?"
         }
       },
-      "id": "PEP-0022"
+      "id": "PEP-0022",
+      "article_type": "research"
     },
     {
       "short_name": "HFGuidedDesign",
@@ -956,7 +978,8 @@
           "reading_question": "Does structural-predictor feedback introduce evaluation bias, and do gains persist on independent targets and in experiments?"
         }
       },
-      "id": "PEP-0023"
+      "id": "PEP-0023",
+      "article_type": "research"
     },
     {
       "short_name": "CycPeptMPDB",
@@ -999,7 +1022,8 @@
           "reading_question": "How do assay differences, duplicate molecules and chemical representations affect dataset curation and comparability?"
         }
       },
-      "id": "PEP-0024"
+      "id": "PEP-0024",
+      "article_type": "research"
     },
     {
       "short_name": "Cyclic permeability benchmark",
@@ -1036,7 +1060,8 @@
           "reading_question": "Are model rankings consistent across random splits, scaffold splits and different task formulations?"
         }
       },
-      "id": "PEP-0025"
+      "id": "PEP-0025",
+      "article_type": "research"
     },
     {
       "short_name": "MultiCycPermea",
@@ -1079,7 +1104,8 @@
           "reading_question": "What does each modality contribute, and how do out-of-distribution examples and property cliffs affect the conclusions?"
         }
       },
-      "id": "PEP-0026"
+      "id": "PEP-0026",
+      "article_type": "research"
     },
     {
       "short_name": "PEGASUS",
@@ -1123,7 +1149,8 @@
           "reading_question": "How is the gap between proxy measurements and cellular permeability evaluated, and does the model transfer to new cyclic peptide chemical space?"
         }
       },
-      "id": "PEP-0027"
+      "id": "PEP-0027",
+      "article_type": "research"
     },
     {
       "short_name": "Permeability applicability domain",
@@ -1160,7 +1187,8 @@
           "reading_question": "When do calibration assumptions fail across chemical spaces, and which guarantees can recalibration restore?"
         }
       },
-      "id": "PEP-0028"
+      "id": "PEP-0028",
+      "article_type": "research"
     },
     {
       "short_name": "RAPiDock",
@@ -1197,7 +1225,8 @@
           "reading_question": "How do pose-sampling success and final ranking success differ, and how are modified residues and unknown binding sites evaluated?"
         }
       },
-      "id": "PEP-0029"
+      "id": "PEP-0029",
+      "article_type": "research"
     },
     {
       "short_name": "HighFold4",
@@ -1234,7 +1263,8 @@
           "reading_question": "Does correct ring closure also imply correct chirality and conformation, and how should noncanonical residues and linkage types be evaluated separately?"
         }
       },
-      "id": "PEP-0030"
+      "id": "PEP-0030",
+      "article_type": "research"
     },
     {
       "short_name": "CycloPepper",
@@ -1277,7 +1307,8 @@
           "reading_question": "How does coverage of peptide lengths and chemistries limit prediction, and how closely does external validation match practical design settings?"
         }
       },
-      "id": "PEP-0031"
+      "id": "PEP-0031",
+      "article_type": "research"
     },
     {
       "short_name": "DRAMP 4.0",
@@ -1320,7 +1351,8 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "PEP-0032"
+      "id": "PEP-0032",
+      "article_type": "research"
     },
     {
       "short_name": "DRAMP 5.0",
@@ -1364,7 +1396,8 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "PEP-0033"
+      "id": "PEP-0033",
+      "article_type": "research"
     },
     {
       "short_name": "dbAMP 3.0",
@@ -1402,7 +1435,8 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "PEP-0034"
+      "id": "PEP-0034",
+      "article_type": "research"
     },
     {
       "short_name": "PepLand",
@@ -1447,7 +1481,8 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "PEP-0035"
+      "id": "PEP-0035",
+      "article_type": "research"
     },
     {
       "short_name": "PepBenchmark",
@@ -1492,7 +1527,791 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "PEP-0036"
+      "id": "PEP-0036",
+      "article_type": "research"
+    },
+    {
+      "short_name": "Autonomous peptide discovery · review",
+      "title": "Peptide-based drug discovery through artificial intelligence: towards an autonomous design of therapeutic peptides",
+      "year": 2024,
+      "online_date": "2024-06-10",
+      "venue": "Briefings in Bioinformatics",
+      "doi": "10.1093/bib/bbae275",
+      "authors": [
+        "Montserrat Goles",
+        "Anamaría Daza",
+        "Gabriel Cabas-Mora",
+        "Lindybeth Sarmiento-Varón",
+        "Julieta Sepúlveda-Yañez",
+        "Hoda Anvari-Kazemabad",
+        "Mehdi D. Davari",
+        "Roberto Uribe-Paredes",
+        "Álvaro Olivera-Nappa",
+        "Marcelo A. Navarrete",
+        "David Medina-Ortiz"
+      ],
+      "publication_status": "published",
+      "related_identifiers": [
+        "pmid:38856172",
+        "pmcid:PMC11163380"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "review",
+        "therapeutic-peptides",
+        "prediction",
+        "generative-models",
+        "validation-pipeline"
+      ],
+      "relevance_note": "把分类、数值预测、生成和验证连接为设计流程，适合作为建立AI多肽设计全局框架的起点。",
+      "reading_question": "分类器、亲和力预测器和生成器分别承担什么任务，文中提出的自动化流程哪些环节仍需实验支持？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects classification, numerical prediction, generation and validation into a peptide-design workflow, providing a starting point for an overall framework.",
+          "reading_question": "What roles do classifiers, affinity predictors and generators play, and which parts of the proposed autonomous workflow still require experimental support?"
+        }
+      },
+      "article_type": "review",
+      "review_scope": "landscape",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/bib/article/25/4/bbae275/7690345",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38856172/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "volume": "25",
+      "issue": "4",
+      "pages": "bbae275",
+      "id": "PEP-0037"
+    },
+    {
+      "short_name": "AI peptide drug discovery · perspective review",
+      "title": "Future Perspective: Harnessing the Power of Artificial Intelligence in the Generation of New Peptide Drugs",
+      "year": 2024,
+      "online_date": "2024-10-15",
+      "venue": "Biomolecules",
+      "doi": "10.3390/biom14101303",
+      "authors": [
+        "Nour Nissan",
+        "Mitchell C. Allen",
+        "David Sabatino",
+        "Kyle K. Biggar"
+      ],
+      "publication_status": "published",
+      "related_identifiers": [
+        "pmid:39456236",
+        "pmcid:PMC11505729"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "review",
+        "therapeutic-peptides",
+        "screening",
+        "optimization",
+        "responsible-ai"
+      ],
+      "relevance_note": "以叙述性综述梳理AI参与多肽设计、筛选和优化的方式，适合入门后再定位具体方法论文。",
+      "reading_question": "综述中的设计、筛选和优化案例各依赖什么数据，应用展望与已经完成的验证应怎样区分？",
+      "translations": {
+        "en": {
+          "relevance_note": "A narrative introduction to AI-assisted peptide design, screening and optimization, useful before tracing individual methods.",
+          "reading_question": "Which data support the design, screening and optimization examples, and how should prospective applications be separated from completed validation?"
+        }
+      },
+      "article_type": "review",
+      "review_scope": "landscape",
+      "sources": [
+        {
+          "url": "https://www.mdpi.com/2218-273X/14/10/1303",
+          "level": "article_page"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39456236/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "volume": "14",
+      "issue": "10",
+      "pages": "1303",
+      "id": "PEP-0038"
+    },
+    {
+      "short_name": "Target-specific peptide design · review",
+      "title": "Artificial intelligence in peptide-based drug design",
+      "year": 2025,
+      "online_date": "2025-01-20",
+      "venue": "Drug Discovery Today",
+      "doi": "10.1016/j.drudis.2025.104300",
+      "authors": [
+        "Silong Zhai",
+        "Tiantao Liu",
+        "Shaolong Lin",
+        "Dan Li",
+        "Huanxiang Liu",
+        "Xiaojun Yao",
+        "Tingjun Hou"
+      ],
+      "publication_status": "published",
+      "related_identifiers": [
+        "pmid:39842504"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "review",
+        "therapeutic-peptides",
+        "PPI",
+        "target-conditioned",
+        "deep-generative-models"
+      ],
+      "relevance_note": "从蛋白相互作用界面与肽柔性出发，梳理靶点特异性肽结合物生成，连接结构条件与候选设计。",
+      "reading_question": "靶点信息如何进入生成模型，结构匹配与真实结合及功能证据之间还存在哪些差距？",
+      "translations": {
+        "en": {
+          "relevance_note": "Reviews target-specific peptide-binder generation through the challenges of interaction interfaces and peptide flexibility.",
+          "reading_question": "How is target information incorporated into generation, and what separates structural matching from measured binding and functional evidence?"
+        }
+      },
+      "article_type": "review",
+      "review_scope": "cyclic",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39842504/",
+          "level": "abstract_page"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1359644625000133",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "volume": "30",
+      "issue": "2",
+      "pages": "104300",
+      "id": "PEP-0039"
+    },
+    {
+      "short_name": "Generative AI for peptide drugs · review",
+      "title": "Peptide-based drug design using generative AI",
+      "year": 2026,
+      "online_date": "2025-12-05",
+      "venue": "Chemical Communications",
+      "doi": "10.1039/d5cc04998a",
+      "authors": [
+        "Srinivasan Ekambaram",
+        "Nikolay V. Dokholyan"
+      ],
+      "publication_status": "published",
+      "related_identifiers": [
+        "pmid:41376388",
+        "pmcid:PMC13060724"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "review",
+        "therapeutic-peptides",
+        "generative-models",
+        "structure-aware",
+        "screening",
+        "delivery"
+      ],
+      "relevance_note": "将生成架构、相互作用建模、筛选和递送联系起来，适合比较序列设计与结构感知设计的共同约束。",
+      "reading_question": "不同生成架构怎样编码条件，溶解性、免疫原性和毒性等限制在设计流程的哪个阶段被处理？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects generative architectures, interaction modeling, screening and delivery to compare constraints across sequence- and structure-aware design.",
+          "reading_question": "How are conditions encoded by different architectures, and where are constraints such as solubility, immunogenicity and toxicity addressed?"
+        }
+      },
+      "article_type": "review",
+      "review_scope": "generative",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13060724/",
+          "level": "article_page"
+        },
+        {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2026/cc/d5cc04998a",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "volume": "62",
+      "issue": "3",
+      "pages": "672–691",
+      "id": "PEP-0040"
+    },
+    {
+      "short_name": "Data-driven peptide therapeutic design · review",
+      "title": "Contemporary data-driven innovations in peptide-based therapeutic design",
+      "year": 2026,
+      "online_date": "2026-05-19",
+      "venue": "Briefings in Bioinformatics",
+      "doi": "10.1093/bib/bbag220",
+      "authors": [
+        "Lipsa Priyadarsinee",
+        "Vyacheslav Kungurtsev",
+        "Vibhor Kumar",
+        "Bapi Chatterjee",
+        "Garikapati Narahari Sastry",
+        "Natarajan Arul Murugan"
+      ],
+      "publication_status": "published",
+      "related_identifiers": [
+        "pmid:42153319",
+        "pmcid:PMC13184531"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "review",
+        "therapeutic-peptides",
+        "machine-learning",
+        "reinforcement-learning",
+        "language-models",
+        "structure-aware"
+      ],
+      "relevance_note": "综合传统机器学习、生成模型、强化学习和语言模型，用于对照序列与结构两条设计路线及其数据需求。",
+      "reading_question": "不同学习范式各解决什么任务，数据稀缺与验证缺口是否会改变方法之间的可比较性？",
+      "translations": {
+        "en": {
+          "relevance_note": "Surveys classical machine learning, generative models, reinforcement learning and language models across sequence- and structure-oriented peptide design.",
+          "reading_question": "Which tasks are addressed by each learning paradigm, and how do data scarcity and validation gaps affect comparisons?"
+        }
+      },
+      "article_type": "review",
+      "review_scope": "landscape",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/bib/article/27/3/bbag220/8687186",
+          "level": "article_page"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42153319/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "volume": "27",
+      "issue": "3",
+      "pages": "bbag220",
+      "id": "PEP-0041"
+    },
+    {
+      "short_name": "Therapeutic peptide AI evidence · review",
+      "title": "Artificial Intelligence for Therapeutic Peptide Discovery and Development",
+      "year": 2026,
+      "online_date": "2026-10-03",
+      "venue": "Biomolecules",
+      "doi": "10.3390/biom16101445",
+      "authors": [
+        "Salvador Ventura"
+      ],
+      "publication_status": "published",
+      "related_identifiers": [
+        "pmid:42939699",
+        "pmcid:PMC13702101"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "review",
+        "therapeutic-peptides",
+        "representation",
+        "data-quality",
+        "developability",
+        "evidence-framework"
+      ],
+      "relevance_note": "按肽类别、分子表示与验证深度审视AI设计，适合在综述写作中建立方法与转化证据分开的比较维度。",
+      "reading_question": "方法学可靠性和转化深度应怎样分别记录，基准完整性与前瞻性证据需要哪些明确条件？",
+      "translations": {
+        "en": {
+          "relevance_note": "Examines peptide classes, representations and validation depth, supporting separate comparison of methodological rigor and translational evidence.",
+          "reading_question": "How should methodological rigor and translational depth be recorded separately, and what conditions define benchmark integrity and prospective evidence?"
+        }
+      },
+      "article_type": "review",
+      "review_scope": "evaluation",
+      "sources": [
+        {
+          "url": "https://www.mdpi.com/2218-273X/16/10/1445",
+          "level": "article_page"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42939699/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "volume": "16",
+      "issue": "10",
+      "pages": "1445",
+      "id": "PEP-0042"
+    },
+    {
+      "short_name": "Disease-first peptide translation · review",
+      "title": "From AI-Generated Sequences to Therapeutic Peptide Candidates: A Disease-First Perspective on Computational Design, Developability, and Application",
+      "year": 2026,
+      "online_date": "2026-11-20",
+      "venue": "Drug Design, Development and Therapy",
+      "doi": "10.2147/dddt.s652879",
+      "authors": [
+        "Zhixin Wang",
+        "Hui Deng",
+        "Ziao Hu",
+        "Zirui Han",
+        "Haipeng Wen",
+        "Bing Zeng",
+        "Weiwei Dai",
+        "Min Hu",
+        "Yedi Zhou"
+      ],
+      "publication_status": "published",
+      "related_identifiers": [
+        "pmid:43081133",
+        "pmcid:PMC13795324"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "review",
+        "therapeutic-peptides",
+        "target-conditioned",
+        "multi-objective",
+        "developability",
+        "translation"
+      ],
+      "relevance_note": "以疾病需求和可开发性约束反推设计空间，帮助把生成序列、实验候选与治疗应用三个层级分开讨论。",
+      "reading_question": "适应证、递送和安全要求怎样在生成之前限定设计问题，哪些后续实验才能支持候选继续开发？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses disease needs and developability constraints to frame design, distinguishing generated sequences from experimentally supported therapeutic candidates.",
+          "reading_question": "How do indication, delivery and safety requirements define the design problem before generation, and which experiments justify further development?"
+        }
+      },
+      "article_type": "review",
+      "review_scope": "landscape",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43081133/",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "volume": "20",
+      "pages": "652879",
+      "id": "PEP-0043"
+    },
+    {
+      "short_name": "AMP identification & design review",
+      "title": "Machine learning for antimicrobial peptide identification and design",
+      "year": 2024,
+      "online_date": "2024-02-26",
+      "venue": "Nature Reviews Bioengineering",
+      "doi": "10.1038/s44222-024-00152-x",
+      "authors": [
+        "Fangping Wan",
+        "Felix Wong",
+        "James J. Collins",
+        "Cesar de la Fuente-Nunez"
+      ],
+      "publication_status": "published",
+      "article_type": "review",
+      "publication_format": "journal_article",
+      "review_scope": "antimicrobial",
+      "related_identifiers": [
+        "pmid:39850516",
+        "pmcid:PMC11756916"
+      ],
+      "primary_category": "discovery_mining",
+      "tags": [
+        "review",
+        "AMP",
+        "machine-learning",
+        "discovery",
+        "generative-model"
+      ],
+      "relevance_note": "串联抗菌肽识别、性质预测和生成设计，适合建立从训练数据到候选验证的任务地图。",
+      "reading_question": "分类、活性回归和从头生成各自解决什么问题？毒性、稳定性、数据划分与验证条件如何影响可比性？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects AMP identification, property prediction and generative design to map tasks from training data to candidate validation.",
+          "reading_question": "What distinguishes classification, potency regression and de novo generation, and how do toxicity, stability, data splits and validation conditions affect comparisons?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s44222-024-00152-x",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39850516/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "PEP-0044"
+    },
+    {
+      "short_name": "AI methods for AMPs review",
+      "title": "AI Methods for Antimicrobial Peptides: Progress and Challenges",
+      "year": 2025,
+      "online_date": "2025-01-04",
+      "venue": "Microbial Biotechnology",
+      "doi": "10.1111/1751-7915.70072",
+      "authors": [
+        "Carlos A. Brizuela",
+        "Gary Liu",
+        "Jonathan M. Stokes",
+        "Cesar de la Fuente-Nunez"
+      ],
+      "publication_status": "published",
+      "article_type": "review",
+      "publication_format": "journal_article",
+      "review_scope": "antimicrobial",
+      "related_identifiers": [
+        "pmid:39754551",
+        "pmcid:PMC11702388"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "review",
+        "AMP",
+        "protein-language-model",
+        "GNN",
+        "structure-guided",
+        "evaluation"
+      ],
+      "relevance_note": "把蛋白语言模型、图神经网络和结构引导策略放入抗菌肽发现与设计框架，补充模型家族之间的联系与局限。",
+      "reading_question": "表示、任务标签与学习目标如何组合？新架构的优势是否能在相同数据和独立验证条件下保留？",
+      "translations": {
+        "en": {
+          "relevance_note": "Places protein language models, graph neural networks and structure-guided strategies in an AMP discovery-and-design framework, with attention to their connections and limitations.",
+          "reading_question": "How are representations, task labels and learning objectives combined, and do architectural gains persist with matched data and independent validation?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/full/10.1111/1751-7915.70072",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39754551/",
+          "level": "pubmed_search_result"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11702388/",
+          "level": "article_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "PEP-0045"
+    },
+    {
+      "short_name": "Deep generative models review",
+      "title": "Deep generative models for peptide design",
+      "year": 2022,
+      "online_date": "2022-03-31",
+      "venue": "Digital Discovery",
+      "doi": "10.1039/d1dd00024a",
+      "authors": [
+        "Fangping Wan",
+        "Daphne Kontogiorgos-Heintz",
+        "Cesar de la Fuente-Nunez"
+      ],
+      "publication_status": "published",
+      "article_type": "review",
+      "publication_format": "journal_article",
+      "review_scope": "generative",
+      "related_identifiers": [
+        "pmid:35769205",
+        "pmcid:PMC9189861"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "review",
+        "generative-model",
+        "VAE",
+        "GAN",
+        "representation",
+        "foundational"
+      ],
+      "relevance_note": "作为生成式多肽设计的早期方法导读，帮助区分序列表示、潜空间、生成架构与性质条件。",
+      "reading_question": "生成表示是否可还原为有效多肽，模型学习的分布与功能优化目标又怎样连接？",
+      "translations": {
+        "en": {
+          "relevance_note": "An early methodological guide to generative peptide design, separating sequence representations, latent spaces, model architectures and property conditions.",
+          "reading_question": "Can a generative representation be decoded into valid peptides, and how is the learned distribution connected to functional optimization goals?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlelanding/2022/dd/d1dd00024a",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35769205/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "PEP-0046"
+    },
+    {
+      "short_name": "Cyclic peptide design methods chapter",
+      "title": "Computational cyclic peptide design machine learning & Rosetta based methods",
+      "year": 2025,
+      "online_date": "2025-10-27",
+      "venue": "Methods in Enzymology",
+      "doi": "10.1016/bs.mie.2025.09.016",
+      "authors": [
+        "Faraz Sarmeili",
+        "Hannah Siegler",
+        "Andrew C. Powers",
+        "Parisa Hosseinzadeh"
+      ],
+      "publication_status": "published",
+      "article_type": "review",
+      "publication_format": "book_chapter",
+      "review_scope": "cyclic",
+      "related_identifiers": [
+        "pmid:41266039"
+      ],
+      "primary_category": "structure_interactions",
+      "tags": [
+        "review",
+        "book-chapter",
+        "cyclic-peptide",
+        "Rosetta",
+        "machine-learning",
+        "conformational-sampling"
+      ],
+      "relevance_note": "这篇综述性书章围绕环肽构象约束和骨架采样整理计算设计方法，连接机器学习与Rosetta路线。",
+      "reading_question": "环化与非天然残基如何改变采样和设计约束？不同路线对结构可行性的验证标准是否一致？",
+      "translations": {
+        "en": {
+          "relevance_note": "This review chapter organizes computational cyclic-peptide design around conformational constraints and backbone sampling, connecting machine-learning and Rosetta-based approaches.",
+          "reading_question": "How do cyclization and non-canonical residues change sampling constraints, and are structural validation criteria comparable across design approaches?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41266039/",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "PEP-0047"
+    },
+    {
+      "short_name": "Membrane-active peptide design review",
+      "title": "Computational Platforms for Membrane-Active Peptide Therapeutic Design",
+      "year": 2026,
+      "online_date": "2026-09-01",
+      "venue": "Chemical Reviews",
+      "doi": "10.1021/acs.chemrev.6c00100",
+      "authors": [
+        "Bing Zan",
+        "Charles H. Chen",
+        "Mehwish Sabha",
+        "Ke Wu",
+        "Mahnoor Kadri",
+        "Oluebube Nwajiaku",
+        "Dominique de Jong-Hoogland",
+        "Jakob P. Ulmschneider",
+        "Martin B. Ulmschneider"
+      ],
+      "publication_status": "published",
+      "article_type": "review",
+      "publication_format": "journal_article",
+      "review_scope": "antimicrobial",
+      "related_identifiers": [
+        "pmid:42916407"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "review",
+        "membrane-active",
+        "structure-function",
+        "molecular-modeling",
+        "machine-learning",
+        "developability"
+      ],
+      "relevance_note": "围绕膜活性肽把构象、性质、靶标相互作用与递送联系起来，适合扩展只关注序列生成的综述视角。",
+      "reading_question": "哪些问题适合统计学习，哪些需要物理建模或实验约束？设计指标与体内暴露、递送之间仍有哪些断点？",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects conformation, properties, target interactions and delivery for membrane-active peptides, broadening a review beyond sequence generation alone.",
+          "reading_question": "Which questions suit statistical learning versus physical modeling or experimental constraints, and what gaps remain between design metrics, exposure and delivery?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.chemrev.6c00100",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42916407/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "PEP-0048"
+    },
+    {
+      "short_name": "AMP database comparison review",
+      "title": "Antimicrobial peptide databases: A detailed comparison and complementary features",
+      "year": 2026,
+      "online_date": "2026-09-25",
+      "venue": "Peptides",
+      "doi": "10.1016/j.peptides.2026.171523",
+      "authors": [
+        "Erfan Zamani",
+        "Mohammadhossein Ghazizadeh-Ahsaei",
+        "Yasaman Mahmoodi",
+        "Faramarz Mehrnejad"
+      ],
+      "publication_status": "published",
+      "article_type": "review",
+      "publication_format": "journal_article",
+      "review_scope": "evaluation",
+      "related_identifiers": [
+        "pmid:42790680"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "review",
+        "AMP",
+        "database",
+        "data-quality",
+        "interoperability",
+        "data-curation"
+      ],
+      "relevance_note": "比较APD、CAMP、DBAASP、dbAMP与DRAMP的收录范围、注释与访问方式，为模型数据来源的选择提供导读。",
+      "reading_question": "不同数据库怎样记录活性条件、修饰与重复序列？整合训练集时哪些字段必须保留和统一？",
+      "translations": {
+        "en": {
+          "relevance_note": "Compares the scope, annotations and access features of APD, CAMP, DBAASP, dbAMP and DRAMP to guide selection of modeling data sources.",
+          "reading_question": "How do databases record assay conditions, modifications and duplicate sequences, and which fields must be preserved and harmonized when combining training data?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0196978126000604",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42790680/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "PEP-0049"
+    },
+    {
+      "short_name": "Generative peptide discovery perspective",
+      "title": "Opportunities and challenges of artificial intelligence-driven peptide discovery",
+      "year": 2026,
+      "online_date": "2026-08-26",
+      "venue": "Chinese Chemical Letters",
+      "doi": "10.1016/j.cclet.2026.113345",
+      "authors": [
+        "Zhangyang Wang",
+        "Rui Liang",
+        "Anrui Liang",
+        "Chaoyue Wu",
+        "Jialin Jiang",
+        "Junrong Zhu",
+        "Yanfeng Gao"
+      ],
+      "publication_status": "published",
+      "article_type": "perspective",
+      "publication_format": "short_communication",
+      "review_scope": "cyclic",
+      "related_identifiers": [],
+      "primary_category": "generation_design",
+      "tags": [
+        "perspective",
+        "short-communication",
+        "generative-model",
+        "cyclic-peptide",
+        "D-peptide",
+        "topology-constrained"
+      ],
+      "relevance_note": "这篇短篇概述（Short communication）按结构、序列与功能组织生成策略，重点讨论环肽、D肽和拓扑约束。",
+      "reading_question": "哪些条件由模型直接编码，哪些依赖生成后筛选？非天然残基和D肽的支持范围是否经独立验证？",
+      "translations": {
+        "en": {
+          "relevance_note": "This short-communication overview organizes generative approaches by structure, sequence and function, with a focus on cyclic peptides, D-peptides and topology constraints.",
+          "reading_question": "Which conditions are encoded by the model versus post-generation filtering, and is support for non-canonical residues and D-peptides independently validated?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1001841726009848",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "PEP-0050"
     }
   ]
 }

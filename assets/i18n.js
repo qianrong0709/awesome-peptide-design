@@ -4,6 +4,13 @@
   var dictionaries = {
   "zh": {
     "nav.home": "概览",
+    "nav.atlas": "设计总览",
+    "nav.reviews": "综述导读",
+    "papers.type": "文献类型",
+    "papers.allTypes": "全部类型",
+    "papers.researchType": "研究与资源",
+    "papers.reviewType": "综述",
+    "papers.perspectiveType": "观点与展望",
     "nav.map": "文献地图",
     "nav.papers": "文献库",
     "nav.about": "收录方法",
@@ -49,6 +56,8 @@
     "exhibit.elements": "元素颜色",
     "home.stats": "文献库统计",
     "home.portalMap": "按研究主题与发表年份，查看现有收录的分布。",
+    "home.portalAtlas": "从研究任务、模型家族与证据看 AI 多肽设计。",
+    "home.portalReviews": "先看全景，再追踪一个研究问题的原始证据。",
     "home.portalPapers": "搜索、筛选和比较文献，整理自己的待读清单。",
     "home.portalAbout": "了解主题范围、来源核查与阅读证据的记录方式。",
     "map.allPapers": "浏览全部文献",
@@ -115,6 +124,13 @@
   },
   "en": {
     "nav.home": "Home",
+    "nav.atlas": "Design atlas",
+    "nav.reviews": "Reviews",
+    "papers.type": "Article type",
+    "papers.allTypes": "All types",
+    "papers.researchType": "Research & resources",
+    "papers.reviewType": "Review",
+    "papers.perspectiveType": "Perspective",
     "nav.map": "Research map",
     "nav.papers": "Papers",
     "nav.about": "About",
@@ -160,6 +176,8 @@
     "exhibit.elements": "Element colors",
     "home.stats": "Catalogue statistics",
     "home.portalMap": "Browse the collection by research theme and publication year.",
+    "home.portalAtlas": "Read AI peptide design through tasks, model families and evidence.",
+    "home.portalReviews": "Start with the landscape, then follow a question to original studies.",
     "home.portalPapers": "Search, filter and compare papers. Build your reading list.",
     "home.portalAbout": "Read about the scope, source checks and evidence records.",
     "map.allPapers": "Browse all papers",
@@ -254,6 +272,14 @@
     home: {
       zh: ['多肽设计雷达 · Peptide Design Radar', 'Peptide Design Radar — 连接序列、结构与功能的多肽设计文献地图。'],
       en: ['Peptide Design Radar', 'A literature map of peptide design, connecting sequence, structure and function.']
+    },
+    atlas: {
+      zh: ['AI 设计总览 · 多肽设计雷达', '按任务、模型家族和证据浏览 AI 多肽设计方法与论文。'],
+      en: ['Design atlas · Peptide Design Radar', 'Explore AI peptide design by task, model family and evidence.']
+    },
+    reviews: {
+      zh: ['综述导读 · 多肽设计雷达', '多肽 AI 设计综述、观点与原始证据的阅读入口。'],
+      en: ['Reviews · Peptide Design Radar', 'Reading entrances to peptide AI reviews, perspectives and original evidence.']
     },
     map: {
       zh: ['文献地图 · 多肽设计雷达', '按研究主题与发表年份浏览多肽设计文献，寻找新的阅读入口。'],
