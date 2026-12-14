@@ -14,9 +14,9 @@
 
 ## 网站功能
 
-- 六个独立页面：概览、文献地图、文献库、收录方法。
+- 主导航包括[设计总览](https://qianrong0709.github.io/awesome-peptide-design/atlas.html)、[综述导读](https://qianrong0709.github.io/awesome-peptide-design/reviews.html)和[文献库](https://qianrong0709.github.io/awesome-peptide-design/papers.html)。[文献地图](https://qianrong0709.github.io/awesome-peptide-design/atlas.html#landscape)已并入设计总览，按主题与年份浏览全部文献。
 - 中文 / English 切换，覆盖导航、筛选、详情、文献导读和阅读问题；支持跨语言搜索。
-- 单一墨紫主题，以丁香和柔金点缀；首页可切换真实原子结构与年度文献视图，遵循系统减弱动态设置。
+- 午夜蓝背景搭配薄荷青、淡紫与暖金。首页可切换真实原子结构与年度文献视图，遵循系统减弱动态设置。
 - 主题与年份热图直接进入文献筛选结果。
 - 关键词、主题、年份与核查进度筛选；待读、详情、最多三篇比较及 CSV 导出。
 - 语言和待读保存在当前浏览器，无账号与云端同步。
@@ -72,9 +72,9 @@ node scripts/check_site.cjs
 
 ## AI 设计总览与综述阅读
 
-[设计总览](atlas.html) 将七类研究任务与模型、表示和设计策略分开组织。任务可直接展开输入、输出、边界及本库论文；交叉矩阵使用 `data/atlas.json` 中显式记录的论文编号，一篇工作可以涉及多个技术路线。该框架用于组织阅读，不是唯一通用分类，也不是性能排名。
+[设计总览](https://qianrong0709.github.io/awesome-peptide-design/atlas.html) 将七类研究任务与模型、表示和设计策略分开组织。任务可直接展开输入、输出、边界及本库论文；交叉矩阵使用 `data/atlas.json` 中显式记录的论文编号，一篇工作可以涉及多个技术路线。该框架用于组织阅读，不是唯一通用分类，也不是性能排名。
 
-[综述导读](reviews.html) 收录近年总体与专项综述、观点和综述性书章，提供主题筛选、问题导读及原始来源入口。文献库可按研究与资源、综述、观点三类筛选；`papers.html?paper=PEP-0037` 可直接打开稳定编号的详情。
+[综述导读](https://qianrong0709.github.io/awesome-peptide-design/reviews.html) 收录近年总体与专项综述、观点和综述性书章，提供主题筛选、问题导读及原始来源入口。文献库可按研究与资源、综述、观点三类筛选；`papers.html?paper=PEP-0037` 可直接打开稳定编号的详情。
 
 2026-12-12 增补 14 条：13 条综述（其中一篇为综述性书章）和 1 条观点概述。原有 36 条研究与资源记录保留原编号及各自核对日期，总计 50 条。新增条目已核对题录与摘要，尚未完成全文证据复核。检索与日期冲突处理见 `data/search-log.json` 的增量记录。
 

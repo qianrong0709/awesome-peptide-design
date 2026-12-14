@@ -19,8 +19,6 @@ PAGES = (
      "按研究任务、模型家族与证据组织 AI 多肽设计方法及对应文献。"),
     ("reviews", "reviews.html", "综述导读", "综述导读 · 多肽设计雷达",
      "从多肽 AI 设计综述与观点进入研究脉络，继续追踪原始研究证据。"),
-    ("map", "map.html", "文献地图", "文献地图 · 多肽设计雷达",
-     "按研究主题与发表年份浏览多肽设计文献，寻找新的阅读入口。"),
     ("papers", "papers.html", "文献库", "文献库 · 多肽设计雷达",
      "搜索、筛选和比较多肽设计文献，保存待读条目并查看原始来源。"),
     ("about", "about.html", "收录方法", "收录方法 · 多肽设计雷达",
@@ -35,7 +33,7 @@ PAGE_SCRIPTS = {
     "reviews": ["assets/reviews.js"],
 }
 PAGE_STYLES = {"atlas": ["assets/atlas.css"], "reviews": ["assets/reviews.css"]}
-VERSION = "20261212-p5"
+VERSION = "20261214-jade"
 
 def page_assets(page_id):
     styles = [f'  <link rel="stylesheet" href="{path}?v={VERSION}">' for path in PAGE_STYLES.get(page_id, [])]
@@ -93,6 +91,8 @@ class PageStructure(HTMLParser):
 def navigation(current_page):
     links = []
     for page_id, filename, label, _, _ in PAGES:
+        if page_id in ('home','about'):
+            continue
         active = ' active' if page_id == current_page else ''
         current = ' aria-current="page"' if page_id == current_page else ''
         links.append(f'<a class="nav-link{active}" href="{filename}"{current} data-i18n="nav.{page_id}">{label}</a>')
@@ -107,7 +107,10 @@ def render_pages():
         overlays = ""
         if page_id == "papers":
             overlays = (TEMPLATES / "pages" / "papers-overlays.html").read_text(encoding="utf-8")
-        rendered[filename] = shell.substitute(
+        page_shell = shell.template
+        if page_id in ("home", "about"):
+            page_shell = page_shell.replace(f'href="{filename}"', f'href="{filename}" aria-current="page"', 1)
+        rendered[filename] = Template(page_shell).substitute(
             title=escape(title),
             description=escape(description, quote=True),
             page_id=page_id,
@@ -116,6 +119,8 @@ def render_pages():
             page_overlays=overlays,
             hero_script=page_assets(page_id),
         )
+    redirect = (TEMPLATES / "pages" / "map.html").read_text(encoding="utf-8")
+    rendered["map.html"] = Template(redirect).substitute(version=VERSION)
     return rendered
 
 
@@ -126,6 +131,9 @@ def validate_pages(rendered):
         page.feed(source)
         parsed[filename] = page
 
+    legacy = parsed["map.html"]
+    if legacy.scripts != ["assets/map-redirect.js"] or not (ROOT / "assets/map-redirect.js").is_file() or [a.get("href") for a in legacy.anchors] != ["atlas.html#landscape"]:
+        raise ValueError("map.html: missing redirect or fallback link")
     for page_id, filename, _, _, _ in PAGES:
         page = parsed[filename]
         if page.duplicate_ids:
@@ -137,8 +145,12 @@ def validate_pages(rendered):
         skip = [link for link in page.anchors if "skip" in link.get("class", "").split()]
         if len(skip) != 1 or skip[0].get("href") != "#main-content":
             raise ValueError(f"{filename}: skip link must point to #main-content")
-        if [link.get("href") for link in page.nav_links] != [item[1] for item in PAGES]:
-            raise ValueError(f"{filename}: primary navigation must link to all six HTML pages")
+        if [link.get("href") for link in page.nav_links] != [item[1] for item in PAGES if item[0] not in ('home','about')]:
+            raise ValueError(f"{filename}: primary navigation must link to all three research pages")
+        for link in page.anchors:
+            if link.get("href") in ("index.html", "about.html"):
+                if (link.get("aria-current") == "page") != (link["href"] == filename):
+                    raise ValueError(f"{filename}: wrong current-page marker")
         for link in page.nav_links:
             is_current = link.get("href") == filename
             if ("active" in link.get("class", "").split()) != is_current:
@@ -168,15 +180,14 @@ def validate_pages(rendered):
                 raise ValueError(f"{filename}: missing local reference: {reference}")
             if url.fragment and target_page is not None and unquote(url.fragment) not in target_page.ids:
                 raise ValueError(f"{filename}: missing fragment target: {reference}")
-            if tag == "a" and url.path == "" and url.fragment in {"home", "landscape", "library", "method"}:
+            if tag == "a" and url.path == "" and url.fragment in {"home", "library", "method"}:
                 raise ValueError(f"{filename}: legacy single-page navigation: {reference}")
 
         required = {
             "home": {"home", "hero-stats", "peptide-viewer", "motion-toggle"},
-            "map": {"landscape", "heatmap", "topic-grid"},
             "papers": {"library", "paper-grid", "compare-tray", "detail-dialog", "compare-dialog", "toast"},
             "about": {"method", "about"},
-            "atlas": {"design-atlas", "atlas-content"},
+            "atlas": {"design-atlas", "atlas-content", "landscape", "heatmap"},
             "reviews": {"reviews-hub", "review-list"},
         }
         all_sections = set.union(*required.values())
@@ -204,7 +215,7 @@ def main():
             print("Out-of-date HTML: " + ", ".join(stale), file=sys.stderr)
             print("Run: python3 scripts/build_site.py", file=sys.stderr)
             return 1
-        print("OK: six HTML pages match templates; IDs, navigation and local references are valid.")
+        print("OK: five pages and map redirect match templates; IDs, navigation and local references are valid.")
         return 0
     for filename, source in rendered.items():
         (ROOT / filename).write_text(source, encoding="utf-8")

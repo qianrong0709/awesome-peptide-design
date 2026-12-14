@@ -18,8 +18,9 @@
   function control(){
     root.dataset.motion=canMove()?'running':'paused';
     toggle.disabled=!ready||motion.matches;
-    toggle.setAttribute('aria-pressed',String(paused||motion.matches));
-    toggle.textContent=motion.matches?text('已减弱动态','Reduced motion'):(paused?text('继续旋转','Resume rotation'):text('暂停旋转','Pause rotation'));
+    toggle.querySelector('use').setAttribute('href',paused||motion.matches?'#i-play':'#i-pause');
+    toggle.title=motion.matches?text('已减弱动态','Reduced motion'):(paused?text('继续旋转','Resume rotation'):text('暂停旋转','Pause rotation'));
+    toggle.setAttribute('aria-label',toggle.title);
   }
   function tick(time){
     frame=0;
@@ -38,7 +39,7 @@
     currentStyle=name;
     Object.keys(colors).forEach(function(elem){
       var paint=name==='spheres'?{sphere:{scale:0.96,color:colors[elem]}}:
-        {stick:{radius:0.16,color:colors[elem]},sphere:{scale:0.25,color:colors[elem]}};
+        {stick:{radius:0.16,color:colors[elem]},sphere:{scale:0.30,color:colors[elem]}};
       viewer.setStyle({elem:elem},paint);
     });
     stage.dataset.representation=name;
@@ -47,7 +48,7 @@
   }
   try{
     if(!window.$3Dmol||!window.PEPTIDE_MOLECULE)throw new Error('Local renderer or structure missing');
-    viewer=window.$3Dmol.createViewer(stage,{backgroundColor:'#17131f',backgroundAlpha:0,antialias:true,disableFog:true});
+    viewer=window.$3Dmol.createViewer(stage,{backgroundColor:'#10131e',backgroundAlpha:0,antialias:true,disableFog:true});
     var model=viewer.addModel(window.PEPTIDE_MOLECULE.pdb,'pdb');
     var atoms=model.selectedAtoms({});
     if(atoms.length!==69)throw new Error('Unexpected structure atom count');
@@ -56,7 +57,7 @@
     stage.dataset.renderer='3dmol';
     viewer.setProjection('orthographic');
     style('sticks');
-    viewer.zoomTo();viewer.rotate(16,'x');viewer.rotate(-12,'y');viewer.rotate(45,'z');viewer.zoom(1.15);viewer.render();
+    viewer.zoomTo();viewer.rotate(16,'x');viewer.rotate(-12,'y');viewer.rotate(45,'z');viewer.zoom(1.48);viewer.render();
     status.hidden=true;ready=true;
   }catch(error){
     stage.dataset.unavailable='true';

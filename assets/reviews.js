@@ -2,21 +2,26 @@
   'use strict';
   var root=document.getElementById('reviews-hub');if(!root)return;
   var papers=[],scope=new URL(location.href).searchParams.get('scope')||'all',query='',failed=false;
-  var copy={
-    kicker:['综述与观点','Reviews & perspectives'],title:['先看全景，再深入一个问题。','Start with the landscape. Follow a question.'],lead:['从研究脉络进入多肽设计，沿着综述中的线索回到原始论文。','Find your way into peptide design, then follow the references back to the original studies.'],atlas:['打开 AI 设计总览','Open the design atlas'],step1:['建立全局认识','Build the big picture'],step1body:['先理解序列、结构、功能与可开发性之间的关系。','Connect sequence, structure, function and developability.'],step2:['选择研究任务','Choose a research question'],step2body:['按抗菌肽、环肽或生成设计缩小问题范围。','Narrow the scope to antimicrobial peptides, macrocycles or generative design.'],step3:['回到原始证据','Return to original evidence'],step3body:['用总览页定位原始论文，再比较数据、预算与实验条件。','Use the atlas to find studies and compare data, budgets and experimental conditions.'],searchLabel:['搜索综述','Search reviews'],listTitle:['阅读入口','Reading entrances'],compareTitle:['读综述时，比较什么？','What should you compare?'],compare1:['任务边界','Task boundaries'],compare1body:['挖掘、预测、优化与从头生成，是否在回答同一个问题？','Do mining, prediction, optimization and de novo generation answer the same question?'],compare2:['对象与约束','Molecules and constraints'],compare2body:['线性或环状、天然或修饰残基、靶点与性质条件分别在哪里进入设计？','Where do topology, modified residues, target information and property constraints enter the design?'],compare3:['证据强度','Strength of evidence'],compare3body:['数据集表现、前瞻实验与多轮实验反馈，分别支持哪些结论？','What can benchmarks, prospective experiments and iterative laboratory feedback each establish?'],originals:['继续阅读研究与资源 →','Explore research & resources →']};
   var scopes={all:['全部','All'],landscape:['全景与转化','Landscape'],antimicrobial:['膜活性与抗菌肽','Membrane-active & AMPs'],generative:['生成与模型','Generative models'],cyclic:['环肽与结构','Cycles & structure'],evaluation:['资源与评价','Data & evaluation']};
   function en(){return window.RadarI18n.lang()==='en';}function L(a,b){return en()?b:a;}function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function link(id){return 'papers.html?lang='+window.RadarI18n.lang()+'&paper='+encodeURIComponent(id);}
   function render(){
-    root.querySelectorAll('[data-review-copy]').forEach(function(n){var c=copy[n.dataset.reviewCopy];if(c)n.textContent=c[en()?1:0];});
     var search=document.getElementById('review-search');search.placeholder=L('搜索综述、主题或 DOI…','Search reviews, topics or DOI…');
-    document.querySelector('.review-route').setAttribute('aria-label',L('阅读路径','Reading path'));document.getElementById('review-scopes').setAttribute('aria-label',L('综述主题','Review topics'));
+    document.getElementById('review-scopes').setAttribute('aria-label',L('综述主题','Review topics'));
     var holder=document.getElementById('review-scopes'),focused=document.activeElement&&document.activeElement.dataset.reviewScope;
     holder.innerHTML=Object.keys(scopes).map(function(k){return '<button type="button" data-review-scope="'+k+'" aria-pressed="'+(scope===k)+'">'+scopes[k][en()?1:0]+'</button>';}).join('');
     if(focused){var b=holder.querySelector('[data-review-scope="'+focused+'"]');if(b)b.focus({preventScroll:true});}
     var tokens=query.trim().toLowerCase().split(/\s+/).filter(Boolean),selected=papers.filter(function(p){var text=[p.title,p.short_name,p.doi,p.venue,p.relevance_note,p.translations.en.relevance_note].concat(p.tags).join(' ').toLowerCase();return(scope==='all'||(p.review_scope||'landscape')===scope)&&tokens.every(function(t){return text.includes(t);});});
-    document.getElementById('review-count').textContent=failed?L('数据暂不可用','Catalogue unavailable'):L(selected.length+' / '+papers.length+' 篇综述与观点',selected.length+' of '+papers.length+' reviews & perspectives');
-    document.getElementById('review-list').innerHTML=selected.map(function(p){var type=p.publication_format==='book_chapter'?L('综述性书章','Review chapter'):p.article_type==='perspective'?L('观点与展望','Perspective'):L('综述','Review');return '<article class="review-row"><div class="review-year">'+p.year+'<span>'+esc(type)+'</span></div><div class="review-main"><h3><a href="'+link(p.id)+'">'+esc(p.title)+'</a></h3><p class="review-venue">'+esc(p.venue)+(p.online_date&&Number(p.online_date.slice(0,4))!==p.year?L(' · 在线 '+p.online_date,' · Online '+p.online_date):'')+'</p><p class="review-description">'+esc(en()?p.translations.en.relevance_note:p.relevance_note)+'</p><details><summary>'+L('带着什么问题读','A question to read with')+'</summary><p>'+esc(en()?p.translations.en.reading_question:p.reading_question)+'</p></details></div><a class="review-open" href="'+link(p.id)+'">'+L('导读与来源','Guide & sources')+' <span aria-hidden="true">↗</span></a></article>';}).join('')||'<p class="review-empty">'+(failed?L('请刷新重试，或打开文献库。','Refresh to try again, or open the paper library.'):L('没有匹配的综述，试试其他主题或关键词。','No matching reviews. Try another topic or keyword.'))+'</p>';
+    document.getElementById('review-count').textContent=failed?L('数据暂不可用','Catalogue unavailable'):L(selected.length+' 篇',selected.length+(selected.length===1?' paper':' papers'));
+    document.getElementById('review-list').innerHTML=selected.map(function(p){
+      var kind=p.publication_format==='book_chapter'?L('综述性书章','Review chapter'):p.article_type==='perspective'?L('观点','Perspective'):'';
+      var meta=[p.year,p.venue,kind].filter(Boolean).map((v,i)=>i?esc(v):'<time>'+esc(v)+'</time>').join(' · ');
+      return `<article class="review-row">
+        <h2><a href="${link(p.id)}">${esc(p.title)} <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></h2>
+        <p class="paper-meta">${meta}</p>
+        <p class="review-description">${esc(en()?p.translations.en.relevance_note:p.relevance_note)}</p>
+      </article>`;
+    }).join('')||'<p class="review-empty">'+(failed?L('综述暂时无法加载。','Reviews unavailable.'):L('没有匹配的综述。','No matching reviews.'))+'</p>';
     window.RadarI18n.apply();
   }
   document.getElementById('review-scopes').addEventListener('click',function(e){var b=e.target.closest('[data-review-scope]');if(!b)return;scope=b.dataset.reviewScope;var u=new URL(location.href);if(scope==='all')u.searchParams.delete('scope');else u.searchParams.set('scope',scope);history.replaceState(null,'',u);render();});

@@ -55,11 +55,14 @@ for (const family of atlas.families) {
   assert.equal(family.paper_ids.length, new Set(family.paper_ids).size);
   for (const id of family.paper_ids) assert.ok(research.some(p => p.id === id), 'Family mapping references research/resource ID: ' + id);
 }
-const pages = { 'index.html': ['home', 'hero-stats'], 'map.html': ['map', 'heatmap'], 'papers.html': ['papers', 'paper-grid'], 'about.html': ['about', 'method'], 'atlas.html': ['atlas', 'design-atlas'], 'reviews.html': ['reviews', 'reviews-hub'] };
+const pages = { 'index.html': ['home', 'hero-stats'], 'papers.html': ['papers', 'paper-grid'], 'about.html': ['about', 'method'], 'atlas.html': ['atlas', 'design-atlas'], 'reviews.html': ['reviews', 'reviews-hub'] };
 for (const [filename, [pageName, mainId]] of Object.entries(pages)) {
   const html = fs.readFileSync(path.join(root, filename), 'utf8');
   assert.ok(html.includes('data-page="' + pageName + '"'), 'Missing page identity: ' + filename);
   assert.ok(html.includes('id="' + mainId + '"'), 'Missing page content: ' + filename);
+  const mainLinks = Array.from(html.matchAll(/<a class="nav-link[^"]*" href="([^"]+)"/g), match => match[1]);
+  assert.deepEqual(mainLinks, ['atlas.html', 'reviews.html', 'papers.html']);
+  assert.equal(html.includes('id="heatmap"'), pageName === 'atlas');
   const active = Array.from(html.matchAll(/<a[^>]*aria-current="page"[^>]*>/g));
   assert.equal(active.length, 1, 'One current navigation link per page');
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1]);
@@ -73,8 +76,10 @@ for (const [filename, [pageName, mainId]] of Object.entries(pages)) {
     }
     assert.ok(fs.existsSync(path.join(root, decodeURIComponent(target.pathname))), 'Missing local asset: ' + match[1]);
   }
-  assert.equal(html.includes('src="assets/hero.js?v=20261212-p5"'), pageName === 'home', 'Only home loads peptide animation');
-  assert.equal(html.includes('src="assets/peptide-structure.js?v=20261212-p5"'), pageName === 'home', 'Only home loads the local structure');
+  assert.equal(html.includes('src="assets/hero.js?v=20261214-jade"'), pageName === 'home', 'Only home loads peptide animation');
+  assert.equal(html.includes('src="assets/peptide-structure.js?v=20261214-jade"'), pageName === 'home', 'Only home loads the local structure');
   if (pageName !== 'home') assert.ok(!html.includes('id="home"'), 'Home content is not hidden in subpages');
 }
-console.log('OK: catalogue operations, six static pages, native links, page identity and local assets.');
+const legacy = fs.readFileSync(path.join(root, 'map.html'), 'utf8');
+assert.ok(legacy.includes('atlas.html#landscape') && !legacy.includes('id="heatmap"'));
+console.log('OK: catalogue operations, three main links, integrated map, legacy redirect and local assets.');

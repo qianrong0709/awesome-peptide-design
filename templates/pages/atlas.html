@@ -1,28 +1,37 @@
 <section class="wrap atlas-page" id="design-atlas" aria-labelledby="atlas-title">
-  <header class="atlas-intro">
-    <div><h1 id="atlas-title" data-atlas-copy="title">AI 多肽设计，从问题读到方法。</h1><p class="atlas-lead" data-atlas-copy="intro">先区分要解决的任务，再看模型怎样提出候选、施加约束和连接验证。</p></div>
-    <a class="atlas-review-link" id="atlas-review-link" href="reviews.html"><span data-atlas-ui="startReviews">从综述开始</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+  <header class="section-heading">
+    <h1 id="atlas-title" data-i18n="nav.atlas">设计总览</h1>
+    <div class="atlas-views" role="group" aria-labelledby="atlas-title">
+      <a href="#atlas-workbench" data-atlas-ui="taskView" aria-current="location">研究任务</a>
+      <a href="#landscape" data-atlas-ui="mapView">文献地图</a>
+      <a href="#atlas-matrix-title" data-atlas-ui="matrixView">技术矩阵</a>
+    </div>
   </header>
-  <div class="atlas-axes" id="atlas-axes"></div>
-  <p class="atlas-framework-note" data-atlas-copy="framework_note">这是本库的阅读框架。任务按主要贡献归类，模型与策略可以交叉；它不是唯一的领域分类。</p>
   <div class="atlas-loading" id="atlas-loading" role="status">正在整理设计图谱…</div>
   <div id="atlas-content" hidden>
     <section class="atlas-section" id="atlas-workbench" aria-labelledby="atlas-workbench-title">
-      <div class="atlas-section-head"><div><h2 id="atlas-workbench-title" data-atlas-ui="tasksTitle">从研究问题找到论文</h2><p data-atlas-ui="tasksHint">选择一个任务，查看它的输入、输出、比较重点与收录文献。</p></div><span class="atlas-count" id="atlas-study-count"></span></div>
+      <h2 id="atlas-workbench-title" class="sr-only" data-atlas-ui="tasksTitle">研究任务</h2>
       <div class="atlas-workbench-grid">
-        <div class="atlas-task-map"><div class="atlas-map-labels" aria-hidden="true"><span data-atlas-ui="understand">发现与理解</span><span data-atlas-ui="propose">提出与改进</span></div><div class="atlas-task-nav" id="atlas-task-nav" role="group" aria-label="研究任务"></div><p class="atlas-map-note" data-atlas-ui="mapNote">任务彼此连接，资源与评价横贯各环节。</p></div>
+        <div class="task-index"><p id="task-count"></p><div class="atlas-task-nav" id="atlas-task-nav" role="group" aria-label="研究任务"></div></div>
         <div class="atlas-task-panel" id="atlas-task-panel" aria-labelledby="atlas-task-title"></div>
       </div>
-      <div class="atlas-paper-section"><div class="atlas-paper-head"><h3 data-atlas-ui="papersTitle">对应研究与资源</h3><a id="atlas-category-link" href="papers.html" class="text-link" data-atlas-ui="openLibrary">进入文献库</a></div><div class="atlas-family-filters" id="atlas-family-filters" role="group" aria-label="技术路线筛选"></div><p class="atlas-result-status" id="atlas-result-status" role="status" aria-live="polite"></p><div class="atlas-paper-list" id="atlas-paper-list"></div></div>
+      <div class="atlas-paper-section"><div class="atlas-paper-head"><h3 data-atlas-ui="papersTitle">对应研究与资源</h3><select id="atlas-family-filters" aria-label="技术路线筛选"></select></div><p class="sr-only" id="atlas-result-status" role="status" aria-live="polite"></p><div class="atlas-paper-list" id="atlas-paper-list"></div><div class="atlas-actions"><button type="button" id="atlas-more" class="text-link" hidden></button><a id="atlas-category-link" href="papers.html" class="text-link" data-atlas-ui="openLibrary">该主题全部文献</a></div></div>
     </section>
-    <section class="atlas-section" aria-labelledby="atlas-matrix-title">
-      <div class="atlas-section-head"><div><h2 id="atlas-matrix-title" data-atlas-ui="matrixTitle">一个任务，可以采用多种技术路线</h2><p data-atlas-ui="matrixHint">点击交叉处的数字，回到对应论文。架构与设计策略分别标注，同一研究可出现在多行。</p></div></div>
+    <section id="landscape" aria-labelledby="map-title" hidden>
+      <h2 id="map-title" class="sr-only" data-i18n="map.heatmapLabel">按主题与发表年份统计的文献热图</h2>
+      <div class="heatmap-scroll" tabindex="0" role="region" aria-labelledby="map-title"><div id="heatmap" class="heatmap"></div></div>
+      <div class="map-summary"><span id="map-count"></span><a class="text-link" href="papers.html"><span data-i18n="map.allPapers">浏览全部文献</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></div>
+    </section>
+    <section id="atlas-methods" aria-labelledby="atlas-matrix-title" hidden>
+      <h2 class="sr-only" id="atlas-matrix-title" data-atlas-ui="matrixTitle">技术路线矩阵</h2>
       <div class="atlas-matrix-scroll" tabindex="0" aria-label="可横向滚动的技术路线矩阵"><table class="atlas-matrix" id="atlas-matrix"><caption class="sr-only" data-atlas-ui="matrixCaption">技术路线与研究任务的交叉计数，仅统计本库明确映射的研究条目。</caption></table></div>
       <div class="atlas-matrix-note"><p data-atlas-copy="mapping_basis"></p><span id="atlas-mapping-count"></span></div>
-      <div class="atlas-route-explanation" id="atlas-route-explanation"></div>
+      <details><summary data-atlas-ui="routes">技术路线说明</summary><div class="atlas-route-explanation" id="atlas-route-explanation"></div></details>
     </section>
-    <section class="atlas-section atlas-comparison" aria-labelledby="atlas-compare-title"><div class="atlas-section-head"><div><h2 id="atlas-compare-title" data-atlas-ui="compareTitle">写综述时，把比较落到同一尺度</h2><p data-atlas-ui="compareHint">模型名称只是入口，真正的差异往往在候选、约束、数据、预算和证据中。</p></div><a href="docs/REVIEW_OUTLINE.md" id="atlas-outline-link" class="text-link" data-atlas-ui="outline">查看综述问题框架</a></div><dl class="atlas-comparison-list" id="atlas-comparison-list"></dl></section>
-    <section class="atlas-section atlas-evidence" aria-labelledby="atlas-evidence-title"><div class="atlas-section-head"><div><h2 id="atlas-evidence-title" data-atlas-ui="evidenceTitle">从预测走向反馈，逐层追问证据</h2></div></div><div class="atlas-evidence-grid" id="atlas-evidence-grid"></div><p class="atlas-evidence-note" data-atlas-copy="evidence_note"></p></section>
-    <section class="atlas-section atlas-reading" aria-labelledby="atlas-reading-title"><div class="atlas-section-head"><div><h2 id="atlas-reading-title" data-atlas-ui="readingTitle">选择一条阅读路径</h2><p data-atlas-ui="readingHint">先读清概念边界，再在代表研究之间建立比较。</p></div></div><div class="atlas-reading-paths" id="atlas-reading-paths"></div></section>
+    <details class="atlas-guide"><summary data-atlas-ui="guide">综述写作与证据评估</summary>
+    <section class="atlas-section atlas-comparison" aria-labelledby="atlas-compare-title"><div class="atlas-section-head"><div><h2 id="atlas-compare-title" data-atlas-ui="compareTitle">比较维度</h2></div><a href="docs/REVIEW_OUTLINE.md" id="atlas-outline-link" class="text-link" data-atlas-ui="outline">查看综述问题框架</a></div><dl class="atlas-comparison-list" id="atlas-comparison-list"></dl></section>
+    <section class="atlas-section atlas-evidence" aria-labelledby="atlas-evidence-title"><div class="atlas-section-head"><div><h2 id="atlas-evidence-title" data-atlas-ui="evidenceTitle">证据层级</h2></div></div><div class="atlas-evidence-grid" id="atlas-evidence-grid"></div><p class="atlas-evidence-note" data-atlas-copy="evidence_note"></p></section>
+    <section class="atlas-section atlas-reading" aria-labelledby="atlas-reading-title"><div class="atlas-section-head"><div><h2 id="atlas-reading-title" data-atlas-ui="readingTitle">选择一条阅读路径</h2></div></div><div class="atlas-reading-paths" id="atlas-reading-paths"></div></section>
+    </details>
   </div>
 </section>

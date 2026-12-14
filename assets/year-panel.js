@@ -108,7 +108,7 @@
         if (!counts[key]) return;
         var segment = el('span', 'year-plot-segment');
         segment.style.setProperty('--year-part', String(counts[key]));
-        segment.style.setProperty('--year-color', config(key).color || '#d3b2f0');
+        segment.style.setProperty('--year-color', config(key).color || '#78e1ce');
         fill.appendChild(segment);
       });
       track.appendChild(fill);
@@ -146,20 +146,21 @@
     });
     topics.replaceChildren();
     categories().forEach(function (key) {
+      if (!counts[key]) return;
       var item = el('span', 'year-topic');
       item.dataset.count = String(counts[key]);
       item.title = topicName(key, false) + ': ' + counts[key];
       var swatch = el('i');
       swatch.setAttribute('aria-hidden', 'true');
-      swatch.style.setProperty('--year-color', config(key).color || '#d3b2f0');
+      swatch.style.setProperty('--year-color', config(key).color || '#78e1ce');
       item.append(swatch, el('span', '', topicName(key, true)), el('span', 'year-topic-count', String(counts[key])));
       topics.appendChild(item);
     });
     reading.replaceChildren();
     entrances(selectedYear).forEach(function (paper) {
       var link = el('a', 'year-reading-link');
-      link.href = localLink({ year: String(selectedYear), q: paper.short_name });
-      link.append(el('span', 'year-reading-name', paper.short_name), el('span', 'year-reading-meta', topicName(paper.primary_category, true) + ' · ' + paper.year));
+      link.href = localLink({ paper: paper.id });
+      link.append(el('span', 'year-reading-name', paper.short_name), el('span', 'year-reading-meta', topicName(paper.primary_category, true)));
       link.setAttribute('aria-label', paper.short_name + ', ' + topicName(paper.primary_category, false) + ', ' + paper.year);
       reading.appendChild(link);
     });

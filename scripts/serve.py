@@ -13,6 +13,11 @@ ROOT = Path(__file__).resolve().parents[1]
 HOST = "127.0.0.1"
 
 
+class PreviewServer(ThreadingHTTPServer):
+    # A browser can request both the original and destination assets during a redirect.
+    request_queue_size = 64
+
+
 class LocalSiteHandler(SimpleHTTPRequestHandler):
     """Do not expose directory listings, dotfiles, or files outside the site root."""
 
@@ -77,7 +82,7 @@ def main():
     args = parser.parse_args()
     handler = partial(LocalSiteHandler, directory=str(ROOT))
     try:
-        server = ThreadingHTTPServer((HOST, args.port), handler)
+        server = PreviewServer((HOST, args.port), handler)
     except OSError as exc:
         print(f"Cannot start local server: {exc}", file=sys.stderr)
         print("Try another port: python3 scripts/serve.py --port 8767", file=sys.stderr)
