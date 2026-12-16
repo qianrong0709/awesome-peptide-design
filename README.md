@@ -1,8 +1,20 @@
+![Peptide Design Radar](.github/cover.jpg)
+
 # Peptide Design Radar · 多肽设计雷达
 
 连接序列、结构与功能的多肽设计文献库，为持续阅读和综述写作整理研究入口。
 
 [浏览网站](https://qianrong0709.github.io/awesome-peptide-design/) · [文献目录](docs/PAPERS.md) · [结构化数据](data/papers.json) · [检索记录](data/search-log.json)
+
+A bilingual literature atlas for peptide design. Browse by design task, peptide type and experimental evidence.
+
+## 按问题开始阅读
+
+| 想解决的问题 | 推荐入口 | 阅读时先确认 |
+| --- | --- | --- |
+| 已有一条天然肽，如何优化？ | [设计总览](https://qianrong0709.github.io/awesome-peptide-design/atlas.html)中的改造与多目标优化 | 是否与母肽在相同实验条件下比较 |
+| 已知靶点，如何从头设计？ | [文献库](https://qianrong0709.github.io/awesome-peptide-design/papers.html)中的从头生成与条件设计 | 推理时需要序列、结构还是已知结合界面 |
+| 如何判断设计是否有效？ | [综述导读](https://qianrong0709.github.io/awesome-peptide-design/reviews.html)与实验反馈研究 | 区分预测分数、实测结合亲和力和细胞功能读数 |
 
 首批以 **2022—2026 年**为范围，优先补充 **2024—2026 年**研究，必要时保留早期基础工作。实时收录数量和年份分布见网站与数据。目录按公开来源进行定向整理，尚不构成系统、穷尽检索；题录、摘要与全文复核状态分别记录。
 
