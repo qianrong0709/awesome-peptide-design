@@ -2,6 +2,8 @@
 
 # Peptide Design Radar · 多肽设计雷达
 
+[![Catalog and site](https://github.com/qianrong0709/awesome-peptide-design/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/qianrong0709/awesome-peptide-design/actions/workflows/checks.yml) · [Contributing](CONTRIBUTING.md)
+
 连接序列、结构与功能的多肽设计文献库，为持续阅读和综述写作整理研究入口。
 
 [浏览网站](https://qianrong0709.github.io/awesome-peptide-design/) · [文献目录](docs/PAPERS.md) · [结构化数据](data/papers.json) · [检索记录](data/search-log.json)
