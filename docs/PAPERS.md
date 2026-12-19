@@ -1,6 +1,6 @@
 # 多肽设计文献目录
 
-更新：2026-12-12（Asia/Shanghai）。共收录 91 篇文献。
+更新：2026-12-20（Asia/Shanghai）。共收录 104 篇文献。
 
 本目录由 `data/papers.json` 生成。按一个主类登记、用多标签关联；不重复计算同一篇论文。
 尚未完成系统检索；所有证据类型均应以各条目核查状态为准。空证据字段表示待核查，不表示没有实验。
@@ -138,6 +138,10 @@
 | PEP-0027 · [PEGASUS](https://doi.org/10.1021/acs.jmedchem.5c01836) | 2026（在线 2025-12-22） · Journal of Medicinal Chemistry | 结合代理测量与计算特征研究环肽通透性，并讨论通透性、极性与溶解度的共同约束。 | 摘要级初筛；证据待复核 |
 | PEP-0048 · [Membrane-active peptide design review](https://doi.org/10.1021/acs.chemrev.6c00100) | 2026 · Chemical Reviews | 围绕膜活性肽把构象、性质、靶标相互作用与递送联系起来，适合扩展只关注序列生成的综述视角。 | 摘要级初筛；证据待复核 |
 | PEP-0085 · [MCPerm](https://doi.org/10.1109/tcbbio.2025.3643437) | 2026 · IEEE transactions on computational biology and bioinformatics | 通过多模态对比学习整合环肽的序列、拓扑和几何表示。 | 摘要级初筛；证据待复核 |
+| PEP-0094 · [AnOxFuse](https://doi.org/10.34133/csbj.0247) | 2026 · Computational and Structural Biotechnology Journal | 把分子指纹与肽序列语言模型结合，用抗氧化肽分类检验两种表示的互补性。 | 摘要级初筛；证据待复核 |
+| PEP-0097 · [MFGCN-Pep](https://doi.org/10.1016/j.foodchem.2026.151971) | 2026 · Food Chemistry | 结合语言模型表示和自适应残基关系图，在多种肽功能分类任务上比较预测表现。 | 摘要级初筛；证据待复核 |
+| PEP-0103 · [Peptide fingerprint baselines](https://doi.org/10.1093/bioinformatics/btag179) | 2026 · Bioinformatics | 跨多个数据集比较局部分子指纹和深度模型，提供肽功能预测的简单基线。 | 摘要级初筛；证据待复核 |
+| PEP-0104 · [Uniform design · tetrapeptides](https://doi.org/10.1093/bioinformatics/btag036) | 2026 · Bioinformatics | 在完整四肽序列空间中研究均匀抽样，比较有限样本下多种理化性质的预测。 | 摘要级初筛；证据待复核 |
 | PEP-0026 · [MultiCycPermea](https://doi.org/10.1186/s12915-025-02166-2) | 2025 · BMC Biology | 融合结构图像与序列信息预测环肽通透性，适合考察多模态表示的增益与边界。 | 摘要级初筛；证据待复核 |
 | PEP-0035 · [PepLand](https://doi.org/10.1093/bib/bbaf367) | 2025 · Briefings in Bioinformatics | 从原子与片段表示出发，讨论天然和非天然多肽性质预测的通用表示与迁移。 | 摘要级初筛；证据待复核 |
 | PEP-0057 · [LassoESM](https://doi.org/10.1038/s41467-025-63412-3) | 2025 · Nature communications | 针对套索肽的酶底物兼容性和功能预测学习专门表示。 | 摘要级初筛；证据待复核 |
@@ -189,6 +193,62 @@
 **精读问题：** 训练与测试怎样隔离相近序列或结构，模型对新条件和修饰的适用域如何验证？
 
 **核查来源：** [pubmed_api_metadata_and_abstract](https://pubmed.ncbi.nlm.nih.gov/41379908/)
+
+### PEP-0094 · AnOxFuse
+
+**题名：** AnOxFuse: Integrating Molecular Fingerprints and Peptide-Adapted Protein Language Representations for Antioxidant Peptide Prediction
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** prediction_representation, language_models, fingerprints, antioxidant, added-2026-12-20
+
+**精读问题：** 按序列相似度分组测试时，双分支模型相对单分支的优势是否保留？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/43080756)
+
+### PEP-0097 · MFGCN-Pep
+
+**题名：** Integrating multi-modal language models with graph structural learning for bioactive peptide prediction
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** prediction_representation, language_models, graph-learning, added-2026-12-20
+
+**精读问题：** 各任务使用相同的划分和基线吗，平均指标掩盖了哪些任务差异？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/43002939)
+
+### PEP-0103 · Peptide fingerprint baselines
+
+**题名：** Molecular fingerprints are strong models for peptide function prediction
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** prediction_representation, molecular-fingerprints, benchmark, added-2026-12-20
+
+**精读问题：** 统一数据划分和调参预算后，哪些任务仍受益于更复杂的表示？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/41981726)
+
+### PEP-0104 · Uniform design · tetrapeptides
+
+**题名：** Uniform design-embedded predictions of (tetra-)peptide physicochemical properties
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** prediction_representation, uniform-design, tetrapeptides, added-2026-12-20
+
+**精读问题：** 训练样本数相同时，均匀抽样和随机抽样的误差分布有何区别？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/41555497)
 
 ### PEP-0026 · MultiCycPermea
 
@@ -321,6 +381,7 @@
 | 编号 / 工作 | 年份 / 出处 | 收录用途 | 核查状态 |
 |---|---|---|---|
 | PEP-0030 · [HighFold4](https://doi.org/10.1093/bib/bbag505) | 2026 · Briefings in Bioinformatics | 在环肽结构预测中显式表达化学连接，区分闭环拓扑与具体连接化学的约束。 | 摘要级初筛；证据待复核 |
+| PEP-0102 · [Cyclic conformer benchmark](https://doi.org/10.1039/d6md00676k) | 2026 · RSC Medicinal Chemistry | 分开评测环肽游离态与复合物中的构象预测，区分能否生成正确构象和能否选中它。 | 摘要级初筛；证据待复核 |
 | PEP-0029 · [RAPiDock](https://doi.org/10.1038/s42256-025-01077-9) | 2025 · Nature Machine Intelligence | 面向蛋白—肽复合物的全原子扩散对接，连接结合姿势采样、物理约束与构象排序。 | 摘要级初筛；证据待复核 |
 | PEP-0047 · [Cyclic peptide design methods chapter](https://doi.org/10.1016/bs.mie.2025.09.016) | 2025 · Methods in Enzymology | 这篇综述性书章围绕环肽构象约束和骨架采样整理计算设计方法，连接机器学习与Rosetta路线。 | 摘要级初筛；证据待复核 |
 | PEP-0076 · [HighFold2](https://doi.org/10.1093/bib/bbaf202) | 2025 · Briefings in bioinformatics | 扩展环肽结构预测以容纳非天然残基表示。 | 摘要级初筛；证据待复核 |
@@ -342,6 +403,20 @@
 **精读问题：** 正确闭环是否同时意味着正确手性和构象，非天然残基与不同连接方式应怎样分层评价？
 
 **核查来源：** [publisher_search_result](https://academic.oup.com/bib/article/27/5/bbag505/8796214)
+
+### PEP-0102 · Cyclic conformer benchmark
+
+**题名：** Benchmarking AI-driven protocols for cyclic peptide conformer prediction and ranking
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** structure_conditioning, cyclic-peptides, conformers, benchmark, added-2026-12-20
+
+**精读问题：** 所有候选中的最佳构象与排名第一的构象，误差相差多少？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/42866365)
 
 ### PEP-0029 · RAPiDock
 
@@ -606,6 +681,8 @@
 | PEP-0023 · [HFGuidedDesign](https://doi.org/10.1039/d6sc02631a) | 2026 · Chemical Science | 在离散序列扩散过程中引入结构反馈，把环肽生成与复合物评价相连接。 | 摘要级初筛；证据待复核 |
 | PEP-0040 · [Generative AI for peptide drugs · review](https://doi.org/10.1039/d5cc04998a) | 2026（在线 2025-12-05） · Chemical Communications | 将生成架构、相互作用建模、筛选和递送联系起来，适合比较序列设计与结构感知设计的共同约束。 | 摘要级初筛；证据待复核 |
 | PEP-0050 · [Generative peptide discovery perspective](https://doi.org/10.1016/j.cclet.2026.113345) | 2026 · Chinese Chemical Letters | 这篇短篇概述（Short communication）按结构、序列与功能组织生成策略，重点讨论环肽、D肽和拓扑约束。 | 摘要级初筛；证据待复核 |
+| PEP-0093 · [Keap1–Nrf2 · prospective study](https://doi.org/10.1021/acs.jcim.6c03049) | 2026 · Journal of Chemical Information and Modeling | 在获得实验结果前固定筛选流程，并测量全部入选候选，可用来比较结构评分与实验读数。 | 摘要级初筛；证据待复核 |
+| PEP-0100 · [D-Flow](https://doi.org/10.1109/jbhi.2026.3683934) | 2026 · IEEE Journal of Biomedical and Health Informatics | 以全原子流匹配研究 D 肽设计，适合对照序列相似性、结构恢复与计算评分的含义。 | 摘要级初筛；证据待复核 |
 | PEP-0007 · [AMPGen](https://doi.org/10.1038/s42003-025-08282-7) | 2025 · Communications Biology | 将进化信息条件、扩散生成和多阶段候选评分结合，用于缺乏稳定结构的功能短肽设计。 | 摘要级初筛；证据待复核 |
 | PEP-0008 · [AVP hybrid generator](https://doi.org/10.1038/s41598-025-11328-9) | 2025 · Scientific Reports | 把对抗生成与序列分类器组合到抗病毒肽场景，适合比较功能端点变化时生成与筛选框架的可迁移性。 | 摘要级初筛；证据待复核 |
 | PEP-0009 · [ProteoGPT](https://doi.org/10.1038/s41564-025-02114-4) | 2025 · Nature Microbiology | 以共享预训练语言模型连接天然序列挖掘和非天然候选生成，便于比较两条发现路径及其筛选偏差。 | 摘要级初筛；证据待复核 |
@@ -717,6 +794,34 @@
 **精读问题：** 哪些条件由模型直接编码，哪些依赖生成后筛选？非天然残基和D肽的支持范围是否经独立验证？
 
 **核查来源：** [publisher_search_result](https://www.sciencedirect.com/science/article/pii/S1001841726009848)
+
+### PEP-0093 · Keap1–Nrf2 · prospective study
+
+**题名：** Prospective Execution of a Generative Peptide Design Workflow at the Keap1-Nrf2 Interface
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** structure_conditioning, prospective-evaluation, peptide-design, added-2026-12-20
+
+**精读问题：** 哪些中间筛选结果得到保留，哪些分子有配对的实验数据？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/43124681)
+
+### PEP-0100 · D-Flow
+
+**题名：** D-Flow: Multimodal Flow Matching for D-Peptide Design
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** diffusion_flow, structure_conditioning, D-peptides, added-2026-12-20
+
+**精读问题：** 基准中的哪些指标衡量参考结构恢复，哪些只反映模型评分？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/41984615)
 
 ### PEP-0007 · AMPGen
 
@@ -1144,6 +1249,12 @@
 | PEP-0049 · [AMP database comparison review](https://doi.org/10.1016/j.peptides.2026.171523) | 2026 · Peptides | 比较APD、CAMP、DBAASP、dbAMP与DRAMP的收录范围、注释与访问方式，为模型数据来源的选择提供导读。 | 摘要级初筛；证据待复核 |
 | PEP-0083 · [Generative model comparison](https://doi.org/10.1186/s13040-026-00558-w) | 2026 · BioData mining | 比较多种自编码和序列生成模型；题名虽概括领域，原文属于比较研究。 | 摘要级初筛；证据待复核 |
 | PEP-0084 · [GPCR binder-design assessment](https://doi.org/10.1371/journal.pone.0355549) | 2026 · PloS one | 评价生成式肽设计方法在GPCR结合物任务中的适用性。 | 摘要级初筛；证据待复核 |
+| PEP-0092 · [VIPER](https://doi.org/10.1021/acs.jcim.6c02581) | 2026 · Journal of Chemical Information and Modeling | 整理非天然氨基酸和修饰单体的虚拟库，为比较肽单体化学空间提供参照。 | 摘要级初筛；证据待复核 |
+| PEP-0095 · [Propedia 26](https://doi.org/10.1093/nar/gkag1025) | 2026 · Nucleic Acids Research | 区分肽与单条或多条蛋白链形成的复合物，并补充界面接触和预测性质等注释。 | 摘要级初筛；证据待复核 |
+| PEP-0096 · [ADMETatlas](https://doi.org/10.1093/nar/gkag1147) | 2026 · Nucleic Acids Research | 将每项性质测量与受测分子形式、单位和实验背景关联，便于追溯同一序列的不同读数。 | 摘要级初筛；证据待复核 |
+| PEP-0098 · [Computational peptide design · review](https://doi.org/10.1021/acsomega.6c10380) | 2026 · ACS Omega | 综述多肽计算设计面临的共性问题，尤其关注实验背景缺失和跨研究评价标准不一致。 | 摘要级初筛；证据待复核 |
+| PEP-0099 · [MONDE·T](https://doi.org/10.1002/pro.70809) | 2026 · Protein Science | 整理结构数据库中出现的非标准氨基酸、封端基和连接基，便于追溯组件的结构出处。 | 摘要级初筛；证据待复核 |
+| PEP-0101 · [ProPepBA](https://doi.org/10.1093/nar/gkag1046) | 2026 · Nucleic Acids Research | 汇总常规肽和化学修饰肽的实验亲和力，把读数与序列、结构和热力学背景关联起来。 | 摘要级初筛；证据待复核 |
 | PEP-0025 · [Cyclic permeability benchmark](https://doi.org/10.1186/s13321-025-01083-4) | 2025 · Journal of Cheminformatics | 系统比较环肽通透性预测的表示、模型和数据划分，帮助建立比单一分数更完整的评价。 | 摘要级初筛；证据待复核 |
 | PEP-0032 · [DRAMP 4.0](https://doi.org/10.1093/nar/gkae1046) | 2025（在线 2024-11-11） · Nucleic Acids Research | 整理稳定性、溶血和细胞毒性注释，为多目标多肽设计提供数据来源；与后续5.0版本分别记录更新内容。 | 摘要级初筛；证据待复核 |
 | PEP-0034 · [dbAMP 3.0](https://doi.org/10.1093/nar/gkae1019) | 2025（在线 2024-11-14） · Nucleic Acids Research | 提供活性与结构注释的资源入口，适合检查实验标签与计算预测字段在训练数据中的边界。 | 摘要级初筛；证据待复核 |
@@ -1279,6 +1390,90 @@
 **精读问题：** 数据来源、表示、划分与适用域怎样影响方法比较和外部泛化？
 
 **核查来源：** [pubmed_api_metadata_and_abstract](https://pubmed.ncbi.nlm.nih.gov/42658811/)
+
+### PEP-0092 · VIPER
+
+**题名：** Expanding Chemical Diversity through a Virtual Peptide Monomer Library
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** monomer-library, noncanonical, enumeration, added-2026-12-20
+
+**精读问题：** 实有单体和枚举单体分别占多少，去重时如何处理立体异构体？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/43171543)
+
+### PEP-0095 · Propedia 26
+
+**题名：** Propedia 26: an expanded and updated database of protein-peptide interactions for machine learning applications
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** interaction-database, interfaces, multichain, added-2026-12-20
+
+**精读问题：** 如何识别重复界面，哪些注释源自结构，哪些来自模型推断？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/43053322)
+
+### PEP-0096 · ADMETatlas
+
+**题名：** ADMETatlas: an online database of peptide ADMET evidence toward peptide therapeutic development
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** ADMET, measurements, provenance, added-2026-12-20
+
+**精读问题：** 同一序列的不同制剂或修饰形式能否作为独立记录检索？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/43021686)
+
+### PEP-0098 · Computational peptide design · review
+
+**题名：** Solving the Computational Peptide Design Puzzle: Challenges and Opportunities
+
+**文献类型：** 综述
+
+**发表状态：** 正式发表
+
+**标签：** review, metadata, benchmarking, added-2026-12-20
+
+**精读问题：** 不同应用中，哪些元数据是跨研究比较所必需的？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/43065951)
+
+### PEP-0099 · MONDE·T
+
+**题名：** MONDE·T: A database and interactive webserver for non-standard amino acids and peptide components in the PDB
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** PDB, noncanonical, peptide-components, added-2026-12-20
+
+**精读问题：** 如何区分某个组件出现的结构条数与独立分子种数？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/42867160)
+
+### PEP-0101 · ProPepBA
+
+**题名：** ProPepBA: a binding affinity database for canonical and chemically modified protein-peptide interactions
+
+**文献类型：** 研究与资源
+
+**发表状态：** 正式发表
+
+**标签：** binding-affinity, modifications, thermodynamics, added-2026-12-20
+
+**精读问题：** 同一复合物的多次测量如何标识，跨方法读数是否可直接比较？
+
+**核查来源：** [abstract_page](https://europepmc.org/article/MED/42952447)
 
 ### PEP-0025 · Cyclic permeability benchmark
 

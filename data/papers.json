@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-20",
   "timezone": "Asia/Shanghai",
   "scope_status": "curated",
   "languages": [
@@ -12,8 +12,8 @@
     "from_year": 2022,
     "to_year": 2026,
     "priority_from_year": 2024,
-    "searched_through": "2026-12-12",
-    "selection": "Targeted public curation; 2026-12-12 update adds reviews and perspectives. Existing research records retain their individual verification dates."
+    "searched_through": "2026-12-20",
+    "selection": "Targeted public literature curation. Dates of verification are recorded per paper. Coverage is not exhaustive."
   },
   "categories": {
     "discovery_mining": "序列挖掘与候选筛选",
@@ -3887,6 +3887,616 @@
         }
       ],
       "metadata_verified_on": "2026-12-12",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0092",
+      "short_name": "VIPER",
+      "title": "Expanding Chemical Diversity through a Virtual Peptide Monomer Library",
+      "authors": [
+        "Katz D",
+        "Sindhikara D",
+        "Brown Z",
+        "Samuel L",
+        "Mesbahi-Vasey S"
+      ],
+      "year": 2026,
+      "online_date": "2026-12-11",
+      "venue": "Journal of Chemical Information and Modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.6c02581",
+      "related_identifiers": [
+        "pmid:43171543"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "monomer-library",
+        "noncanonical",
+        "enumeration",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "整理非天然氨基酸和修饰单体的虚拟库，为比较肽单体化学空间提供参照。",
+      "reading_question": "实有单体和枚举单体分别占多少，去重时如何处理立体异构体？",
+      "translations": {
+        "en": {
+          "relevance_note": "Provides a virtual library of noncanonical amino acids and modified monomers for comparing peptide chemical space.",
+          "reading_question": "What shares are catalogued and enumerated, and how does deduplication handle stereoisomers?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/43171543",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0093",
+      "short_name": "Keap1–Nrf2 · prospective study",
+      "title": "Prospective Execution of a Generative Peptide Design Workflow at the Keap1-Nrf2 Interface",
+      "authors": [
+        "Yoon HR",
+        "Kwon KP",
+        "Lee JH",
+        "Yeom MS"
+      ],
+      "year": 2026,
+      "online_date": null,
+      "venue": "Journal of Chemical Information and Modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.6c03049",
+      "related_identifiers": [
+        "pmid:43124681"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "structure_conditioning",
+        "prospective-evaluation",
+        "peptide-design",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "在获得实验结果前固定筛选流程，并测量全部入选候选，可用来比较结构评分与实验读数。",
+      "reading_question": "哪些中间筛选结果得到保留，哪些分子有配对的实验数据？",
+      "translations": {
+        "en": {
+          "relevance_note": "Fixes the workflow before experiments and measures the full shortlist, enabling comparison of structural scores with measurements.",
+          "reading_question": "Which intermediate selections are documented, and which molecules have paired experimental data?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/43124681",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0094",
+      "short_name": "AnOxFuse",
+      "title": "AnOxFuse: Integrating Molecular Fingerprints and Peptide-Adapted Protein Language Representations for Antioxidant Peptide Prediction",
+      "authors": [
+        "Alblooshi MS",
+        "Abbas Z",
+        "Rehman MU"
+      ],
+      "year": 2026,
+      "online_date": "2026-11-24",
+      "venue": "Computational and Structural Biotechnology Journal",
+      "publication_status": "published",
+      "doi": "10.34133/csbj.0247",
+      "related_identifiers": [
+        "pmid:43080756"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "language_models",
+        "fingerprints",
+        "antioxidant",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "把分子指纹与肽序列语言模型结合，用抗氧化肽分类检验两种表示的互补性。",
+      "reading_question": "按序列相似度分组测试时，双分支模型相对单分支的优势是否保留？",
+      "translations": {
+        "en": {
+          "relevance_note": "Pairs fingerprints with peptide language representations to test whether they provide complementary information for antioxidant classification.",
+          "reading_question": "Does the two-branch advantage persist when test groups are separated by sequence similarity?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/43080756",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0095",
+      "short_name": "Propedia 26",
+      "title": "Propedia 26: an expanded and updated database of protein-peptide interactions for machine learning applications",
+      "authors": [
+        "Mariano D",
+        "Arcanjo A",
+        "da Silva LH",
+        "Pirovani MM",
+        "Morais L",
+        "Bastos LL",
+        "Lemos RP",
+        "Martins P",
+        "de Melo-Minardi RC"
+      ],
+      "year": 2026,
+      "online_date": "2026-11-19",
+      "venue": "Nucleic Acids Research",
+      "publication_status": "published",
+      "doi": "10.1093/nar/gkag1025",
+      "related_identifiers": [
+        "pmid:43053322"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "interaction-database",
+        "interfaces",
+        "multichain",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "区分肽与单条或多条蛋白链形成的复合物，并补充界面接触和预测性质等注释。",
+      "reading_question": "如何识别重复界面，哪些注释源自结构，哪些来自模型推断？",
+      "translations": {
+        "en": {
+          "relevance_note": "Distinguishes peptide complexes with one or several protein chains and adds contact annotations and predicted properties.",
+          "reading_question": "How are repeated interfaces identified, and which annotations are structure-derived versus model-inferred?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/43053322",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0096",
+      "short_name": "ADMETatlas",
+      "title": "ADMETatlas: an online database of peptide ADMET evidence toward peptide therapeutic development",
+      "authors": [
+        "Yi J",
+        "Tian Y",
+        "Deng Y",
+        "Gu X",
+        "Fu X",
+        "Jiang D",
+        "Lyu A",
+        "Cao D"
+      ],
+      "year": 2026,
+      "online_date": "2026-11-13",
+      "venue": "Nucleic Acids Research",
+      "publication_status": "published",
+      "doi": "10.1093/nar/gkag1147",
+      "related_identifiers": [
+        "pmid:43021686"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "ADMET",
+        "measurements",
+        "provenance",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "将每项性质测量与受测分子形式、单位和实验背景关联，便于追溯同一序列的不同读数。",
+      "reading_question": "同一序列的不同制剂或修饰形式能否作为独立记录检索？",
+      "translations": {
+        "en": {
+          "relevance_note": "Links each measurement to the tested form, units and assay context so that different readings for one sequence can be traced.",
+          "reading_question": "Can different formulations or modifications of a sequence be retrieved separately?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/43021686",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0097",
+      "short_name": "MFGCN-Pep",
+      "title": "Integrating multi-modal language models with graph structural learning for bioactive peptide prediction",
+      "authors": [
+        "Wang S",
+        "Guan T",
+        "Zhang Z",
+        "Hu W"
+      ],
+      "year": 2026,
+      "online_date": "2026-11-06",
+      "venue": "Food Chemistry",
+      "publication_status": "published",
+      "doi": "10.1016/j.foodchem.2026.151971",
+      "related_identifiers": [
+        "pmid:43002939"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "language_models",
+        "graph-learning",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "结合语言模型表示和自适应残基关系图，在多种肽功能分类任务上比较预测表现。",
+      "reading_question": "各任务使用相同的划分和基线吗，平均指标掩盖了哪些任务差异？",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines language representations and adaptive residue graphs across several peptide classification tasks.",
+          "reading_question": "Are splits and baselines consistent, and which differences between tasks are hidden by averages?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/43002939",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0098",
+      "short_name": "Computational peptide design · review",
+      "title": "Solving the Computational Peptide Design Puzzle: Challenges and Opportunities",
+      "authors": [
+        "Kalafatovic D",
+        "Iscen A",
+        "Mabesoone MFJ",
+        "Ilie IM",
+        "Mauša G",
+        "Sasselli IR"
+      ],
+      "year": 2026,
+      "online_date": "2026-11-05",
+      "venue": "ACS Omega",
+      "publication_status": "published",
+      "doi": "10.1021/acsomega.6c10380",
+      "related_identifiers": [
+        "pmid:43065951"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "review",
+        "metadata",
+        "benchmarking",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "综述多肽计算设计面临的共性问题，尤其关注实验背景缺失和跨研究评价标准不一致。",
+      "reading_question": "不同应用中，哪些元数据是跨研究比较所必需的？",
+      "translations": {
+        "en": {
+          "relevance_note": "Surveys recurring issues in computational peptide design, especially missing experimental context and inconsistent benchmarks.",
+          "reading_question": "Which metadata are essential for comparisons across studies in different applications?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/43065951",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "review",
+      "review_scope": "evaluation"
+    },
+    {
+      "id": "PEP-0099",
+      "short_name": "MONDE·T",
+      "title": "MONDE·T: A database and interactive webserver for non-standard amino acids and peptide components in the PDB",
+      "authors": [
+        "Waldherr A",
+        "Freimann GL",
+        "Lupas AN"
+      ],
+      "year": 2026,
+      "online_date": null,
+      "venue": "Protein Science",
+      "publication_status": "published",
+      "doi": "10.1002/pro.70809",
+      "related_identifiers": [
+        "pmid:42867160"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "PDB",
+        "noncanonical",
+        "peptide-components",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "整理结构数据库中出现的非标准氨基酸、封端基和连接基，便于追溯组件的结构出处。",
+      "reading_question": "如何区分某个组件出现的结构条数与独立分子种数？",
+      "translations": {
+        "en": {
+          "relevance_note": "Catalogues nonstandard amino acids, caps and linkers found in the PDB and connects them to structural records.",
+          "reading_question": "How are structure occurrences distinguished from distinct molecular entities?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/42867160",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0100",
+      "short_name": "D-Flow",
+      "title": "D-Flow: Multimodal Flow Matching for D-Peptide Design",
+      "authors": [
+        "Wu F",
+        "Jin S",
+        "Tang X",
+        "Xu J",
+        "Gerstein M",
+        "Li LE",
+        "Zou J"
+      ],
+      "year": 2026,
+      "online_date": null,
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "publication_status": "published",
+      "doi": "10.1109/jbhi.2026.3683934",
+      "related_identifiers": [
+        "pmid:41984615"
+      ],
+      "primary_category": "generation_design",
+      "tags": [
+        "diffusion_flow",
+        "structure_conditioning",
+        "D-peptides",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "以全原子流匹配研究 D 肽设计，适合对照序列相似性、结构恢复与计算评分的含义。",
+      "reading_question": "基准中的哪些指标衡量参考结构恢复，哪些只反映模型评分？",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses all-atom flow matching for D-peptide design and distinguishes sequence similarity, structural recovery and computational scores.",
+          "reading_question": "Which metrics measure recovery of a reference structure and which reflect only model scores?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/41984615",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0101",
+      "short_name": "ProPepBA",
+      "title": "ProPepBA: a binding affinity database for canonical and chemically modified protein-peptide interactions",
+      "authors": [
+        "Venkatachalam S",
+        "Gromiha MM"
+      ],
+      "year": 2026,
+      "online_date": "2026-10-24",
+      "venue": "Nucleic Acids Research",
+      "publication_status": "published",
+      "doi": "10.1093/nar/gkag1046",
+      "related_identifiers": [
+        "pmid:42952447"
+      ],
+      "primary_category": "evaluation_resources",
+      "tags": [
+        "binding-affinity",
+        "modifications",
+        "thermodynamics",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "汇总常规肽和化学修饰肽的实验亲和力，把读数与序列、结构和热力学背景关联起来。",
+      "reading_question": "同一复合物的多次测量如何标识，跨方法读数是否可直接比较？",
+      "translations": {
+        "en": {
+          "relevance_note": "Links experimental affinities for canonical and modified peptides to sequence, structure and thermodynamic context.",
+          "reading_question": "How are repeated measurements marked, and are values comparable across assay methods?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/42952447",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0102",
+      "short_name": "Cyclic conformer benchmark",
+      "title": "Benchmarking AI-driven protocols for cyclic peptide conformer prediction and ranking",
+      "authors": [
+        "Damjanovic J",
+        "Ochoa R"
+      ],
+      "year": 2026,
+      "online_date": "2026-10-07",
+      "venue": "RSC Medicinal Chemistry",
+      "publication_status": "published",
+      "doi": "10.1039/d6md00676k",
+      "related_identifiers": [
+        "pmid:42866365"
+      ],
+      "primary_category": "structure_interactions",
+      "tags": [
+        "structure_conditioning",
+        "cyclic-peptides",
+        "conformers",
+        "benchmark",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "分开评测环肽游离态与复合物中的构象预测，区分能否生成正确构象和能否选中它。",
+      "reading_question": "所有候选中的最佳构象与排名第一的构象，误差相差多少？",
+      "translations": {
+        "en": {
+          "relevance_note": "Benchmarks free and bound cyclic peptides separately and distinguishes conformer generation from ranking.",
+          "reading_question": "How large is the error gap between the best sampled conformer and the top-ranked one?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/42866365",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0103",
+      "short_name": "Peptide fingerprint baselines",
+      "title": "Molecular fingerprints are strong models for peptide function prediction",
+      "authors": [
+        "Adamczyk J",
+        "Ludynia P",
+        "Czech W"
+      ],
+      "year": 2026,
+      "online_date": null,
+      "venue": "Bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bioinformatics/btag179",
+      "related_identifiers": [
+        "pmid:41981726"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "molecular-fingerprints",
+        "benchmark",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "跨多个数据集比较局部分子指纹和深度模型，提供肽功能预测的简单基线。",
+      "reading_question": "统一数据划分和调参预算后，哪些任务仍受益于更复杂的表示？",
+      "translations": {
+        "en": {
+          "relevance_note": "Compares local molecular fingerprints with deep models across datasets to establish simple peptide prediction baselines.",
+          "reading_question": "With matched splits and tuning budgets, which tasks still benefit from more complex representations?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/41981726",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "article_type": "research"
+    },
+    {
+      "id": "PEP-0104",
+      "short_name": "Uniform design · tetrapeptides",
+      "title": "Uniform design-embedded predictions of (tetra-)peptide physicochemical properties",
+      "authors": [
+        "Zhu Z",
+        "Liu H",
+        "Li X",
+        "Zhou H",
+        "Wang J"
+      ],
+      "year": 2026,
+      "online_date": null,
+      "venue": "Bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bioinformatics/btag036",
+      "related_identifiers": [
+        "pmid:41555497"
+      ],
+      "primary_category": "property_prediction",
+      "tags": [
+        "prediction_representation",
+        "uniform-design",
+        "tetrapeptides",
+        "added-2026-12-20"
+      ],
+      "relevance_note": "在完整四肽序列空间中研究均匀抽样，比较有限样本下多种理化性质的预测。",
+      "reading_question": "训练样本数相同时，均匀抽样和随机抽样的误差分布有何区别？",
+      "translations": {
+        "en": {
+          "relevance_note": "Studies uniform sampling across tetrapeptide space for predicting physicochemical properties from limited data.",
+          "reading_question": "At equal training sizes, how do error distributions differ between uniform and random sampling?"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://europepmc.org/article/MED/41555497",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-20",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],

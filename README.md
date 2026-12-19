@@ -18,6 +18,8 @@ A bilingual literature atlas for peptide design. Browse by design task, peptide 
 | 已知靶点，如何从头设计？ | [文献库](https://qianrong0709.github.io/awesome-peptide-design/papers.html)中的从头生成与条件设计 | 推理时需要序列、结构还是已知结合界面 |
 | 如何判断设计是否有效？ | [综述导读](https://qianrong0709.github.io/awesome-peptide-design/reviews.html)与实验反馈研究 | 区分预测分数、实测结合亲和力和细胞功能读数 |
 
+[查看 2026-12-20 新增的 13 篇论文](https://qianrong0709.github.io/awesome-peptide-design/papers.html?tag=added-2026-12-20)。现收录 **104 条**，包括 89 条研究与资源、14 条综述（含综述性书章）和 1 条观点。本次补充环肽构象评测、修饰肽数据资源、性质预测基线和计算设计综述。新增条目均已核对题录和摘要，全文证据待复核。
+
 首批以 **2022—2026 年**为范围，优先补充 **2024—2026 年**研究，必要时保留早期基础工作。实时收录数量和年份分布见网站与数据。目录按公开来源进行定向整理，尚不构成系统、穷尽检索；题录、摘要与全文复核状态分别记录。
 
 ## 收录什么

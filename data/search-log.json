@@ -639,7 +639,7 @@
     "PepBenchmark is indexed in the official ICLR 2026 proceedings; the exact formal online date is not verified.",
     "DRAMP 4.0 and 5.0 are separate database-update papers, not independent experimental datasets."
   ],
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-20",
   "updates": [
     {
       "date": "2026-12-12",
@@ -985,6 +985,52 @@
         "Experimental feedback category requires new measurements guiding subsequent selection; classifier-only feedback GAN remains generation_design.",
         "Original publication year and electronic ArticleDate are separate; missing electronic dates remain null.",
         "Only metadata and original short reading guides are published; raw abstracts remain outside the website."
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "purpose": "Targeted literature update",
+      "sources": [
+        "Europe PMC, MED records"
+      ],
+      "added_records": 13,
+      "ids": [
+        "PEP-0092",
+        "PEP-0093",
+        "PEP-0094",
+        "PEP-0095",
+        "PEP-0096",
+        "PEP-0097",
+        "PEP-0098",
+        "PEP-0099",
+        "PEP-0100",
+        "PEP-0101",
+        "PEP-0102",
+        "PEP-0103",
+        "PEP-0104"
+      ],
+      "total_records": 104,
+      "searches": [
+        {
+          "query": "(TITLE:peptide* OR TITLE:macrocycl*) AND (TITLE:benchmark* OR TITLE:conformation* OR TITLE:\"structure prediction\" OR TITLE:database OR TITLE:\"machine learning\" OR TITLE:\"deep learning\" OR TITLE:dataset OR TITLE:\"molecular fingerprints\" OR TITLE:\"language models\" OR TITLE:\"peptide design\") AND FIRST_PDATE:[2026-05-01 TO 2026-12-20] sort_date:y",
+          "hits": 246,
+          "records_retrieved": 55
+        },
+        {
+          "query": "((TITLE:peptid* OR TITLE:macrocycl*) AND (TITLE:benchmark* OR TITLE:conformation* OR TITLE:\"structure prediction\" OR TITLE:database OR TITLE:\"property prediction\" OR TITLE:dataset OR TITLE:\"molecular fingerprints\" OR TITLE:\"language models\" OR TITLE:\"peptide design\")) AND FIRST_PDATE:[2026-04-01 TO 2026-12-20] AND SRC:MED sort_date:y",
+          "hits": 147,
+          "records_retrieved": 55
+        },
+        {
+          "query": "(DOI:\"10.1093/bioinformatics/btag179\" OR DOI:\"10.1093/bioinformatics/btag036\" OR EXT_ID:43171543) AND SRC:MED sort_date:y",
+          "hits": 3,
+          "records_retrieved": 3
+        }
+      ],
+      "screening_notes": [
+        "Targeted selection from first result pages. Counts overlap across queries. Only MED articles with abstracts were selected.",
+        "Compared DOIs, PubMed IDs and titles against the existing catalogue. Retained original IDs and verification dates.",
+        "Year follows the indexed citation. Online date is null when electronicPublicationDate was absent. Abstracts checked, full-text evidence review pending."
       ]
     }
   ]

@@ -37,7 +37,8 @@ VERSION = "20261214-jade"
 
 def page_assets(page_id):
     styles = [f'  <link rel="stylesheet" href="{path}?v={VERSION}">' for path in PAGE_STYLES.get(page_id, [])]
-    scripts = [f'  <script src="{path}?v={VERSION}" defer></script>' for path in PAGE_SCRIPTS.get(page_id, [])]
+    version = "20261220" if page_id == "atlas" else VERSION
+    scripts = [f'  <script src="{path}?v={version}" defer></script>' for path in PAGE_SCRIPTS.get(page_id, [])]
     return "\n".join(styles + scripts) + "\n" if styles or scripts else ""
 
 
